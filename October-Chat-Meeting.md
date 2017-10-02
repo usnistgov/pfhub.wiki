@@ -35,6 +35,8 @@ Previous Meeting: https://github.com/usnistgov/chimad-phase-field/wiki/September
  - Website updates since last meeting
    - Merged all the upload-a-thon simulations
    - Andrea wording fixes: https://github.com/usnistgov/chimad-phase-field/pull/493
+   - Update community pages: https://pages.nist.gov/chimad-phase-field/community/
+     - Please send me a profile!
    - Some others:
      - https://github.com/usnistgov/chimad-phase-field/pull/412
      - https://github.com/usnistgov/chimad-phase-field/pull/413
