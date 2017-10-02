@@ -9,7 +9,6 @@ Previous Meeting: https://github.com/usnistgov/chimad-phase-field/wiki/September
  - Meta issues
    - Can everyone edit the wiki? 
      - Please let me know if you can't!
-     - Yes, I can! LOL
    - Is wiki a good place for the notes and agenda for the meeting?
      - More permanent and reliable than the Etherpad
    - Review agenda
