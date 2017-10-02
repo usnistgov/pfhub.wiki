@@ -19,7 +19,29 @@ Previous Meeting: https://github.com/usnistgov/chimad-phase-field/wiki/September
      - Inaction confessions
  - Update on meeting with Ben Blaiszik (developer of Materials Data Facility)
    - Olle, Andrea, Ben, Daniel W., Trevor
+   - Issues from the meeting:
+     - https://github.com/usnistgov/chimad-phase-field/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20MDF
+   - How close to integrate with MDF?
+     - Should web form automatically dump data to the MDF? Trevor has views on this.
+   - What about storing the simulations in an MDCS instance along with data?
  - Engagement plan
+   - https://github.com/usnistgov/chimad-phase-field/projects/6
+   - We need ideas for presenting data on comparing simulation results
+     - 2 point stats for example
+   - Milestone 1.1 is where we get serious about engagement
+     - https://github.com/usnistgov/chimad-phase-field/milestone/8
  - Dev plan
- - Website updates
- - Action items for November or longer term
+   - Milestones: https://github.com/usnistgov/chimad-phase-field/milestones
+ - Website updates since last meeting
+   - Merged all the upload-a-thon simulations
+   - Andrea wording fixes: https://github.com/usnistgov/chimad-phase-field/pull/493
+   - Some others:
+     - https://github.com/usnistgov/chimad-phase-field/pull/412
+     - https://github.com/usnistgov/chimad-phase-field/pull/413
+     - https://github.com/usnistgov/chimad-phase-field/pull/409
+
+## Action items for November
+
+**Daniel Wheeler**
+  
+  - Milestone 0.4, 0.4.1, 0.4.2 
