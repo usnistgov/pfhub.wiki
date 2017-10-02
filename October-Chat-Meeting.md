@@ -44,4 +44,4 @@ Previous Meeting: https://github.com/usnistgov/chimad-phase-field/wiki/September
 
 **Daniel Wheeler**
   
-  - Milestone 0.4, 0.4.1, 0.4.2 
+  - Milestone [0.4](https://github.com/usnistgov/chimad-phase-field/milestone/4), [0.4.1](https://github.com/usnistgov/chimad-phase-field/milestone/10), [0.4.2](https://github.com/usnistgov/chimad-phase-field/milestone/9)
