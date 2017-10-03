@@ -26,7 +26,7 @@ See, https://gist.github.com/wd15/53ccaa9de7254ea3635d7e90294f22ee
  - Set up local development implementation of website and learn how to merge a simulation pull request
  - File issues where the dev page is unclear
 
-**Jonathon Guyer:**
+**Jonathan Guyer:**
  
  - Logo
  - develop slides for Jim
