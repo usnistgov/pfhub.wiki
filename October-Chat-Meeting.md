@@ -4,6 +4,8 @@ Location: https://gitter.im/chimad-phase-field/chat-meeting-2
 
 Previous Meeting: https://github.com/usnistgov/chimad-phase-field/wiki/September-Chat-Meeting
 
+Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat2
+ 
 ## Agenda
 
  - Meta issues
