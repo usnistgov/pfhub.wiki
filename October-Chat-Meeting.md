@@ -9,7 +9,6 @@ Previous Meeting: https://github.com/usnistgov/chimad-phase-field/wiki/September
  - Meta issues
    - Can everyone edit the wiki? 
      - Please let me know if you can't!
-     - Trevor can.
    - Is wiki a good place for the notes and agenda for the meeting?
      - More permanent and reliable than the Etherpad
    - Review agenda
@@ -18,6 +17,7 @@ Previous Meeting: https://github.com/usnistgov/chimad-phase-field/wiki/September
    - See https://github.com/usnistgov/chimad-phase-field/wiki/September-Chat-Meeting#action-items
    - Did anyone do anything?
      - Inaction confessions
+     - LaTeX slide for CHiMaD Phase Field, presented by Trevor at the NIST Diffusion Workshop (11 Sept): https://gist.github.com/tkphd/797ce91f510f035662423c78f48a7cae
  - Update on meeting with Ben Blaiszik (developer of Materials Data Facility)
    - Olle, Andrea, Ben, Daniel W., Trevor
    - Issues from the meeting:
