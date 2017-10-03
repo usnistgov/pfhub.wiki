@@ -45,7 +45,9 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat2
      - https://github.com/usnistgov/chimad-phase-field/pull/413
      - https://github.com/usnistgov/chimad-phase-field/pull/409
 
-## Action / no-action (stuff to think about) items for November
+## No-action (stuff to think about) items for November
+
+If you have an idea below then maybe flesh it out with an issue.
 
 **Daniel Wheeler**
   
@@ -56,3 +58,26 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat2
 **Daniel Schwen**
 
   - add tags to allow arbitrary simulation groupings, this will help us create a series of simulations so that we can do comparison of all moose simulations for different time steps - in the long run we can do convergence tests, see https://github.com/usnistgov/chimad-phase-field/issues/500
+  - display error estimations in some way once tags have been implemented
+  - get involved with website PRs
+
+**Trevor Keller**
+
+  - best-practices focus
+  - host phase field / benchmark / upload workshop at meeting
+  - workflow demonstration would be really useful
+  - Come up with a user story or two representing our target demographics: grad students and devs
+  - Conduct a timestep and a mesh convergence study on spinodal decomposition; upload bundled simulations with "best" tag
+  - Use [HiPerC](https://github.com/usnistgov/hiperc)
+  - Look into hosting a workshop at http://www.siam.org/meetings/ms18/
+
+**Stephen DeWitt**
+
+  - Webinar: https://github.com/usnistgov/chimad-phase-field/projects/6#card-4956547
+  - examples of how the benchmark problems could be used, and subsequent building out of extensive documentation on implememting, uploading comparing
+ 
+**A. M. Jokisaari**
+  
+  - Give more invited talks to research groups about the benchmarks and website - get some invites: https://github.com/usnistgov/chimad-phase-field/projects/6#card-4956520
+  - seminar talks at universities (same as above)
+
