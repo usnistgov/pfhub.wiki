@@ -45,8 +45,14 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat2
      - https://github.com/usnistgov/chimad-phase-field/pull/413
      - https://github.com/usnistgov/chimad-phase-field/pull/409
 
-## Action items for November
+## Action / no-action (stuff to think about) items for November
 
 **Daniel Wheeler**
   
-  - Milestone [0.4](https://github.com/usnistgov/chimad-phase-field/milestone/4), [0.4.1](https://github.com/usnistgov/chimad-phase-field/milestone/10), [0.4.2](https://github.com/usnistgov/chimad-phase-field/milestone/9)
+  - Milestone [0.4](https://github.com/usnistgov/chimad-phase-field/milestone/4)
+  - Milestone [0.4.1](https://github.com/usnistgov/chimad-phase-field/milestone/10)
+  - Milestone [0.4.2](https://github.com/usnistgov/chimad-phase-field/milestone/9)
+
+**Daniel Schwen**
+
+  - add tags to allow arbitrary simulation groupings, this will help us create a series of simulations so that we can do comparison of all moose simulations for different time steps - in the long run we can do convergence tests, see https://github.com/usnistgov/chimad-phase-field/issues/500
