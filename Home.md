@@ -2,6 +2,8 @@ Welcome to the chimad-phase-field wiki!
 
 ## Chat Meetings
 
-September 2017: 
-October 2017: 
-November 2017: 
+September 2017: https://github.com/usnistgov/chimad-phase-field/wiki/September-Chat-Meeting
+
+October 2017: https://github.com/usnistgov/chimad-phase-field/wiki/October-Chat-Meeting
+
+November 2017: https://github.com/usnistgov/chimad-phase-field/wiki/November-Chat-Meeting
