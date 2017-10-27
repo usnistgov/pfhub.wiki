@@ -9,3 +9,5 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat3
 # Agenda
 
  - more help with pull requests
+
+ - DOIs???
