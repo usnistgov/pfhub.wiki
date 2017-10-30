@@ -9,7 +9,7 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat3
 # Agenda
 
  - Need more help with pull requests
- - Pleas email me to have your name added to the [community page](https://pages.nist.gov/chimad-phase-field/community/).
+ - Please email me to have your name added to the [community page](https://pages.nist.gov/chimad-phase-field/community/).
  - DOIs?
    - Who to talk to?
    - DOI for each notebook?
