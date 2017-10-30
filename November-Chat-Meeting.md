@@ -13,8 +13,9 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat3
    - Review agenda
  - [Action items from last meeting](https://github.com/usnistgov/chimad-phase-field/wiki/October-Chat-Meeting#no-action-stuff-to-think-about-items-for-november)
  - Need more help reviewing pull requests
-   - would be nice to have 2 reviews per pull request
-   - only Trevor right now, but need 4 more ideally
+   - need 2 reviewers per pull request, only Trevor right now
+   - would be nice to have pool of 4 more available ideally
+   - great way to get involved with minimal commitment!
  - Please email me to have your name added to the [community page](https://pages.nist.gov/chimad-phase-field/community/).
 
  - Review website changes
