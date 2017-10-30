@@ -16,7 +16,7 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat3
    - DOI for each upload?
  - Review website changes
    - finished milestone 0.4: "Simplify the site by merging the benchmark and simulation sections as well as other small changes and remove a lot of the cruft in the navbar to have "Home", "Benchmarks", "about" and maybe "Workshops"."
-   - merge [pull requests since last meeting](https://github.com/usnistgov/chimad-phase-field/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aclosed%20closed%3A%3E2017-10-01)
+   - Merged [pull requests since last meeting](https://github.com/usnistgov/chimad-phase-field/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aclosed%20closed%3A%3E2017-10-01)
      - [link to specs 3 and 4 on front page](https://pages.nist.gov/chimad-phase-field/#benchmarks)
      - Upload ribbon
      - Guyer UX suggestions
