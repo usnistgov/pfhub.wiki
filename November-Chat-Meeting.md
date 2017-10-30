@@ -32,4 +32,7 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat3
        - [Involvement guide](https://pages.nist.gov/chimad-phase-field/INVOLVEMENT/)
      - Automated coffeescript [testing and linting on Travis CI](https://travis-ci.org/usnistgov/chimad-phase-field#L1846)
      - Improve look and feel of [community page](https://pages.nist.gov/chimad-phase-field/community/)
- - 
+ - Meeting about new MMS problem - benchmark problem 7
+ - Versioning benchmarks
+   - Is our current method sufficient?
+ - Pleas add to the agenda?
