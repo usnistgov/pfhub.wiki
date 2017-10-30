@@ -20,7 +20,7 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat3
      - [link to specs 3 and 4 on front page](https://pages.nist.gov/chimad-phase-field/#benchmarks)
      - Upload ribbon
      - Guyer UX suggestions
-       - merge benchmarks and simulations into [benchmarks](https://pages.nist.gov/chimad-phase-field/simulations/)
+       - no longer referring to "simulations" on website only using ["benchmark results"](https://pages.nist.gov/chimad-phase-field/simulations/)
        - New navbar links
        - [About guide](https://pages.nist.gov/chimad-phase-field/ABOUT/) 
        - [Involvement guide](https://pages.nist.gov/chimad-phase-field/INVOLVEMENT/)
