@@ -16,10 +16,7 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat3
    - would be nice to have 2 reviews per pull request
    - only Trevor right now, but need 4 more ideally
  - Please email me to have your name added to the [community page](https://pages.nist.gov/chimad-phase-field/community/).
- - DOIs?
-   - Who to talk to?
-   - DOI for each notebook?
-   - DOI for each upload?
+
  - Review website changes
    - finished milestone 0.4: "Simplify the site by merging the benchmark and simulation sections as well as other small changes and remove a lot of the cruft in the navbar to have "Home", "Benchmarks", "about" and maybe "Workshops"."
    - Merged [pull requests since last meeting](https://github.com/usnistgov/chimad-phase-field/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aclosed%20closed%3A%3E2017-10-01)
@@ -33,6 +30,10 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat3
      - Automated coffeescript [testing and linting on Travis CI](https://travis-ci.org/usnistgov/chimad-phase-field#L1846)
      - Improve look and feel of [community page](https://pages.nist.gov/chimad-phase-field/community/)
  - Meeting about new MMS problem - benchmark problem 7
+ - DOIs?
+   - Who to talk to?
+   - DOI for each notebook?
+   - DOI for each upload?
  - Versioning benchmarks
    - Is our current method sufficient?
    - Need to address this now before benchmarks start changing
