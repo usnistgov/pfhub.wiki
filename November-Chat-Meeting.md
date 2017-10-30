@@ -8,22 +8,22 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat3
 
 # Agenda
 
- - more help with pull requests
-
- - get name added to community page
-
- - DOIs???
+ - Need more help with pull requests
+ - Pleas email me to have your name added to the [community page](https://pages.nist.gov/chimad-phase-field/community/).
+ - DOIs?
    - Who to talk to?
    - DOI for each notebook?
    - DOI for each upload?
-
- - Review changes
+ - Review website changes
    - finished milestone 0.4: "Simplify the site by merging the benchmark and simulation sections as well as other small changes and remove a lot of the cruft in the navbar to have "Home", "Benchmarks", "about" and maybe "Workshops"."
    - merge [pull requests since last meeting](https://github.com/usnistgov/chimad-phase-field/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aclosed%20closed%3A%3E2017-10-01)
      - [link to specs 3 and 4 on front page](https://pages.nist.gov/chimad-phase-field/#benchmarks)
-     - upload ribbon
-     - major naviagtion changes
+     - Upload ribbon
+     - Guyer UX suggestions
        - merge benchmarks and simulations into simulations
        - New navbar links
        - [About guide](https://pages.nist.gov/chimad-phase-field/ABOUT/) 
        - [Involvement guide](https://pages.nist.gov/chimad-phase-field/INVOLVEMENT/)
+     - Automated coffeescript [testing and linting on Travis CI](https://travis-ci.org/usnistgov/chimad-phase-field#L1846)
+     - Improve look and feel of [community page](https://pages.nist.gov/chimad-phase-field/community/)
+ - 
