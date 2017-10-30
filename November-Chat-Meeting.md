@@ -8,7 +8,13 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat3
 
 # Agenda
 
- - Need more help with pull requests
+ - Meta Issues
+   - Any editing or involvement issues?
+   - Review agenda
+ - [Action items from last meeting](https://github.com/usnistgov/chimad-phase-field/wiki/October-Chat-Meeting#no-action-stuff-to-think-about-items-for-november)
+ - Need more help reviewing pull requests
+   - would be nice to have 2 reviews per pull request
+   - only Trevor right now, but need 4 more ideally
  - Please email me to have your name added to the [community page](https://pages.nist.gov/chimad-phase-field/community/).
  - DOIs?
    - Who to talk to?
