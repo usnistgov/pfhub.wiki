@@ -36,4 +36,4 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat3
  - Versioning benchmarks
    - Is our current method sufficient?
    - Need to address this now before benchmarks start changing
- - Pleas add to the agenda?
+ - Please add to the agenda?
