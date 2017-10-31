@@ -14,6 +14,7 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat3
  - [Action items from last meeting](https://github.com/usnistgov/chimad-phase-field/wiki/October-Chat-Meeting#no-action-stuff-to-think-about-items-for-november)
  - [Website User Stories](https://www.overleaf.com/read/txbcdtbwpfxd) by Trevor and Andrea
  - Changes to website mission statement ([#482](https://github.com/usnistgov/chimad-phase-field/issues/482)) and name ([#510](https://github.com/usnistgov/chimad-phase-field/issues/510))
+   - Please [add some more names](https://etherpad.net/p/rename-chimad-phase-field)
  - Need more help reviewing pull requests
    - need 2 reviewers per pull request, only Trevor right now
    - would be nice to have pool of 4 more available ideally
