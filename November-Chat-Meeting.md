@@ -74,4 +74,4 @@ See https://etherpad.net/p/chimad-phase-field-chat3 for the notes during the mee
  - Issue with resizing the website - https://github.com/usnistgov/chimad-phase-field/issues/531 (Daniel Wheeler)
  - Have the benchmark ribbon only on the front page (and relevant pages) and only at the top (Daniel Wheeler), https://github.com/usnistgov/chimad-phase-field/issues/532
  - Set up poll for next meeting (Daniel Wheeler)
- - Put Guyer on community page (Daniel Wheeler)
+ - Put Guyer on community page (Daniel Wheeler), https://github.com/usnistgov/chimad-phase-field/issues/534
