@@ -61,7 +61,7 @@ See https://etherpad.net/p/chimad-phase-field-chat3 for the notes during the mee
  - Help with pull requests:
    - Can now assign Andrea, Daniel Schwen, Trevor and Jon Guyer
    - Need a few more!
-   -  Create a pull request review guide (Trevor)
+   - Create a pull request review guide (Trevor), https://github.com/usnistgov/chimad-phase-field/issues/535
    - Email mailing list about helping with pull request after guide is created
  - User stories
    - Third coauthor to look over edit user stories (other than Andrea and Trevor)
