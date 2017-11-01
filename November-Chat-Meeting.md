@@ -17,7 +17,6 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat3
  - Changes to website mission statement ([#482](https://github.com/usnistgov/chimad-phase-field/issues/482)) and name ([#510](https://github.com/usnistgov/chimad-phase-field/issues/510))
    - Please [add some more names](https://etherpad.net/p/rename-chimad-phase-field)
    - current statement is 84 words on front page, so probably <100 words
-   - [Issue on mission statement](https://github.com/usnistgov/chimad-phase-field/issues/482)
  - Need more help reviewing pull requests
    - need 2 reviewers per pull request, only Trevor right now
    - would be nice to have pool of 4 more available ideally
