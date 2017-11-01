@@ -40,7 +40,7 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat3
  - DOIs?
    - Who to talk to?
    - DOI for each notebook?
-   - DOI for each upload?
+   - DOI for each upload? https://github.com/usnistgov/chimad-phase-field/issues/472
  - Versioning benchmarks
    - Is our current method sufficient?
    - Need to address this now before benchmarks start changing
@@ -70,7 +70,7 @@ See https://etherpad.net/p/chimad-phase-field-chat3 for the notes during the mee
  - Set up a poll for short name and long name after Trevor agreed (Daniel Wheeler)
    - PFHub is popular
  - Talk to Casey Hume and Ben B. about DOIs for both the benchmarks and uploads (Daniel Wheeler)
- - Include DOI on upload form if benchmark results are stored on a site with DOIs (Daniel Wheeler)
+ - Include DOI on upload form if benchmark results are stored on a site with DOIs (Daniel Wheeler), https://github.com/usnistgov/chimad-phase-field/issues/472
  - Issue with resizing the website - https://github.com/usnistgov/chimad-phase-field/issues/531 (Daniel Wheeler)
  - Have the benchmark ribbon only on the front page (and relevant pages) and only at the top (Daniel Wheeler), https://github.com/usnistgov/chimad-phase-field/issues/532
  - Set up poll for next meeting (Daniel Wheeler)
