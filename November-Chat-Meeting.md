@@ -62,6 +62,7 @@ See https://etherpad.net/p/chimad-phase-field-chat3 for the notes during the mee
    - Can now assign Andrea, Daniel Schwen, Trevor and Jon Guyer
    - Need a few more!
    -  Create a pull request review guide (Trevor)
+   - Email mailing list about helping with pull request after guide is created
  - User stories
    - Third coauthor to look over edit user stories (other than Andrea and Trevor)
    - Incorporate DOI usage into user stories (Trevor)
