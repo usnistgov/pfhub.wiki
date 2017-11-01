@@ -11,6 +11,7 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat3
  - Meta Issues
    - Any editing or involvement issues?
    - Review agenda
+   - More involvement in chat meetings - others that have attended workshops, but don't participate, sign up for mailing list
  - [Action items from last meeting](https://github.com/usnistgov/chimad-phase-field/wiki/October-Chat-Meeting#no-action-stuff-to-think-about-items-for-november)
  - [Website User Stories](https://www.overleaf.com/read/txbcdtbwpfxd) by Trevor and Andrea
    - break some of these ideas out into issues?
