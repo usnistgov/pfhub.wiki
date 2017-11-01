@@ -47,6 +47,28 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat3
  - Please add to the agenda?
 
 # Action Items
- - Trevor
-   - Create a pull request review guide
-   - Incorporate DOI usage into user stories
+
+See https://etherpad.net/p/chimad-phase-field-chat3 for the notes during the meeting.
+
+ - Get more people involved with the chat meetings:
+   - Begum
+   - Olle's new postdoc
+   - Mike Tonks and/or Pierre-Clement
+   - Edwin Garcia (Daniel Wheeler)
+   - Someone from Nik Provatas group
+   - Distribution list of meeting attendees
+   - Ask people to join the mailing list so that they know about the chat meetings.
+ - Help with pull requests:
+   - Can now assign Andrea, Daniel Schwen, Trevor and Jon Guyer
+   - Need a few more!
+   -  Create a pull request review guide (Trevor)
+ - User stories
+   - Third coauthor to look over edit user stories (other than Andrea and Trevor)
+   - Incorporate DOI usage into user stories (Trevor)
+ - Find some outsiders to review the user stories
+ - Set up a poll for short name and long name after Trevor agreed (Daniel Wheeler)
+   - PFHub is popular
+ - Talk to Casey Hume and Ben B. about DOIs for both the benchmarks and uploads (Daniel Wheeler)
+ - Include DOI on upload form if benchmark results are stored on a site with DOIs
+ - Issue with resizing the website - https://github.com/usnistgov/chimad-phase-field/issues/531 (Daniel Wheeler)
+ - Set up poll for next meeting (Daniel Wheeler)
