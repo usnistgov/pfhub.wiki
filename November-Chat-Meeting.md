@@ -66,7 +66,7 @@ See https://etherpad.net/p/chimad-phase-field-chat3 for the notes during the mee
  - User stories
    - Third coauthor to look over edit user stories (other than Andrea and Trevor)
    - Incorporate DOI usage into user stories (Trevor)
- - Find some outsiders to review the user stories
+ - Find some outsiders to review the user stories (Steve and hopefully others)
  - Set up a poll for short name and long name after Trevor agreed (Daniel Wheeler)
    - PFHub is popular
  - Talk to Casey Hume and Ben B. about DOIs for both the benchmarks and uploads (Daniel Wheeler)
