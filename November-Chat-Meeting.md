@@ -47,5 +47,6 @@ Etherpad for live note taking: https://etherpad.net/p/chimad-phase-field-chat3
  - Please add to the agenda?
 
 # Action Items
- - Trevor, Daniel, 
+ - Trevor
    - Create a pull request review guide
+   - Incorporate DOI usage into user stories
