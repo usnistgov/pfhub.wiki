@@ -69,6 +69,6 @@ See https://etherpad.net/p/chimad-phase-field-chat3 for the notes during the mee
  - Set up a poll for short name and long name after Trevor agreed (Daniel Wheeler)
    - PFHub is popular
  - Talk to Casey Hume and Ben B. about DOIs for both the benchmarks and uploads (Daniel Wheeler)
- - Include DOI on upload form if benchmark results are stored on a site with DOIs
+ - Include DOI on upload form if benchmark results are stored on a site with DOIs (Daniel Wheeler)
  - Issue with resizing the website - https://github.com/usnistgov/chimad-phase-field/issues/531 (Daniel Wheeler)
  - Set up poll for next meeting (Daniel Wheeler)
