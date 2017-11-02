@@ -53,7 +53,7 @@ See https://etherpad.net/p/chimad-phase-field-chat3 for the notes during the mee
  - Get more people involved with the chat meetings:
    - Begum
    - Olle's new postdoc
-   - Mike Tonks and/or Pierre-Clement
+   - Mike Tonks and/or Pierre-Clement (Larry Aagesen)
    - Edwin Garcia (Daniel Wheeler)
    - Someone from Nik Provatas group
    - Distribution list of meeting attendees
