@@ -25,3 +25,5 @@ Etherpad: https://etherpad.net/p/chimad-phase-field4
  - Shall we use Trello for project management of the entire project - including, but beyond the website
    - Olle, Daniel both are in favor
    - GitHub integrates
+   - Do we have enough tooling already? Just adds more noise?
+ - 
