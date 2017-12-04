@@ -19,6 +19,7 @@ Etherpad: https://etherpad.net/p/chimad-phase-field4
    - Many website things sorted
  - Outstanding issues - pull requests:
    - [website name](https://github.com/usnistgov/chimad-phase-field/pull/557) and [website mission statement](https://github.com/usnistgov/chimad-phase-field/pull/574), please comment!
-   - [Milestone 0.4.1](https://github.com/usnistgov/chimad-phase-field/milestone/10) is almost finished, other than spec for problem 4
+   - [Milestones](https://github.com/usnistgov/chimad-phase-field/milestones?direction=asc&sort=due_date&state=open)
+   - [Milestone 0.4.1 (website org and specs)](https://github.com/usnistgov/chimad-phase-field/milestone/10) is almost finished, other than spec for problem 4
    - Next up, [fix the upload form](https://github.com/usnistgov/chimad-phase-field/milestone/9) and [example uploads plus docs](https://github.com/usnistgov/chimad-phase-field/milestone/5) ready for a round of developer uploads
- - 
+ - Trello???
