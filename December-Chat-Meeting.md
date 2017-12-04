@@ -17,6 +17,8 @@ Etherpad: https://etherpad.net/p/chimad-phase-field4
    - Did the new website name, but awaiting review from NIST legal
    - Have DOI process, manually, but need to automate
    - Many website things sorted
+   - User stories progress?
+     - Trevor - what needs to happen?
  - Outstanding issues - pull requests:
    - [website name](https://github.com/usnistgov/chimad-phase-field/pull/557) and [website mission statement](https://github.com/usnistgov/chimad-phase-field/pull/574), please comment!
    - [Milestones](https://github.com/usnistgov/chimad-phase-field/milestones?direction=asc&sort=due_date&state=open)
