@@ -28,4 +28,8 @@ Etherpad: https://etherpad.net/p/chimad-phase-field4
    - Olle, Daniel both are in favor
    - GitHub integrates
    - Do we have enough tooling already? Just adds more noise?
- - 
+ - Updates to the website
+   - [Merged pull requests](https://github.com/usnistgov/chimad-phase-field/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclose+merged%3A%3E2017-11-01)
+   - The site is monstly entirely responsive now - should resize nicely for different screen resolutions
+   - [Benchmark spec table](https://pages.nist.gov/chimad-phase-field/benchmarks/table/)
+ 
