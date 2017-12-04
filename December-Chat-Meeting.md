@@ -1,0 +1,21 @@
+Tuesday, 2017-12-05, 11am EST
+
+Location: https://gitter.im/chimad-phase-field/chat-meeting-4
+
+Previous Meeting: https://github.com/usnistgov/chimad-phase-field/wiki/November-Chat-Meeting
+
+Etherpad: https://etherpad.net/p/chimad-phase-field4
+
+# Agenda
+
+ - Meta Issues
+   - Review agenda
+ - [Action items from November](https://github.com/usnistgov/chimad-phase-field/wiki/November-Chat-Meeting#action-items)
+   - Involvement
+     - Emailed Edwin, but no reply
+     - Can someone ask Begum!
+   - Did the new website name, but awaiting review from NIST legal
+   - Have DOI process, manually, but need to automate
+   - Many website things sorted
+ - Outstanding issues - pull requests:
+   - [website name](https://github.com/usnistgov/chimad-phase-field/pull/557) and [website mission statement](https://github.com/usnistgov/chimad-phase-field/pull/574), please comment!
