@@ -32,4 +32,20 @@ Etherpad: https://etherpad.net/p/chimad-phase-field4
    - [Merged pull requests](https://github.com/usnistgov/chimad-phase-field/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclose+merged%3A%3E2017-11-01)
    - The site is monstly entirely responsive now - should resize nicely for different screen resolutions
    - [Benchmark spec table](https://pages.nist.gov/chimad-phase-field/benchmarks/table/)
+
+# Action Items
+
+ - Daniel Wheeler
+   - Try out Trello
+   - Jon's [issue](https://github.com/usnistgov/chimad-phase-field/issues/575) with resizing website
+   - Jim [issue](https://github.com/usnistgov/chimad-phase-field/issues/581) with button for upload and upload ribbon being different and ribbon going to bottom of page on resize
+ - Trevor Keller
+   - New welcome text for front page
+   - Transcribe user stories to website
+   - Document code review process
+ - Steve DeWitt
+   - Contribute to the user stories
+   - Help move user stories to website
+ - Michael Tonks
+   - Contiribute to the user stories
  
