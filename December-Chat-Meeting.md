@@ -45,7 +45,7 @@ Etherpad: https://etherpad.net/p/chimad-phase-field4
    - Document code review process
  - Steve DeWitt
    - Contribute to the user stories
-   - Help move user stories to website
+   - Transcribe user stories to website
  - Michael Tonks
    - Contiribute to the user stories
  
