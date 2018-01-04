@@ -1,0 +1,20 @@
+# Discussion Topics
+
+ - Drop the chat meetings? Just have this document monthly and discuss. Please give feedback.
+
+ - [Merged pull requests](https://github.com/usnistgov/chimad-phase-field/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclose+merged%3A%3E2017-12-01+)
+
+   - Website title is now PFHub: Phase Field Commuity Hub
+
+   - Benchmark [3](https://pages.nist.gov/chimad-phase-field/benchmarks/benchmark3.ipynb/) and benchmark [4](https://pages.nist.gov/chimad-phase-field/benchmarks/benchmark4.ipynb/) specs are up
+ 
+   - Fixed a [bunch of bugs](https://github.com/usnistgov/chimad-phase-field/pull/598) raised at the last chat meeting. Please check to see that these have been addressed. 
+
+   - Now using [Surge](http://surge.sh/) to publish the website for every pull request allowing us to more easily review pull requests. For example, the branch I'm currently working on is [published here](http://plausible-snow.surge.sh/).
+
+ - Reduce number of benchmark variations, [problem 4](https://pages.nist.gov/chimad-phase-field/benchmarks/benchmark4.ipynb/) has 8 variations. People will not run 8 different variations. I think we need two variations per problem.
+
+ - I'm currently working on fixing the upload form. It can now be populated from previous simulations. See [this](http://plausible-snow.surge.sh/simulations/upload_form//?sim=fipy_1a_travis#!) using the parameters in the URL. It's populated from [this simulation](http://plausible-snow.surge.sh/simulations/display/?sim=fipy_1a_travis).
+
+# Action Items
+
