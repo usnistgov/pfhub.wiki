@@ -14,7 +14,7 @@
 
  - Reduce number of benchmark variations, [problem 4](https://pages.nist.gov/chimad-phase-field/benchmarks/benchmark4.ipynb/) has 8 variations. People will not run 8 different variations. I think we need two variations per problem.
 
- - I'm currently working on fixing the upload form. It can now be populated from previous simulations. See [this](http://plausible-snow.surge.sh/simulations/upload_form//?sim=fipy_1a_travis#!) using the parameters in the URL. It's populated from [this simulation](http://plausible-snow.surge.sh/simulations/display/?sim=fipy_1a_travis).
+ - I'm currently working on fixing the upload form. It can now be populated from previous simulations. See [this](http://plausible-snow.surge.sh/simulations/upload_form//?sim=fipy_1a_travis#!), which uses the parameters in the URL to populate the form. It's populated from [this simulation](http://plausible-snow.surge.sh/simulations/display/?sim=fipy_1a_travis).
 
  - I messed with Trello, but don't think it's worth the effort.
 
