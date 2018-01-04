@@ -2,6 +2,14 @@
 
 ## Meta
 - Drop the chat meetings? Just have this document monthly and discuss? Please share your thoughts in the [chat](https://gitter.im/usnistgov/chimad-phase-field).
+- Drop etherpads for chat meetings?
+- Other platforms, services, or media for meetings?
+    - Blue Jeans
+    - Slack
+    - Hangouts
+    - Rocket.Chat
+    - ...
+- ...
 
 ## Announcements (in case you missed it)
 - Website title is now *PFHub: Phase Field Community Hub*.
@@ -14,5 +22,9 @@
 - I'm currently working on fixing the upload form. It can now be populated from previous simulations. See [this](http://plausible-snow.surge.sh/simulations/upload_form//?sim=fipy_1a_travis#!), which uses the parameters in the URL to populate the form. It's populated from [this simulation](http://plausible-snow.surge.sh/simulations/display/?sim=fipy_1a_travis).
   - Scroll to the bottom and click on the green plus / add button. This adds more data fields.
 - I messed with Trello, but don't think it's worth the effort.
+- ...
 
-## Action Items
+# Action Items
+- We'd like to update the [Community Page](https://pages.nist.gov/chimad-phase-field/community) biographical sketches with more targeted content and statically served (rather than hot-linked) portraits. Visit [#589](https://github.com/usnistgov/chimad-phase-field/issues/589) for details.
+- Look at the [Engagement Plan](https://github.com/usnistgov/chimad-phase-field/projects/6) and, if you have strong opinions, help us prioritize or clarify items.
+- If your benchmark results are camping out in a GitHub gist or on your Google Drive, please consider migrating to an archival data service. Visit [#491](https://github.com/usnistgov/chimad-phase-field/issues/491) for details.
