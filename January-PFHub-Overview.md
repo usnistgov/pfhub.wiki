@@ -1,8 +1,7 @@
 # Discussion Topics
 
 ## Meta
-- Drop the chat meetings? Just have this document monthly and discuss? Please share your thoughts.
-  - T. Keller: Strongly *opposed* to dropping chat meetings. Prefer improving the monthly, hour-long, text-based format we've been using.
+- Drop the chat meetings? Just have this document monthly and discuss? Please share your thoughts in the [chat](https://gitter.im/usnistgov/chimad-phase-field).
 
 ## Announcements (in case you missed it)
 - Website title is now *PFHub: Phase Field Community Hub*.
@@ -16,3 +15,4 @@
   - Scroll to the bottom and click on the green plus / add button. This adds more data fields.
 - I messed with Trello, but don't think it's worth the effort.
 
+## Action Items
