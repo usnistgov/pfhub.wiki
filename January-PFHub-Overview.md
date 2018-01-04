@@ -8,7 +8,7 @@
 
    - Benchmark [3](https://pages.nist.gov/chimad-phase-field/benchmarks/benchmark3.ipynb/) and benchmark [4](https://pages.nist.gov/chimad-phase-field/benchmarks/benchmark4.ipynb/) specs are up
  
-   - Fixed a [bunch of bugs](https://github.com/usnistgov/chimad-phase-field/pull/598) raised at the last chat meeting. Please check to see that these have been addressed. 
+   - Fixed a [bunch of bugs](https://github.com/usnistgov/chimad-phase-field/pull/598) raised at the last chat meeting. Please check to see that these have been addressed. See these [action items](https://github.com/usnistgov/chimad-phase-field/wiki/December-Chat-Meeting#action-items)
 
    - Now using [Surge](http://surge.sh/) to publish the website for every pull request allowing us to more easily review pull requests. For example, the branch I'm currently working on is [published here](http://plausible-snow.surge.sh/).
 
@@ -16,5 +16,5 @@
 
  - I'm currently working on fixing the upload form. It can now be populated from previous simulations. See [this](http://plausible-snow.surge.sh/simulations/upload_form//?sim=fipy_1a_travis#!) using the parameters in the URL. It's populated from [this simulation](http://plausible-snow.surge.sh/simulations/display/?sim=fipy_1a_travis).
 
-# Action Items
+ - I messed with Trello, but don't think it's worth the effort.
 
