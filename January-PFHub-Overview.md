@@ -30,5 +30,11 @@
 
 ## Telcon Items
 - Trevor: tweak homepage text
-- Olle: send out overview essays for PF Basics and (separately) Benchmarks
-- Daniel: migrate us to https://pages.nist.gov/pfhub and similarly for gitter, etc., with redirects
+- Olle:
+    - send out overview essays for PF Basics and (separately) Benchmarks
+    - UQ problem on the website by 6 February (jupyter notebook?)
+- Daniel: 
+    - migrate us to https://pages.nist.gov/pfhub and similarly for gitter, etc., with redirects
+    - Problem 3 & 4 upload event
+    - Problem 5 & 6 specifications (Publication version) online by 20 February
+- Steve: MMS problem on the website by 20 January (jupyter notebook/spec)
