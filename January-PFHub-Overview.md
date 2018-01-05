@@ -29,12 +29,14 @@
 - If your benchmark results are camping out in a GitHub gist or on your Google Drive, please consider migrating to an archival data service. Visit [#491](https://github.com/usnistgov/chimad-phase-field/issues/491) for details.
 
 ## Telcon Items
-- Trevor: tweak homepage text
+- Trevor:
+    - [ ] tweak homepage text
 - Olle:
-    - send out overview essays for PF Basics and (separately) Benchmarks
-    - UQ problem on the website by 6 February (jupyter notebook?)
+    - [ ] send out overview essays for PF Basics and (separately) Benchmarks
+    - [ ] UQ problem on the website by 6 February (jupyter notebook?)
 - Daniel: 
-    - migrate us to https://pages.nist.gov/pfhub and similarly for gitter, etc., with redirects
-    - Problem 3 & 4 upload event
-    - Problem 5 & 6 specifications (Publication version) online by 20 February
-- Steve: MMS problem on the website by 20 January (jupyter notebook/spec)
+    - [ ] migrate us to https://pages.nist.gov/pfhub and similarly for gitter, etc., with redirects
+    - [ ] Problem 3 & 4 upload event
+    - [ ] Problem 5 & 6 specifications (Publication version) online by 20 February
+- Steve:
+    - [ ] MMS problem on the website by 20 January (jupyter notebook/spec)
