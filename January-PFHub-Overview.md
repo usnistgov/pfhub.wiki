@@ -2,7 +2,6 @@
 
 ## Meta
 - Drop the chat meetings? Just have this document monthly and discuss? Please share your thoughts in the [chat](https://gitter.im/usnistgov/chimad-phase-field).
-- Drop etherpads for chat meetings?
 - Other platforms, services, or media for meetings?
     - Blue Jeans
     - Slack
