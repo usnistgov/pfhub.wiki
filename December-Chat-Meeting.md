@@ -36,16 +36,15 @@ Etherpad: https://etherpad.net/p/chimad-phase-field4
 # Action Items
 
  - Daniel Wheeler
-   - Try out Trello
-   - Jon's [issue](https://github.com/usnistgov/chimad-phase-field/issues/575) with resizing website
-   - Jim [issue](https://github.com/usnistgov/chimad-phase-field/issues/581) with button for upload and upload ribbon being different and ribbon going to bottom of page on resize
+   - [x] Try out Trello
+   - [x] Jon's [issue](https://github.com/usnistgov/chimad-phase-field/issues/575) with resizing website
+   - [x] Jim [issue](https://github.com/usnistgov/chimad-phase-field/issues/581) with button for upload and upload ribbon being different and ribbon going to bottom of page on resize
  - Trevor Keller
-   - New welcome text for front page
-   - Transcribe user stories to website
-   - Document code review process
+   - [x] New welcome text for front page
+   - [ ] Transcribe user stories to website
+   - [ ] Document code review process
  - Steve DeWitt
-   - Contribute to the user stories
-   - Transcribe user stories to website
+   - [ ] Contribute to the user stories
  - Michael Tonks
-   - Contiribute to the user stories
+   - [x] Contiribute to the user stories
  
