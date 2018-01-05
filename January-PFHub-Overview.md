@@ -27,3 +27,8 @@
 - We'd like to update the [Community Page](https://pages.nist.gov/chimad-phase-field/community) biographical sketches with more targeted content and statically served (rather than hot-linked) portraits. Visit [#589](https://github.com/usnistgov/chimad-phase-field/issues/589) for details.
 - Look at the [Engagement Plan](https://github.com/usnistgov/chimad-phase-field/projects/6) and, if you have strong opinions, help us prioritize or clarify items.
 - If your benchmark results are camping out in a GitHub gist or on your Google Drive, please consider migrating to an archival data service. Visit [#491](https://github.com/usnistgov/chimad-phase-field/issues/491) for details.
+
+## Telcon Items
+- Trevor: tweak homepage text
+- Olle: send out overview essays for PF Basics and (separately) Benchmarks
+- Daniel: migrate us to https://pages.nist.gov/pfhub and similarly for gitter, etc., with redirects
