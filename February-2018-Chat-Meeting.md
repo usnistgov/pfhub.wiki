@@ -26,3 +26,4 @@ Etherpad: https://etherpad.net/p/pfhub-chat-feb-2018
    - Please try to [upload](https://pages.nist.gov/pfhub/simulations/upload_form/) some fake data (or even real data) - test it and give feedback
    - Hover over the icons next to each input and check the hover text - give some feedback
  - Working on implementing benchmark 3 landing page for workshop
+ - Benchmark 7 (Allen-Cahn MMS) is now live
