@@ -6,7 +6,7 @@ Welcome to the chimad-phase-field wiki!
 
 | Month | Agenda |
 | ----- | ------ |
-| January | [./January-PFHub-Overview] |
+| January | <./January-PFHub-Overview> |
 
 ### 2017 Chat Meetings
 
