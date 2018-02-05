@@ -2,18 +2,16 @@ Welcome to the chimad-phase-field wiki!
 
 ### 2018 Chat Meetings
 
-[relative link](./January-PFHub-Overview)
-
 | Month | Agenda |
 | ----- | ------ |
-| January | <./January-PFHub-Overview> |
+| January | [January-PFHub-Overview][./January-PFHub-Overview] |
 
 ### 2017 Chat Meetings
 
 | Month | Agenda |
 | ----- | ------ |
-| December | https://github.com/usnistgov/pfhub/wiki/December-Chat-Meeting  |
-| November | https://github.com/usnistgov/chimad-phase-field/wiki/November-Chat-Meeting  |
-| October  | https://github.com/usnistgov/chimad-phase-field/wiki/October-Chat-Meeting   |
-| September | https://github.com/usnistgov/chimad-phase-field/wiki/September-Chat-Meeting |
+| December | [December-Chat-Meeting][./December-Chat-Meeting]  |
+| November | [November-Chat-Meeting][./November-Chat-Meeting]  |
+| October  | [October-Chat-Meeting][./October-Chat-Meeting]   |
+| September | [September-Chat-Meeting][./September-Chat-Meeting] |
 
