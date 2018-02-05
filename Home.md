@@ -4,7 +4,7 @@ Welcome to the chimad-phase-field wiki!
 
 | Month | Agenda |
 | ----- | ------ |
-| February | [February-Chat-Meeting](./February-Chat-Meeting)
+| February | [February-2018-Chat-Meeting](./February-2018-Chat-Meeting)
 | January | [January-PFHub-Overview](./January-PFHub-Overview) |
 
 ### 2017 Chat Meetings
