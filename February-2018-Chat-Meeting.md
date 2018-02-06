@@ -33,3 +33,20 @@ Etherpad: https://etherpad.net/p/pfhub-chat-feb-2018
    - I had to rotate by pi / 4 to get the correct orientation?
  - [Benchmark 7](https://pages.nist.gov/pfhub/benchmarks/benchmark7.ipynb/) (Allen-Cahn MMS) is now live
  - New action items?
+
+# Action Items
+
+ - Daniel Wheeler
+   - Benchmark 3 landing
+   - Benchmark 7 landing
+   - Benchmark 4 landing
+ - Olle Heinonen
+   - get the UQ prep work written up, vetted by Andrea (and anybody else who is interested) and sent to Daniel
+ - Stephen DeWitt
+   - generating a dataset for Benchmark 7 to go on the site
+   - send out an email asking people to take a look/try BM7 before the workshop
+ - Andrea Jokisaari
+   - generating dataset for BM4 for the site
+ - Jon Guyer
+   - review odd pull requests and push some data
+ 
