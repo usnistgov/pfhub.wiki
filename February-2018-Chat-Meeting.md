@@ -17,6 +17,7 @@ Etherpad: https://etherpad.net/p/pfhub-chat-feb-2018
    - file an issue
    - review open issues, milestones
    - what do you think needs to be higher priority?
+   - review [benchmarks 5 & 6 specs](https://github.com/usnistgov/pfhub/pull/708)
  - Less variations for each benchmark
    - diluting the uploads 
    - when/if we get more uploads, then expand the variations 
@@ -26,4 +27,4 @@ Etherpad: https://etherpad.net/p/pfhub-chat-feb-2018
    - Please try to [upload](https://pages.nist.gov/pfhub/simulations/upload_form/) some fake data (or even real data) - test it and give feedback
    - Hover over the icons next to each input and check the hover text - give some feedback
  - Working on implementing benchmark 3 landing page for workshop
- - Benchmark 7 (Allen-Cahn MMS) is now live
+ - [Benchmark 7](https://pages.nist.gov/pfhub/benchmarks/benchmark7.ipynb/) (Allen-Cahn MMS) is now live
