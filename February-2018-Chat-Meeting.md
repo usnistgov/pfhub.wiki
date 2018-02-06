@@ -10,6 +10,7 @@ Etherpad: https://etherpad.net/p/pfhub-chat-feb-2018
  
  - Review agenda
    - Ask Begum to attend chat meetings?
+   - best practice for editing pfhub pages
  - [January action items](https://github.com/usnistgov/pfhub/wiki/January-PFHub-Overview#action-items)
  - Feedback
    - commit to a very small amount of feedback on the website
