@@ -24,6 +24,8 @@ Etherpad: https://etherpad.net/p/pfhub-chat-feb-2018
    - Benchmark 4 has 8 variations, currently -- too many
    - Reduce to 1 or 2 variations per benchmark
  - [January merged pull requests](https://github.com/usnistgov/pfhub/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclose+merged%3A%3E2018-01-01+)
+   - Work on the upload pages has been merged
+   - Can populate fields from previous simulations
    - Please try to [upload](https://pages.nist.gov/pfhub/simulations/upload_form/) some fake data (or even real data) - test it and give feedback
    - Hover over the icons next to each input and check the hover text - give some feedback
  - Working on implementing benchmark 3 landing page for workshop
