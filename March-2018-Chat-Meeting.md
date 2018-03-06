@@ -10,7 +10,7 @@ Etherpad: https://etherpad.net/p/pfhub-chat-march-2018
 
  - Review Agenda
 
- - [February Action Items](https://etherpad.net/p/pfhub-chat-march-2018)
+ - [February Action Items](https://github.com/usnistgov/pfhub/wiki/February-2018-Chat-Meeting#action-items)
 
  - [February merged pull requests](https://github.com/usnistgov/pfhub/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclose+merged%3A%3E2018-02-01)
    - Now at 55 uploads, slowly moving up
