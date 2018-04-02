@@ -14,7 +14,7 @@ Previous Meeting: https://github.com/usnistgov/pfhub/wiki/March-2018-Chat-Meetin
 
  - Docker build of website is almost ready
 
- - [Simple table of benchmark attributes / purpose](https://github.com/usnistgov/pfhub/issues/779)
+ - Discuss [simple table of benchmark attributes / purpose](https://github.com/usnistgov/pfhub/issues/779)
 
  - Anything else?
 
