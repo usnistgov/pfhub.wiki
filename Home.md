@@ -1,4 +1,4 @@
-Welcome to the chimad-phase-field wiki!
+Welcome to the PFHub wiki!
 
 ### 2018 Chat Meetings
 
