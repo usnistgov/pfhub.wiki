@@ -12,7 +12,7 @@ Previous Meeting: https://github.com/usnistgov/pfhub/wiki/April-2018-Chat-Meetin
 
  - Please review [this](https://github.com/usnistgov/pfhub/pull/786). Nix / Docker build of website.
 
- - Possibly use Citrine as a backend? I've been messing with the PIF schema a little bit.
+ - Possibly use Citrine as a backend? I've been messing with the [PIF](http://citrineinformatics.github.io/pif-documentation/schema_definition/index.html) schema a little bit.
 
  - Anything else?
 
