@@ -95,6 +95,19 @@ DOI or similar persistent unique identifier are preferred.
 11. Wait for your pull request to be approved, then find your landing page.
 12. The data chart should show up!
 
+## Disclaimer
+
+> Certain commercial software, services, or platforms are identified on this page
+> to foster understanding. Such identification does not imply recommendation or
+> endorsement by the National Institute of Standards and Technology, nor does it
+> imply that the materials or equipment identified are necessarily the best available
+> for the purpose.
+
+In addition, you are responsible for the integrity of your research data. Use of
+any third-party service to store your data is at your own risk. Please read the
+terms of use (or a summary thereof) and relevant documentation before entrusting
+your data to such third parties.
+
 <!-- References -->
 [aws]: https://aws.amazon.com/s3
 [fig]: https://figshare.com
