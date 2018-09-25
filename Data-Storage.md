@@ -14,14 +14,14 @@ new platforms to try are welcome.
 If you're looking for a recommendation, services that mint a
 DOI or similar persistent unique identifier are preferred.
 
-## Services
+**Services**
 
 - [Figshare](#figshare)
 - [Amazon S3](#amazon-s3)
 - [Backblaze B2](#backblaze-b2)
 
 <a name="figshare"></a>
-### [Figshare](https://figshare.com/)
+## [Figshare](https://figshare.com/)
 
 [Compatible with PFhub as of 2017-12-21](https://github.com/usnistgov/pfhub/issues/491#issuecomment-353459760)
 
@@ -41,7 +41,7 @@ DOI or similar persistent unique identifier are preferred.
 12. The data chart should show up!
 
 <a name="amazon-s3"></a>
-### [Amazon S3](https://aws.amazon.com/s3)
+## [Amazon S3](https://aws.amazon.com/s3)
 
 [Compatible with PFhub as of 2017-12-21](https://github.com/usnistgov/pfhub/issues/491#issuecomment-353486891)
 
@@ -68,7 +68,7 @@ DOI or similar persistent unique identifier are preferred.
 9. The data chart should show up!
 
 <a name="backblaze-b2"></a>
-### [Backblaze B2](https://www.backblaze.com/b2/cloud-storage.html)
+## [Backblaze B2](https://www.backblaze.com/b2/cloud-storage.html)
 
 [Compatible with PFhub as of 2017-12-21](https://github.com/usnistgov/pfhub/issues/491#issuecomment-352581961)
 
