@@ -15,6 +15,8 @@ Etherpad: https://etherpad.net/p/pfhub-chat-nov-2018
    - Now at 90 uploads
    - Link to upload history, e.g. https://pages.nist.gov/pfhub/simulations/display/?sim=PRISMS_PF_3a_faster
 
- - Include more details about simulation implementation, #881, #778, #883
+ - Include more details about simulation implementation, [#881](https://github.com/usnistgov/pfhub/issues/881), [#778](https://github.com/usnistgov/pfhub/issues/778), [#883](https://github.com/usnistgov/pfhub/issues/883)
+
+
 
  - Anything else?
