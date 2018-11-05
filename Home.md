@@ -4,6 +4,7 @@ Welcome to the PFHub wiki!
 
 | Month | Agenda |
 | ----- | ------ |
+| November | [November-2018-Chat-Meeting](./November-2018-Chat-Meeting) |
 | May   | [May-2018-Chat-Meeting](./May-2018-Chat-Meeting)
 | April | [April-2018-ChatMeeting](./April-2018-Chat-Meeting) |
 | March | [March-2018-Chat-Meeting](./March-2018-Chat-Meeting) |
