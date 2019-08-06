@@ -8,6 +8,6 @@ This is the full dependency graph for PFHub generated using Nix. The command use
       | sed '2 i\ratio=1;margin=0;' \
       | dot -T svg -o out.svg
 
-It's best viewed by downloading and viewing rather than in the browser. The bottom of the graph has the PFHub user environment. Working further up in the graph moves deeper into the dependency tree.
+It's best viewed by downloading and viewing rather than in the browser. The bottom of the graph has the PFHub user environment. Working further up in the graph moves deeper into the dependency tree. The graph is an SVG so will no lose resolution on zooming.
 
 [[dependencies.svg|Dependency Graph]]
