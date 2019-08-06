@@ -1,5 +1,3 @@
-# PFHub Dependency Graph
-
 This is the full dependency graph for PFHub generated using Nix. The command used to generate is
 
     $ nix-store -q --graph \
