@@ -7,7 +7,7 @@ PFHub Wiki Contents
 
 ## Miscellaneous
 
-<ul style="list-style: none !important;">
+<ol>
 <li>
 <details>
 <summary><b>Chat Meetings</b></summary>
@@ -25,4 +25,4 @@ PFHub Wiki Contents
 
 </details>
 </li>
-</ul>
+</ol>
