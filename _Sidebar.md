@@ -6,7 +6,6 @@ PFHub Wiki Contents
 - [[Home]]
 
 ## Miscellaneous
-
 <details>
 <summary><b><h3>Chat Meetings</h3></b></summary>
 
