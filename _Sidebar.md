@@ -9,7 +9,7 @@ PFHub Wiki Contents
 
 [[Home]]
 
-<\li>
+</li>
 <li>
 <details>
 <summary><b>Workshop Presentations</b></summary>
