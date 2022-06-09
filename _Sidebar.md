@@ -9,8 +9,9 @@ PFHub Wiki Contents
 
 - [Chat Meetings](chat-meeting-index)
 
+
 <details>
-<summary><b>Chat Meetings</b></summary>
+<summary><b><h3>Chat Meetings</h3></b></summary>
 
 - [September 2017 Chat Meeting](./September-Chat-Meeting)
 - [December 2017 Chat-Meeting](./December-Chat-Meeting)
