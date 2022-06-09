@@ -4,5 +4,5 @@ PFHub Wiki Contents
 ### Contents
 
 - [[Home]]
-- [Chat Meetings](https://github.com/usnistgov/pfhub/wiki/chat-meetings/chat-meeting-index)
-- [test](https://github.com/usnistgov/pfhub/wiki/chat-meetings/November-2018-Chat-Meeting)
+- [Chat Meetings](https://github.com/usnistgov/pfhub/wiki/chat-meeting-index)
+- [test](https://github.com/usnistgov/pfhub/wiki/November-2018-Chat-Meeting)
