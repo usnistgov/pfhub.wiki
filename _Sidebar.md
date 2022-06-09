@@ -7,7 +7,7 @@ PFHub Wiki Contents
 
 ## Miscellaneous
 
-<ul style="list-style: none;">
+<ul style="list-style: none !important;">
 <li>
 <details>
 <summary><b>Chat Meetings</b></summary>
