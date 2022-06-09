@@ -1,4 +1,22 @@
-Welcome to the PFHub wiki!
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/usnistgov/pfhub/nist-pages/images/favicon/favicon-96x96.png"
+     height="96"
+     alt="PFHub logo"
+     class="inline">
+</p>
+
+<h1> <p align="center"><sup><strong>
+PFHub: Phase Field Community Hub
+</strong></sup></p>
+</h1>
+
+<p align="center"><sup><strong>
+See the live website at <a href="https://pages.nist.gov/pfhub">pages.nist.gov/pfhub</a>.
+</strong></sup></p>
+
+Welcome to the PFHub wiki! The PFHub wiki is a place for anyone
+interested in the phase field benchmark project to add content.
 
 ### How to use this wiki
 
