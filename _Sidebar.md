@@ -7,8 +7,8 @@ PFHub Wiki Contents
 
 ## Miscellaneous
 
-<dl>
-<dt>
+<ul style="list-style: none;">
+<li>
 <details>
 <summary><b>Chat Meetings</b></summary>
 
@@ -24,5 +24,5 @@ PFHub Wiki Contents
  - [November 2018](./November-2018-Chat-Meeting)
 
 </details>
-</dt>
-</dl>
+</li>
+</ul>
