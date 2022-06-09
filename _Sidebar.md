@@ -3,7 +3,27 @@ PFHub Wiki Contents
 
 ## Main
 
-- [[Home]]
+
+<ul style="list-style-type: none;">
+<li>
+
+[[Home]]
+
+<\li>
+<li>
+<details>
+<summary><b>Workshop Presentations</b></summary>
+
+ - [Workshop VII](./2018-10-09-workshop-vii-presentations.md)
+ - [Workshop VIII](./2019-05-08-workshop-viii-presentations.md)
+ - [Workshop IX](./2019-11-18-workshop-ix-presentations.md)
+ - [Workshop X](./2020-04-21-workshop-x-presentations.md)
+
+</details>
+</li>
+</ul>
+
+
 
 ## Miscellaneous
 
