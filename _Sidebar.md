@@ -6,6 +6,9 @@ PFHub Wiki Contents
 - [[Home]]
 
 ## Miscellaneous
+
+<ul>
+<li>
 <details>
 <summary><b><h3>Chat Meetings</h3></b></summary>
 
@@ -21,3 +24,5 @@ PFHub Wiki Contents
  - [November 2018](./November-2018-Chat-Meeting)
 
 </details>
+</li>
+</ul>
