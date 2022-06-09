@@ -14,10 +14,10 @@ PFHub Wiki Contents
 <details>
 <summary><b>Workshop Presentations</b></summary>
 
- - [Workshop VII](./2018-10-09-workshop-vii-presentations.md)
- - [Workshop VIII](./2019-05-08-workshop-viii-presentations.md)
- - [Workshop IX](./2019-11-18-workshop-ix-presentations.md)
- - [Workshop X](./2020-04-21-workshop-x-presentations.md)
+ - [Workshop VII](./2018-10-09-workshop-vii-presentations)
+ - [Workshop VIII](./2019-05-08-workshop-viii-presentations)
+ - [Workshop IX](./2019-11-18-workshop-ix-presentations)
+ - [Workshop X](./2020-04-21-workshop-x-presentations)
 
 </details>
 </li>
