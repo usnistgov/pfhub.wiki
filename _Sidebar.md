@@ -18,10 +18,18 @@ PFHub Wiki Contents
 </ul>
 </details>
 </li>
+</ul>
+
+- blah1
+- blah2
+- blah3
+
 <li><a href="./publications">Benchmark Publications</a></li>
 <li><a href="./presentations">Benchmark Presentations</a></li>
 <li><a href="./vorhees-lectures">Peter Voorhees Phase Field Lectures</a></li>
 <li><a href="./data-storage">PFHub Upload Data Storage</a></li>
+
+<ul>
 <li>
 <details>
    <summary><b>Chat Meetings</b></summary>
