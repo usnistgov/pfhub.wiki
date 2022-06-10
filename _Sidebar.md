@@ -3,7 +3,7 @@ PFHub Wiki Contents
 
 ## Main
 
-<ul style="list-style-type: none;">
+<ul>
 <li>
 
 [[Home]]
@@ -25,16 +25,6 @@ PFHub Wiki Contents
 </li>
 <li>
 [Benchmark Presentations](presentations)
-</li>
-<li>
-
-[Peter Vorhees Phase Field Lectures](vorhees-lectures)
-
-</li>
-<li>
-
-[Peter Voorhees Phase Field Lectures](voorhees-lectures)
-
 </li>
 <li>
 
