@@ -22,7 +22,7 @@ Conversion notes:
 ----->
 
 
-**Phase Field Best Practices (cont. discussion from PFXII) **
+## **Phase Field Best Practices (cont. discussion from PFXII)**
 
 **Schedule (Times in CT)**
 
