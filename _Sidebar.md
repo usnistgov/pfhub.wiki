@@ -27,20 +27,11 @@ PFHub Wiki Contents
 <a href="./presentations">Benchmark Presentations</a>
 </li>
 <li>
-
-[Peter Voorhees Phase Field Lectures](voorhees-lectures)
-
+<a href="./vorhees-lectures">Peter Voorhees Phase Field Lectures</a>
 </li>
 <li>
-
-[PFHub Upload Data Storage](data-storage)
-
+<a href="./data-storage">PFHub Upload Data Storage</a>
 </li>
-</ul>
-
-## Miscellaneous
-
-<ul style="list-style-type: none;">
 <li>
 <details>
 <summary><b>Chat Meetings</b></summary>
