@@ -1,12 +1,9 @@
 PFHub Wiki Contents
 ===================
 
+- [[Home]]
+
 <ul>
-<li>
-
-[[Home]]
-
-</li>
 <li>
 <details>
 <summary><b>Workshop Presentations</b></summary>
@@ -44,7 +41,3 @@ PFHub Wiki Contents
    </details>
 </li>
 </ul>
-
-- blah
-- blah2
-- blah3
