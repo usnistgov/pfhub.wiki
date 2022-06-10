@@ -6,7 +6,7 @@ PFHub Wiki Contents
 - [Benchmark Presentations](./presentations)
 - [Peter Voorhees Phase Field Lectures](./vorhees-lectures)
 - [PFHub Upload Data Storage](./data-storage)
-
+- [Best Practices Guide Discussion](./best-practices-guide)
 <ul>
 <li>
 <details>
