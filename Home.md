@@ -20,7 +20,35 @@ interested in the phase field benchmark project to add content.
 
 ### How to use this wiki
 
-#### Maths
+The best place to start is with the [GitHub wiki
+docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis). Please
+[open an issue]() if you can't edit the wiki, but would like
+to. Remeber that the GitHub wiki supports a varietly of wiki markup,
+not just Markdown. Maths isn't native to the GitHub wiki so, see [this
+stackoverflow
+question](https://stackoverflow.com/questions/22236977/latex-math-in-github-wikis)
+and [this
+one](https://stackoverflow.com/questions/11256433/how-to-show-math-equations-in-general-githubs-markdownnot-githubs-blog). There
+are many solutions, however, the one that seems easist is using the
+GitHub image math renderer. Basically, using this HTML snippet,
+
+    <img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
+
+gives you
+
+<img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
+
+Apprently, there is now [support for maths](https://nschloe.github.io/2022/05/20/math-on-github.html). So,
+
+    $$ e^{i \pi} = -1 $$
+
+gives
+
+$$ e^{i \pi} = -1 $$
+
+and inline works, $ e^{i \pi} = -1 $
+
+
 
 ### Workshop Presentations
 
