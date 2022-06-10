@@ -35,7 +35,7 @@ PFHub Wiki Contents
 - [Something](something)
 - blah
 
-<details>
+- <details>
 <summary><b>Chat Meetings</b></summary>
 
  - [September 2017](./September-Chat-Meeting)
