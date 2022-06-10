@@ -24,7 +24,7 @@ PFHub Wiki Contents
 <a href="./2020-04-21-workshop-x-presentations">Workshop X</a>
 </li>
 </ul>
-</details>
+</details>&nbsp;
 </li>
 <li>
 <a href="./publications">Benchmark Publications</a>
