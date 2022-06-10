@@ -21,7 +21,9 @@ PFHub Wiki Contents
 - [Benchmark Presentations](./presentations)
 - [Peter Voorhees Phase Field Lectures](./vorhees-lectures)
 - [PFHub Upload Data Storage](./data-storage)
-- <details>
+
+<li>
+<details>
    <summary><b>Chat Meetings</b></summary>
 
    - [September 2017](./September-Chat-Meeting)
@@ -35,4 +37,5 @@ PFHub Wiki Contents
    - [May 2018](./May-2018-Chat-Meeting)
    - [November 2018](./November-2018-Chat-Meeting)
 
-  </details>
+</details>
+</li>
