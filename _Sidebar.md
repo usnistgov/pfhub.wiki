@@ -24,8 +24,7 @@ PFHub Wiki Contents
 <a href="./publications">Benchmark Publications</a>
 </li>
 <li>
-
-[Benchmark Presentations](presentations)
+<a href="./presentations">Benchmark Presentations</a>
 </li>
 <li>
 
