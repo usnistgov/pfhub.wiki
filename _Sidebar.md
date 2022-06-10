@@ -22,6 +22,7 @@ PFHub Wiki Contents
 - [Peter Voorhees Phase Field Lectures](./vorhees-lectures)
 - [PFHub Upload Data Storage](./data-storage)
 
+<ul>
 <li>
 <details>
    <summary><b>Chat Meetings</b></summary>
@@ -39,3 +40,4 @@ PFHub Wiki Contents
 
 </details>
 </li>
+</ul>
