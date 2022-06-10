@@ -38,9 +38,7 @@ gives you
 
 <img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
 
-<br>
-Apparently, there is now [support for
-maths](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions). So,
+Apparently, there is now [support for maths](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions). So,
 
     $$ e^{i \pi} = -1 $$
 
