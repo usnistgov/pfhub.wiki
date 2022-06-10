@@ -24,8 +24,8 @@ The best place to start is with the [GitHub wiki
 docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis). Please
 [open an issue]() if you can't edit the wiki, but would like
 to. Remember that the GitHub wiki supports a variety of wiki markup,
-not just Markdown. Math isn't native to the GitHub wiki so, see [this
-stackoverflow
+not just Markdown. Math isn't native to the GitHub wiki (or wasn't
+until very recently), see [this stackoverflow
 question](https://stackoverflow.com/questions/22236977/latex-math-in-github-wikis)
 and [this
 one](https://stackoverflow.com/questions/11256433/how-to-show-math-equations-in-general-githubs-markdownnot-githubs-blog). There
@@ -38,11 +38,12 @@ gives you
 
 <img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
 
-Apparently, there is now [support for maths](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions). So,
+That should be adequate depending on home much custom math we require.
+Apparently, there is now native [support for maths](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions). So,
 
     $$ e^{i \pi} = -1 $$
 
-should work
+should work and give
 
 $$ e^{i \pi} = -1 $$
 
