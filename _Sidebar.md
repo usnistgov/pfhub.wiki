@@ -1,8 +1,6 @@
 PFHub Wiki Contents
 ===================
 
-## Main
-
 <ul>
 <li>
 
