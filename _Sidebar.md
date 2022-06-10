@@ -33,7 +33,7 @@ PFHub Wiki Contents
 </ul>
 
  - hello
- - [Something](something)
+ - [Something](something) &nbsp;
  - blah
  - <details>
    <summary><b>Chat Meetings</b></summary>
