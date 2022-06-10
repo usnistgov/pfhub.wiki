@@ -38,7 +38,7 @@ GitHub image math renderer. Basically, using this HTML snippet,
 
 gives you
 
-<img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1"><br><br>
+<img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1"><br>
 
 That approach is quite limiting, but will have to do for
 now. Apparently, there is now native [support for maths](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions),
