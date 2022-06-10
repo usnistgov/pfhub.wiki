@@ -32,11 +32,11 @@ PFHub Wiki Contents
 </li>
 </ul>
 
-- hello
-- [Something](something)
-- blah
-- <details>
-  <summary><b>Chat Meetings</b></summary>
+ - hello
+ - [Something](something)
+ - blah
+ - <details>
+   <summary><b>Chat Meetings</b></summary>
 
    - [September 2017](./September-Chat-Meeting)
    - [October 2017](./October-Chat-Meeting)
@@ -49,8 +49,8 @@ PFHub Wiki Contents
    - [May 2018](./May-2018-Chat-Meeting)
    - [November 2018](./November-2018-Chat-Meeting)
 
-  </details>
-
+   </details>
+ - wow
 
 
 <ul>
