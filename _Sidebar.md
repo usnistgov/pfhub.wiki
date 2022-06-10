@@ -25,6 +25,17 @@ PFHub Wiki Contents
 <ul>
 <li>
 <details>
+<summary><b>Workshop Presentations</b></summary>
+<ul>
+<li><a href="./2018-10-09-workshop-vii-presentations">Workshop VII</a></li>
+<li><a href="./2019-05-08-workshop-viii-presentations">Workshop VIII</a></li>
+<li><a href="./2019-11-18-workshop-ix-presentations">Workshop IX</a></li>
+<li><a href="./2020-04-21-workshop-x-presentations">Workshop X</a></li>
+</ul>
+</details>
+</li>
+<li>
+<details>
    <summary><b>Chat Meetings</b></summary>
 
    - [September 2017](./September-Chat-Meeting)
