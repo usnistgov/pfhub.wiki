@@ -66,7 +66,7 @@ Conversion notes:
     * Identify relevant conservation laws and symmetries for your model and carefully ensure they are respected even after long times
     * Start small and add complexity. Add pieces to the model one part at a time during debugging. Check to see if it is working, then add more, then test again.
     * Have an expectation going in (back of the envelope, consider basic physics) and if it doesn’t do that, figure out why.
-* **Data generation and curation **- **Trevor Keller, Daniel Wheeler**
+* **Data generation and curation** - **Trevor Keller, Daniel Wheeler**
     * Save the data from your published work as much as possible, with meta data
     * Save the inputs used to produce the results from all your published work
 * **Software** - **Jon Guyer, Daniel Schwen**
@@ -85,7 +85,7 @@ Conversion notes:
     * Assume your results are wrong until you prove to yourself they are right
         * Test rotations, translations, etc.; Purposely misalign problem with the mesh and see impact of result
         * Understand the kinetic behavior you are modeling. Have something to compare against.
-* **Result Dissemination** -** Mike Tonks, Damien Tourret**
+* **Result Dissemination** - **Mike Tonks, Damien Tourret**
     * For postprocessing and plotting:
         * If you nondimensionalize your model, dimensionalize your results before plotting
         * Use automated scripts as much as feasible, or use a well-defined and documented reproducible protocol, reducing the amount of "manual" operations to a minimum.
@@ -103,7 +103,7 @@ Conversion notes:
 
 
 * Have list of best practices on the site
-    * List them in a logical order, in terms of steps to walk through** **
+    * List them in a logical order, in terms of steps to walk through
 * Have annotated examples illustrating WHY the BPs are so important. **Demonstrate, don’t just state it**. Show what goes wrong when you don’t do it.
 * Troubleshooting section?
     * Ideas on model
@@ -117,14 +117,14 @@ Conversion notes:
     1. Built-in wiki on PFHub
     2. Migrate a wiki to Github
 2. What
-    3. Mandatory: Start with the items we have above
+    1. Mandatory: Start with the items we have above
     4. Mandatory: Examples of it working and examples of it going wrong
     5. Optional: Use the benchmark problems whenever possible
     6. Optional: References to books and papers
     7. Optional: Links to other online resources
     8. Optional: Lessons learned from in-process problems/gold standards
 3. Structure
-    9. Top level best practices page
+    1. Top level best practices page
     10. Separate page for each high-level topic
 
 **_Due Dates_**
