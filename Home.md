@@ -63,8 +63,8 @@ are available.
 ### Phase Field Benchmark / PFHub publications
 
 The main task of the phase field working group is to generate phase
-field benchmark problems and create canaonical solutuson to these
-bencharmks. Here is a list of the publications concerning the
+field benchmark problems and create canonical solutions to these
+benchmarks. Here is a list of the publications concerning the
 benchmarks and associated website.
 
 <details>
@@ -80,7 +80,10 @@ benchmarks and associated website.
 </ul>
 </details>
 
-### Phase Field best practices guide
+### Phase Field Best Practices Guide
+
+The phase field working group is developing a phase field best
+practices guide. The intial ideas for the guide are [here](best-practices-guide)).
 
 ### Admin
 
