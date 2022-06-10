@@ -21,8 +21,7 @@ PFHub Wiki Contents
 </details>
 </li>
 <li>
-
-[Benchmark Publications](publications)
+<a href="./publications">Benchmark Publications</a>
 </li>
 <li>
 
