@@ -30,8 +30,9 @@ interested in the phase field benchmark project to add content.
 
 ### Wiki Admin
 
-Note that the GitHub wiki does allow sub-directories, however, the page
-names are flat.
+Note that the GitHub wiki does allow sub-directories, however, the
+page names are flat (i.e. each file name needs to be unique regardless
+of directory).
 
 #### Generating TOC
 

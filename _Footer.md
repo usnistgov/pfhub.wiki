@@ -1,1 +1,1 @@
-[PFHub Contributors](https://github.com/usnistgov/pfhub/graphs/contributors) | [NIST License](https://github.com/usnistgov/pfhub/blob/nist-pages/LICENSE.md) | <img src="https://raw.githubusercontent.com/usnistgov/pfhub/master/images/logo-2x.png" alt="NIST" width="70"/> |<img src="https://raw.githubusercontent.com/usnistgov/pfhub/master/images/ChiMaD_Final.svg" alt="CHiMaD" width="70">
+[PFHub Contributors](https://github.com/usnistgov/pfhub/graphs/contributors) | [NIST License](https://github.com/usnistgov/pfhub/blob/nist-pages/LICENSE.md)
