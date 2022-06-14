@@ -1,3 +1,5 @@
+Nana Ofori-Opuku, Jim Warren, Pierre-Clement Simon
+
 * Review the literature
   * Start with a careful lit review and see what others have done.
   * Take the time to understand the derivations from the literature.
