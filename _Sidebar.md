@@ -9,7 +9,7 @@ PFHub Wiki Contents
 - [Phase-Field Method Best Practices](./Phase-Field-Method-Best-Practices)
   - [Model Formulation](./Model-Formulation)
   - [Numerical Implementation](./Numerical-Implementation)
-  - [Data Generation and Curation(./Data-Generation-and-Curation)
+  - [Data Generation and Curation](./Data-Generation-and-Curation)
   - [Software Development](./Software-Development)
   - [Problem Setup](./Problem-Setup)
   - [Result Dissemination](./Result-Dissemination)
