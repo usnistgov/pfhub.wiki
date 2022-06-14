@@ -22,7 +22,7 @@ Conversion notes:
 ----->
 
 
-## **Best Practices When Using the Phase Field Method**
+## **Best Practices When Using the Phase-Field Method**
 While the phase-field method is a powerful tool for modeling microstructure evolution, the value gained by its use depends on how it is used. The PF Hub community has compiled a set of **Best Practices** that help to ensure the best outcomes from your use of the phase-field method.
 
 * **Model formulation** - **Nana Ofori-Opuku, Jim Warren, Pierre-Clement Simon**
