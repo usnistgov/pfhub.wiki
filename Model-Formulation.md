@@ -1,0 +1,22 @@
+* Review the literature
+  * Start with a careful lit review and see what others have done.
+  * Take the time to understand the derivations from the literature.
+  * Consider good examples from the literature (Can we list these on PFHub?)
+* Clearly define the equations, parameters, initial conditions, and boundary conditions
+  * Think through the definition of every variable. Determine the best independent variable.
+  * Clearly define and pose your physical problem before solving (Show example)
+  * Complete dimensional analysis and understanding relevant scales; state the reference frame
+  * Plot your free energy before implementing it
+  * Consider the impact of interpolation functions, barrier functions, etc.
+  * Consider every boundary term and make sure you aren’t eliminating important terms. Check the fluxes (add benchmark problem or discussion to Poisson problem?)
+  * (Show examples on PFHub, possibly benchmark problems?)
+* Be mindful of your assumptions and approximations
+  * If possible, run a small test problem with and without approximations and to quantify their impact
+  * Consider how approximations change in different dimensions and symmetries
+  * If possible, avoid assuming symmetry to reduce the complexity of your problem
+* Carefully consider your length and time scales
+  * Identify the smallest feature size of interest in your problem
+  * Identify the smallest length scales of interest for all physics and consider how they interact
+  * Identify the smallest time scale of interest in your problem
+* Non-dimensionalization
+  * It gets MUCH harder with coupled physics, so be careful
