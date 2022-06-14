@@ -22,20 +22,8 @@ Conversion notes:
 ----->
 
 
-## **Phase Field Best Practices (cont. discussion from PFXII)**
-
-**Schedule (Times in CT)**
-
-
-
-* 2:15 PM – Review list of itemized best practices from our last meeting
-* 2:30 PM – Discussion: How do we best utilize PFHub as a resource for best practices?
-* 3:00 PM – Discussion: Plan collective writing of best practices and assign teams with a lead
-* 3:20 PM – Set tentative procedure and dates for getting PF Best Practices on the PFHub website.
-
-**Phase Field Best Practices (cleaned up and itemized list)**
-
-
+## **Best Practices When Using the Phase Field Method**
+While the phase-field method is a powerful tool for modeling microstructure evolution, the value gained by its use depends on how it is used. The PF Hub community has compiled a set of **Best Practices** that help to ensure the best outcomes from your use of the phase-field method.
 
 * **Model formulation** - **Nana Ofori-Opuku, Jim Warren, Pierre-Clement Simon**
     * Review the literature
