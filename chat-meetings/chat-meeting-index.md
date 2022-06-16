@@ -19,4 +19,3 @@ Welcome to the PFHub wiki!
 | November | [November-Chat-Meeting](./November-Chat-Meeting)  |
 | October  | [October-Chat-Meeting](./October-Chat-Meeting)   |
 | September | [September-Chat-Meeting](./September-Chat-Meeting) |
-
