@@ -2,8 +2,7 @@ PFHub Wiki Contents
 ===================
 
 - [[Home]]
-- [Benchmark Publications](./publications)
-- [Benchmark Presentations](./presentations)
+- [Benchmark Presentations](./Benchmark-Presentations)
 - [Peter Voorhees Phase Field Lectures](./vorhees-lectures)
 - [PFHub Upload Data Storage](./data-storage)
 - [Phase-Field Method Best Practices](./Phase-Field-Method-Best-Practices)
