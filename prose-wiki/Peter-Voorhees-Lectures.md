@@ -1,15 +1,13 @@
----
-layout: wiki
-title: Phase Field Lectures
-published: true
----
-
 ## Overview
 
-<div class="flow-text describe">
-  Global Initiative of Academic Networks (GIAN) course on Phase Field
-  Modelling by Peter Voorhees at IITB in March 2018.
-</div>
+Global Initiative of Academic Networks (GIAN) course on Phase Field
+Modelling by Peter Voorhees at IITB in March 2018.
+
+[Lecture 1: Regular solution model for phase separating and ordering
+systems; Failure of classical diffusion equation for systems that
+undergo spinodal decomposition.](https://www.youtube.com/embed/3Nt5hS8S2qY)
+
+
 
 {% assign counter = 0 %}
 
