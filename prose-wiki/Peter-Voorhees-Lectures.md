@@ -9,12 +9,12 @@ undergo spinodal decomposition.](https://www.youtube.com/embed/3Nt5hS8S2qY)
 
 [Lecture 2: Mathematical preliminaries: Taylor expansion of free
 energy, Gauss' theorem, group theory, and variational
-calculus.](https://www.youtube.com/embed/W02PH1fZJgw")
+calculus.](https://www.youtube.com/embed/W02PH1fZJgw)
 
 [Lecture 3: Modification of classical diffusion equation for systems
 that undergo spinodal decomposition; Cahn-Hilliard equation and the
 linear stability
-analysis.](https://www.youtube.com/embed/CQwhvEn5VNI")
+analysis.](https://www.youtube.com/embed/CQwhvEn5VNI)
 
 [Lecture 4: Analytical solution of Cahn-Hilliard equation in 1-D;
 Interface width and interfacial energy and their scaling with
