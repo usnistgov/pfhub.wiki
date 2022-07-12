@@ -7,23 +7,35 @@ Modelling by Peter Voorhees at IITB in March 2018.
 systems; Failure of classical diffusion equation for systems that
 undergo spinodal decomposition.](https://www.youtube.com/embed/3Nt5hS8S2qY)
 
+[Lecture 2: Mathematical preliminaries: Taylor expansion of free
+energy, Gauss' theorem, group theory, and variational
+calculus.](https://www.youtube.com/embed/W02PH1fZJgw")
 
+[Lecture 3: Modification of classical diffusion equation for systems
+that undergo spinodal decomposition; Cahn-Hilliard equation and the
+linear stability
+analysis.](https://www.youtube.com/embed/CQwhvEn5VNI")
 
-{% assign counter = 0 %}
+[Lecture 4: Analytical solution of Cahn-Hilliard equation in 1-D;
+Interface width and interfacial energy and their scaling with
+simulation parameters.](https://www.youtube.com/embed/xj4p8q_5j-k)
 
-<div class="container">
-  {% for vid in site.data.voorhees-lectures %}
-  {% assign counter = counter | plus: 1 %}
-  <div class="card large light-green lighten-4">
-    <h2 class="card-title"> Lecture {{ counter }} </h2>
-    <div class="flow-text">
-      {{ vid.caption }}
-    </div>
-    <iframe
-     width="620"
-     height="315"
-     src="https://www.youtube.com/embed/{{ vid.hash }}">
-    </iframe>
-  </div>
-  {% endfor %}
-</div>
+[Lecture 5: Order-disorder transformation and Allen-Cahn equation;
+Analytical solution of Allen-Cahn in 1-D; Characterization of the tanh
+solution for the Allen-Cahn
+equation.](https://www.youtube.com/embed/b3ktTywqIwM)
+
+[Lecture 6: Coherent misfitting precipitates; Eshelby problem;
+Khachaturyan's generalization.
+](https://www.youtube.com/embed/K_2XYkT-qV4)
+
+[Lecture 7: Introduction to asymptotic analysis; Derivation of motion
+by mean curvature from phase-field models of grain
+growth.](https://www.youtube.com/embed/H7E5cWksKi4)
+
+[Lecture 8: Finite difference and spectral implementation of
+Allen-Cahn equation (order-disorder transformation, grain growth).
+](https://www.youtube.com/embed/frLcPnWdDlE)
+
+[Lecture 9: Incorporating elastic stress effects into phase-field
+models.](https://www.youtube.com/embed/Oqg_9tU_DRY)
