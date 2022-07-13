@@ -25,7 +25,7 @@ below](#how-to-use-this-wiki).
 Links to nearly all the presentations from Workshop VII through to X
 are available.
 
-- [Workshop VII](./2018-10-09-workshop-vii-presentations)
+- [Workshop VII](./Workshop-VII-Presentations)
 - [Workshop VIII](./2019-05-08-workshop-viii-presentations)
 - [Workshop IX](./2019-11-18-workshop-ix-presentations)
 - [Workshop X](./2020-04-21-workshop-x-presentations)
