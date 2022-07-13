@@ -1,5 +1,3 @@
-** May 08 - 10, 2019 **
-
 <img src="https://github.com/usnistgov/pfhub/blob/9c3a8ec6252bcf571f0941f041aa84d8a786bc00/images/CHiMaDPF8-Photo.png" alt="PF8 photo" style="max-width:50%; max-height:50%">
 
 ## Meeting Agenda
