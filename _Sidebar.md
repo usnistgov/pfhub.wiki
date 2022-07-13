@@ -14,7 +14,7 @@ PFHub Wiki Contents
   - [Result Dissemination](./Result-Dissemination)
 - Workshop Presentations
   - [Workshop VII](./Workshop-VII-Presentations)
-  - [Workshop VIII](./2019-05-08-workshop-viii-presentations)
+  - [Workshop VIII](./Workshop-VIII-Presentations)
   - [Workshop IX](./2019-11-18-workshop-ix-presentations)
   - [Workshop X](./2020-04-21-workshop-x-presentations)
   - [Workshop XIII](./workshop-xiii-presentations)
