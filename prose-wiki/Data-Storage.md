@@ -1,10 +1,3 @@
----
-title: "Simulation Data Storage"
-layout: wiki
----
-
-## Data Storage
-
 Before submitting a benchmark result to PFHub, you are expected to store your data in a
 publicly-accessible location. There are several online services that provide archival storage on a
 platform compatible with the PFHub back-end. These are outlined below.
