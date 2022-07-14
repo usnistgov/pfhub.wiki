@@ -30,13 +30,16 @@ gather feedback on the existing problems.
   [agenda](https://github.com/usnistgov/pfhub/blob/9c3a8ec6252bcf571f0941f041aa84d8a786bc00/docs/CHiMaD_PhaseFieldWorkshop.pdf).
 
 - Workshop II; Oct 15-17, 2015;
-  [agenda](https://github.com/usnistgov/pfhub/blob/9c3a8ec6252bcf571f0941f041aa84d8a786bc00/docs/PhaseFieldII_Booklet.pdf)
+  [agenda](https://github.com/usnistgov/pfhub/blob/9c3a8ec6252bcf571f0941f041aa84d8a786bc00/docs/PhaseFieldII_Booklet.pdf),
+  [hackathon](https://pages.nist.gov/pfhub/hackathons/hackathon1/index.ipynb/)
 
 - Workshop III; May 3-5, 2016;
-  [agenda](https://github.com/usnistgov/pfhub/blob/9c3a8ec6252bcf571f0941f041aa84d8a786bc00/docs/Phase_Field_III_Booklet.pdf)
+  [agenda](https://github.com/usnistgov/pfhub/blob/9c3a8ec6252bcf571f0941f041aa84d8a786bc00/docs/Phase_Field_III_Booklet.pdf),
+  [hackathon](https://pages.nist.gov/pfhub/hackathons/hackathon2/index.ipynb/)
 
 - Workshop IV; Jan 18-20, 2017;
-  [agenda](https://github.com/usnistgov/pfhub/blob/9c3a8ec6252bcf571f0941f041aa84d8a786bc00/docs/phase_field_IV.pdf)
+  [agenda](https://github.com/usnistgov/pfhub/blob/9c3a8ec6252bcf571f0941f041aa84d8a786bc00/docs/phase_field_IV.pdf),
+  [hackathon](https://pages.nist.gov/pfhub/hackathons/hackathon3/index.ipynb/)
 
 - Workshop V; Aug 1-3, 2017;
   [agenda](https://drive.google.com/file/d/1C6BUSIBpUK4mTItjjJvzLGYeDgOd4U7C/view?usp=sharing)
