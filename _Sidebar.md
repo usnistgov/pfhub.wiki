@@ -17,7 +17,8 @@ PFHub Wiki Contents
   - [Workshop VIII](./Workshop-VIII-Presentations)
   - [Workshop IX](./Workshop-IX-Presentations)
   - [Workshop X](./Workshop-X-Presentations)
-  - [Workshop XIII](./workshop-xiii-presentations)
+  - [Workshop XIII](./Workshop-XIII-Presentations)
+
 - Chat Meetings
   - [September 2017](./September-Chat-Meeting)
   - [October 2017](./October-Chat-Meeting)

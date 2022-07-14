@@ -60,6 +60,8 @@ gather feedback on the existing problems.
   [agenda](https://github.com/usnistgov/pfhub/blob/9c3a8ec6252bcf571f0941f041aa84d8a786bc00/docs/CHiMaDPFX-Virtual.pdf),
   [presentations](./Workshop-X-Presentations)
 
+- Workshop XIII; May 10-12, 2022; [presentations](./Workshop-XIII-Presentations)
+
 ### Phase Field Benchmark / PFHub publications
 
 The main task of the phase field working group is to generate phase
