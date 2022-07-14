@@ -4,7 +4,7 @@ PFHub Wiki Contents
 - [[Home]]
 - [Benchmark Presentations](./Benchmark-Presentations)
 - [Peter Voorhees Phase Field Lectures](./Peter-Voorhees-Lectures)
-- [PFHub Upload Data Storage](./data-storage)
+- [PFHub Upload Data Storage](./Data-Storage)
 - [Phase-Field Method Best Practices](./Phase-Field-Method-Best-Practices)
   - [Model Formulation](./Model-Formulation)
   - [Numerical Implementation](./Numerical-Implementation)
