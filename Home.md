@@ -60,15 +60,18 @@ gather feedback on the existing problems.
   [agenda](https://github.com/usnistgov/pfhub/blob/9c3a8ec6252bcf571f0941f041aa84d8a786bc00/docs/CHiMaDPFX-Virtual.pdf),
   [presentations](./Workshop-X-Presentations)
 
-- Workshop XI; ???; [presentations](./Workshop-XI-Presentations)
-- Workshop XII; Nov 2-4; 2021;
+- Workshop XI; Apr 26-27, May 3-4, 2021;
+  [agenda](https://github.com/usnistgov/pfhub/blob/ce2de397515fef7eec04b46aa82a6a2393764be9/docs/CHiMaD_PF-XI_final-agenda.pdf),
+  [presentations](./Workshop-XI-Presentations)
+
+- Workshop XII; Nov 2-4, 2021;
   [agenda](https://github.com/usnistgov/pfhub/blob/a9b4ae501cf6df8d2a0eb29592ccf5f7b311cfa1/docs/CHiMaD_PFXII_FinalAgenda.pdf),
   [notes](https://github.com/usnistgov/pfhub/blob/1c69dafe00e4434821cd1aae23df851f33c649ae/docs/CHiMaD%20PF%20XI%20workshop%20discussion%20notes.pdf)
 
 - Workshop XIII; May 10-12, 2022;
   [presentations](./Workshop-XIII-Presentations)
 
-- Workshop IV; Oct 25-27, 2022
+- Workshop XIV; Oct 25-27, 2022
 
 ### Phase Field Benchmark / PFHub publications
 
