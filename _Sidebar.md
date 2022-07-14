@@ -15,7 +15,7 @@ PFHub Wiki Contents
 - Workshop Presentations
   - [Workshop VII](./Workshop-VII-Presentations)
   - [Workshop VIII](./Workshop-VIII-Presentations)
-  - [Workshop IX](./2019-11-18-workshop-ix-presentations)
+  - [Workshop IX](./Workshop-IX-Presentations)
   - [Workshop X](./2020-04-21-workshop-x-presentations)
   - [Workshop XIII](./workshop-xiii-presentations)
 - Chat Meetings
