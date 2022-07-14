@@ -28,7 +28,7 @@ are available.
 - [Workshop VII](./Workshop-VII-Presentations)
 - [Workshop VIII](./Workshop-VIII-Presentations)
 - [Workshop IX](./Workshop-IX-Presentations)
-- [Workshop X](./2020-04-21-workshop-x-presentations)
+- [Workshop X](./Workshop-X-Presentations)
 - [Workshop XIII](./workshop-xiii-presentations)
 
 
