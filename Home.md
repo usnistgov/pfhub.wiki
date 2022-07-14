@@ -20,17 +20,45 @@ interested in the phase field benchmark project to add content. If
 you're new to the GitHub wiki, see the [guide
 below](#how-to-use-this-wiki).
 
-### Workshop Presentations
+### Workshops
 
-Links to nearly all the presentations from Workshop VII through to X
-are available.
+An integral component of the benchmarking effort are the twice yearly
+workshops. These workshops help to develop new benchmark problems and
+gather feedback on the existing problems.
 
-- [Workshop VII](./Workshop-VII-Presentations)
-- [Workshop VIII](./Workshop-VIII-Presentations)
-- [Workshop IX](./Workshop-IX-Presentations)
-- [Workshop X](./Workshop-X-Presentations)
-- [Workshop XIII](./workshop-xiii-presentations)
+- Workshop I; Jan 9-10, 2015;
+  [agenda](https://github.com/usnistgov/pfhub/blob/9c3a8ec6252bcf571f0941f041aa84d8a786bc00/docs/CHiMaD_PhaseFieldWorkshop.pdf).
 
+- Workshop II; Oct 15-17, 2015;
+  [agenda](https://github.com/usnistgov/pfhub/blob/9c3a8ec6252bcf571f0941f041aa84d8a786bc00/docs/PhaseFieldII_Booklet.pdf)
+
+- Workshop III; May 3-5, 2016;
+  [agenda](https://github.com/usnistgov/pfhub/blob/9c3a8ec6252bcf571f0941f041aa84d8a786bc00/docs/Phase_Field_III_Booklet.pdf)
+
+- Workshop IV; Jan 18-20, 2017;
+  [agenda](https://github.com/usnistgov/pfhub/blob/9c3a8ec6252bcf571f0941f041aa84d8a786bc00/docs/phase_field_IV.pdf)
+
+- Workshop V; Aug 1-3, 2017;
+  [agenda](https://drive.google.com/file/d/1C6BUSIBpUK4mTItjjJvzLGYeDgOd4U7C/view?usp=sharing)
+
+- Workshop VI; Feb 20-22, 2018;
+  [agenda](https://drive.google.com/file/d/1ui366pmXzpFIccS62wRi6Oa35AbKx_yC/view?usp=sharing)
+
+- Workshop VII; Sep 25-27, 2018;
+  [agenda](https://drive.google.com/file/d/1uqQ7_LXLIwPV_OFNMIPaGvagwD2iB-Ec/view?usp=sharing),
+  [presentations](./Workshop-VII-Presentations)
+
+- Workshop VIII; Apr 23-25, 2019;
+  [agenda](https://github.com/usnistgov/pfhub/blob/9c3a8ec6252bcf571f0941f041aa84d8a786bc00/docs/CHiMaDPhaseField8-Agenda.pdf),
+  [presentations](./Workshop-VIII-Presentations)
+
+- Workshop IX; Nov 5-7, 2019;
+  [agenda](https://drive.google.com/file/d/1VeMtjTHf4urPJsRM-dar6-mckPnpTO2D/view?usp=sharing),
+  [presentations](./Workshop-IX-Presentations)
+
+- Workshop X; Apr 21-22, 2020;
+  [agenda](https://github.com/usnistgov/pfhub/blob/9c3a8ec6252bcf571f0941f041aa84d8a786bc00/docs/CHiMaDPFX-Virtual.pdf),
+  [presentations](./Workshop-X-Presentations)
 
 ### Phase Field Benchmark / PFHub publications
 
