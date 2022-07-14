@@ -8,4 +8,4 @@ This is the full dependency graph for PFHub generated using Nix. The command use
 
 It's best viewed by downloading and viewing rather than in the browser. The bottom of the graph has the PFHub user environment. Working further up the graph moves to more distant dependencies. The graph is an SVG so will not lose resolution when zooming in.
 
-[[./images/dependencies.svg|Dependency Graph]]
+[[../images/dependencies.svg|Dependency Graph]]
