@@ -93,7 +93,7 @@ benchmarks and associated website.
 
 The phase field working group is developing a phase field best
 practices guide. The initial ideas for the guide are
-[here](best-practices-guide).
+[here](./Phase-Field-Method-Best-Practices).
 
 ### Admin
 

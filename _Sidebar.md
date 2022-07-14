@@ -7,7 +7,6 @@ PFHub Wiki Contents
   - [Wiki Admin](./Home#admin)
 - [Benchmark Presentations](./Benchmark-Presentations)
 - [Peter Voorhees Phase Field Lectures](./Peter-Voorhees-Lectures)
-- [PFHub Upload Data Storage](./Data-Storage)
 - [Phase-Field Method Best Practices](./Phase-Field-Method-Best-Practices)
   - [Model Formulation](./Model-Formulation)
   - [Numerical Implementation](./Numerical-Implementation)
@@ -22,4 +21,7 @@ PFHub Wiki Contents
   - [Workshop X](./Workshop-X-Presentations)
   - [Workshop XI](./Workshop-XI-Presentations)
   - [Workshop XIII](./Workshop-XIII-Presentations)
-- [Chat Meetings](./Chat-Meetings)
+- Miscellaneous
+  - [Archive of Chat Meetings](./Chat-Meetings)
+  - [PFHub Dependency Graph](./PFHub-Dependency-Graph)
+  - [PFHub Upload Data Storage](./Data-Storage)

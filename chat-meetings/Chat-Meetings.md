@@ -1,4 +1,4 @@
-Welcome to the PFHub wiki!
+Archive of chat meetings held in 2017 and 2018.
 
 ### 2018 Chat Meetings
 
