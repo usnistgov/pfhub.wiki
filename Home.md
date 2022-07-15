@@ -6,9 +6,9 @@
      class="inline">
 </p>
 
-<h1> <p align="center"><sup><strong>
+<h1> <p align="center"><strong>
 PFHub: Phase Field Community Hub
-</strong></sup></p>
+</strong></p>
 </h1>
 
 <p align="center"><sup><strong>
