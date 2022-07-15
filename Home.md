@@ -1,6 +1,6 @@
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/usnistgov/pfhub/nist-pages/images/favicon/favicon-96x96.png"
+<img src="https://raw.githubusercontent.com/usnistgov/pfhub/master/images/banner.png"
      height="96"
      alt="PFHub logo"
      class="inline">
