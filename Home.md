@@ -12,7 +12,7 @@ Phase Field Community Hub Wiki
 </h1>
 
 <p align="center"><sup><strong>
-See the live website at <a href="https://pages.nist.gov/pfhub">pages.nist.gov/pfhub</a>.
+See the live website at <a href="https://pages.nist.gov/pfhub">pages.nist.gov/pfhub</a> for the benchmark specifications and results.
 </strong></sup></p>
 
 Welcome to the PFHub wiki! The PFHub wiki is a place for anyone
