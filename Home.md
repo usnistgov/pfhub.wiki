@@ -1,7 +1,7 @@
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/usnistgov/pfhub/master/images/banner.png"
-     height="120"
+     height="140"
      alt="PFHub logo"
      class="inline">
 </p>
