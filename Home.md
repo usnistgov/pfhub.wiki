@@ -7,7 +7,7 @@
 </p>
 
 <h1> <p align="center"><strong>
-PFHub: Phase Field Community Hub
+Phase Field Community Hub Wiki
 </strong></p>
 </h1>
 
