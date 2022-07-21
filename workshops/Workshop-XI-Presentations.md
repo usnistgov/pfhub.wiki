@@ -24,9 +24,9 @@
   [Alex
   Guo](https://scholar.google.com/citations?user=juL5Nz8AAAAJ&hl=en)
 
-- (Three-Phase Eutectic Microstructures: Influence of solid-solid
+- [Three-Phase Eutectic Microstructures: Influence of solid-solid
   interfacial energy anisotropy and
-  diffusivities)[https://speakerdeck.com/wd15/three-phase-eutectic-microstructures-influence-of-solid-solid-interfacial-energy-anisotropy-and-diffusivities],
+  diffusivities](https://speakerdeck.com/wd15/three-phase-eutectic-microstructures-influence-of-solid-solid-interfacial-energy-anisotropy-and-diffusivities),
   Sumeet Khanna, Aramanda Shanmukha Kiran, [Abhik
   Choudhury](https://scholar.google.com/citations?user=Lnzh5ZMAAAAJ&hl=en)
 
