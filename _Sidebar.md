@@ -2,7 +2,7 @@ PFHub Wiki Contents
 ===================
 
 - [[Home]]
-  - [Citing PFHub](./Home#citing-pfhub
+  - [Citing PFHub](./Home#citing-pfhub)
   - [Workshops](./Home#workshops)
   - [Publications](./Home#phase-field-benchmark--pfhub-publications)
   - [Wiki Admin](./Home#admin)
