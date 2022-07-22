@@ -22,7 +22,7 @@ below](#how-to-use-this-wiki).
 
 ### Citing PFHub
 
-If you use this software (see [CITATION.cff](https://github.com/usnistgov/pfhub/blob/master/CITATION.cff)), please cite as follows:
+If you use this wetbsit for your work (see [CITATION.cff](https://github.com/usnistgov/pfhub/blob/master/CITATION.cff)), please cite as follows:
 
 Wheeler, D., Keller, T., DeWitt, S. J., Jokisaari, A. M., Schwen, D.,
 Guyer, J. E., Aagesen, L. K., Heinonen, O. G., Tonks, M. R., Voorhees,
