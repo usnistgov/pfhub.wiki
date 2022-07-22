@@ -20,6 +20,17 @@ interested in the phase field benchmark project to add content. If
 you're new to the GitHub wiki, see the [guide
 below](#how-to-use-this-wiki).
 
+### Citing PFHub
+
+If you use this software (see [CITATION.cff](https://github.com/usnistgov/pfhub/blob/master/CITATION.cff)), please cite as follows:
+
+Wheeler, D., Keller, T., DeWitt, S. J., Jokisaari, A. M., Schwen, D.,
+Guyer, J. E., Aagesen, L. K., Heinonen, O. G., Tonks, M. R., Voorhees,
+P. W., Warren, J. A. (2019). *PFHub: The Phase-Field Community Hub.*
+Journal of Open Research Software, 7(1), 29. DOI:
+http://doi.org/10.5334/jors.276
+
+
 ### Workshops
 
 An integral component of the benchmarking effort are the twice yearly
