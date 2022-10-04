@@ -9,13 +9,25 @@ These choices can be very important. The performance of different methods for a 
 A phase-field code involves a few different types of numerical methods. Different choices for each type are possible, but not all combinations are possible or advisable. In the end, to determine the numerical implementation for your phase-field model you will need to decide on a collection of numerical methods and approaches that are suitable for your problem and work well together. 
 
 ## Spatial discretization
-Four main types of spatial discretizations are used for phase-field modeling: finite difference, finite volume, finite element, and spectral. Each of these methods has been used for simulation results uploaded to PFHub. Examples for each method are: finite difference - [Memphis](https://github.com/memphis-snl/memphis), finite volume - [FiPy](https://github.com/usnistgov/fipy), [Fenics](https://github.com/FEniCS), finite element - [MOOSE](https://github.com/idaholab/moose), [PRISMS-PF](https://github.com/prisms-center/phaseField), spectral - [MEUMAPPS](https://code.ornl.gov/meumapps/meumapps)).
+Four main types of spatial discretizations are used for phase-field modeling: finite difference, finite volume, finite element, and Fourier pseudospectral. Each of these methods has been used for simulation results uploaded to PFHub. Examples for each method are: finite difference - [Memphis](https://github.com/memphis-snl/memphis), finite volume - [FiPy](https://github.com/usnistgov/fipy), [Fenics](https://github.com/FEniCS), finite element - [MOOSE](https://github.com/idaholab/moose), [PRISMS-PF](https://github.com/prisms-center/phaseField), Fourier pseudospectral - [MEUMAPPS](https://code.ornl.gov/meumapps/meumapps)).
 
 Here we give a brief overview of the strengths and weaknesses of each of these spatial discretization approaches. Aiming for brevity over completeness, this discussion skips over the considerable nuance in the capabilities of these methods.
 
-_Finite difference_: 
+### Finite difference
+
+### Finite volume
+
+### Finite element
+
+### Fourier Pseudospectral
+Strengths:
+- (list)
+
+Weaknesses: 
+- (list)
 
 (Add a discussion on adaptive meshing)
+(Add a discussion on SBM, IIM, etc)
 
 ## Time integration methods
 
