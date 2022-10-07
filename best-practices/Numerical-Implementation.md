@@ -36,7 +36,7 @@ Weaknesses:
 (Add a discussion on adaptive meshing)
 (Add a discussion on SBM, IIM, etc)
 
-## Choosing a time integration method (Alex)
+## Choosing a Time Integration Method
 
 If your model is time dependent, you will need to choose a scheme for integrating in time (or time stepping).
 A time integrator is typically described in terms of its order of accuracy and whether it is explicit or implicit.
@@ -139,7 +139,7 @@ However, different methods will have different rules about how to change step si
 
 When properly implemented, adaptive time stepping improves confidence in solution quality, minimizes the chance of your solution "exploding" from too large of a time step, and can save time with expensive schemes by reducing step size in fast-changing regions of time and increasing it when the dynamics are slower.
 
-## Choosing linear and nonlinear solvers (if needed) (Alex)
+## Choosing Linear and Nonlinear Solvers (If Needed)
 
 Depending on your spatial/temporal discretizations and whether you need to solve any elliptic governing equations, you may need to implement or choose a set of appropriate linear and nonlinear solvers.
 **Many codes will already provide solvers that work well for their packages.**
