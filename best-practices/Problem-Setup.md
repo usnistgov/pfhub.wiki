@@ -3,7 +3,7 @@ Larry Aagesen, David Montiel, Sourabh Kadambi, Sudipta Biswas
 * Check domain size and dimension issues
     * Don’t assume 1D, 2D, and 3D results will be the same
 
-#Boundary Conditions
+# Boundary Conditions
 ### Try different boundary conditions and check their impact
 
 We used the results form Benchmark problem 1a and 1b to analyze the effect of boundary conditions. In addition, we solved for Cahn Hilliard dynamics under the same initial condition and simulation parameters, but using mixed boundary conditions, i.e., different boundary conditions for each boundary. We compare the results for each case at simulation time t= 1000. The simulations were carried out in the PRISMS-PF framework using a uniform square mesh with nx=ny=128 linear elements and a time step of 0.005.The results are shown in the figure below.
