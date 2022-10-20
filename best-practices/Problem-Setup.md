@@ -8,7 +8,7 @@ Larry Aagesen, David Montiel, Sourabh Kadambi, Sudipta Biswas
 
 We used the results form Benchmark problems 1a and 1b to analyze the effect of boundary conditions. In addition, we solved for Cahn-Hilliard dynamics under the same initial condition and simulation parameters as problem 1 but using mixed boundary conditions, i.e., different boundary conditions for each boundary. We compare the results for each case at simulation time _t_ = 1000. The simulations were carried out in the PRISMS-PF framework using a uniform square mesh with _nx_ = _ny_ = 128 linear elements and a time step of 0.005. The results are shown in the figure below.
 
-![BC_study](https://user-images.githubusercontent.com/16142451/197018473-8bb7ff00-9140-44ea-a415-be258b64ff10.png)
+![BCs](https://user-images.githubusercontent.com/16142451/197026932-c6602fcb-9da7-4f85-8b71-b8eb1d5154fb.png)
 
 As can be seen in the figure above, for periodic boundary boundaries the $\alpha$ - $\beta$ domains are **continuous** on opposite sides of the system. For No-flux boundaries, the $\alpha$ - $\beta$ interfaces are **normal** to the boundary. For Dirichlet boundaries (bottom boundary of the right panel), the value of _c_ is **fixed** along the boundary. 
  
