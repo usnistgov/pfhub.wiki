@@ -6,9 +6,9 @@ Larry Aagesen, David Montiel, Sourabh Kadambi, Sudipta Biswas
 # Boundary Conditions
 ### Try different boundary conditions and check their impact
 
-We used the results form Benchmark problem 1a and 1b to analyze the effect of boundary conditions. In addition, we solved for Cahn Hilliard dynamics under the same initial condition and simulation parameters, but using mixed boundary conditions, i.e., different boundary conditions for each boundary. We compare the results for each case at simulation time t= 1000. The simulations were carried out in the PRISMS-PF framework using a uniform square mesh with nx=ny=128 linear elements and a time step of 0.005.The results are shown in the figure below.
+We used the results form Benchmark problems 1a and 1b to analyze the effect of boundary conditions. In addition, we solved for Cahn-Hilliard dynamics under the same initial condition and simulation parameters as problem 1 but using mixed boundary conditions, i.e., different boundary conditions for each boundary. We compare the results for each case at simulation time _t_ = 1000. The simulations were carried out in the PRISMS-PF framework using a uniform square mesh with _nx_ = _ny_ = 128 linear elements and a time step of 0.005. The results are shown in the figure below.
 
-As can be seen in the figure above, for periodic boundary boundaries the $\alpha$-$\beta$ domains are **continuous** on opposite sides of the system. For No-flux boundaries, the $\alpha$-$\beta$ interfaces are **normal** to the boundary. For Dirichlet boundaries (bottom boundary of the right panel, the value of _c_ is fixed along the boundary. 
+As can be seen in the figure above, for periodic boundary boundaries the $\alpha$ - $\beta$ domains are **continuous** on opposite sides of the system. For No-flux boundaries, the $\alpha$ - $\beta$ interfaces are **normal** to the boundary. For Dirichlet boundaries (bottom boundary of the right panel), the value of _c_ is **fixed** along the boundary. 
  
 # Convergence studies
 ### Carry out time step convergence studies. Try higher-order schemes, adaptive time stepping, etc. For explicit time integration, know your stability limit.
