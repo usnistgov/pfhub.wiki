@@ -6,7 +6,7 @@ Larry Aagesen, David Montiel, Sourabh Kadambi, Sudipta Biswas
 # Boundary Conditions
 ### Try different boundary conditions and check their impact
 
-We used the results form Benchmark problems 1a and 1b to analyze the effect of boundary conditions. In addition, we solved for Cahn-Hilliard dynamics under the same initial condition and simulation parameters as problem 1 but using mixed boundary conditions, i.e., different boundary conditions for each boundary. We compare the results for each case at simulation time _t_ = 1000. The simulations were carried out in the PRISMS-PF framework using a uniform square mesh with _nx_ = _ny_ = 128 linear elements and a time step, $\Delta t = 0.005$. The results are shown in the figure below.
+We used the results form Benchmark problems 1a and 1b to analyze the effect of boundary conditions. In addition, we solved for Cahn-Hilliard dynamics under the same initial condition and simulation parameters as problem 1 but using mixed boundary conditions, i.e., different boundary conditions for each boundary. We compare the results for each case at simulation time _t_ = 1000. The simulations were carried out in the PRISMS-PF framework using a uniform square mesh with _nx_ = _ny_ = 128 linear elements and a time step, $\Delta t$ = 0.005. The results are shown in the figure below.
 
 ![BCs](https://user-images.githubusercontent.com/16142451/197026932-c6602fcb-9da7-4f85-8b71-b8eb1d5154fb.png)
 
