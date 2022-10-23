@@ -1,4 +1,4 @@
-Jon Guyer, Daniel Schwen
+Daniel Schwen, Jon Guyer
 
 * Start small and ensure quality before getting bigger
 
