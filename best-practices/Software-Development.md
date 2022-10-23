@@ -4,6 +4,13 @@ Jon Guyer, Daniel Schwen
 
 ## Follow good coding practices
 
+The choice of the programming language requires a a multitude of considerations
+
+* Ease of development, familiarity of the language by the development team
+* Target architecture and operating systems, portability
+* Use of parallel computing infrastructures, MPI, GPU support
+* Performance of the resulting code, compiled, interpreted, hybrid approaches 
+
 ### Commenting code and design
 
 Comment code generously. Whether it is for other developers working on the code or for yourself a couple of years (months?) in the future. 
@@ -25,8 +32,25 @@ Key to successful software projects with broad adoption is good end-user documen
 
 ### Version control and metadata
 
-To facilitate contributions to a code version control is ...
+To facilitate contributions to a code version control is indispensable. Version control keeps track of all changes to the code and keeps every team member working on the right version. Version control systems enable the use of code review workflows (such as the _pull request_ workflow on [GitHub](https://github.com). Code review in turn allows for input from multiple developers and for productive feedback and improvement cycles leading to a higher code quality. Open version control platforms also invite outside contributions and user engagement, leading to project growth.
 
-, metadata, documentation!!!, version control
-* Include regression testing (simple tests); use existing tools or build simple scripts. Tests can be run on multiple architectures.
+On open platforms it it important to add and maintain metadata, such as the code license. Authorship is tracked through the version control system.
+
+### Continuous integration and testing
+
+Strive for a large test coverage of your code. Ideally tests should be added to your project that exercise every single line of written code. The utility of a thorough test coverage is twofold:
+
+1. It protects against regressions, i.e. unintended changes in code behavior. This in turn liberates developers to refactor code as needed to improve on code design and code quality.
+2. Tests can be used by the end-users to verify that they have built a fully working version of the code.
+
+Tests can come in the form of small problems (e.g. mini phase field problems) or unit tests. Unit tests do not build a complete simulation, but allow targeted and fast testing of select components of a code. In practice a mix of execution of the full code and unit tests will be required to achieve comprehensive coverage. 
+
+Use a continuous integration (CI) infrastructure. CI systems can connect to version control systems and trigger automatic builds and execution of test suites in your development workflow. For example testing should occur for every pull request that is made to a code, to ensure that the software is never put into a broken state by incorporating new changes.
+
+The optimal CI infrastructure builds and tests the project with all explicitly supported compilers on all explicitly supported operating systems. In practice the resulting matrix can be very large in particular when it comes to multiple versions of supported compilers/toolchains, which can be mitigated by declaring and testing a minimal version for each compiler in addition to a current version.
+
+### Code verification
+
+While regression tests only guarantee to maintain the _status quo_ they do not guarantee the correctness of teh simulation results
+
 * Apply code verification - Connection of your model to a sharp interface model/asymptotics and analytical or known solutions.
