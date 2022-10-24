@@ -306,7 +306,13 @@ Modifying the preconditioner can have varying difficulty: switching from a Jacob
 
 ## Consider licensing
 
-# Further reading (TBD)
+# Further reading
+
+## Solver Methods:
+
+1. Y. Saad. *Iterative Methods for Sparse Linear Systems, Second Edition.* Society for Industrial and Applied Mechanics, 2003.
+1. W.L. Briggs, V. Emden Henson, S.F. McCormick. *A Multigrid Tutorial, Second Edition.* Society for Industrial and Applied Mechanics, 2000.
+1. D.A. Knoll, D.E. Keyes. "Jacobian-free Newton-Krylov methods: a survey of approaches and applications." *J. Comput. Phys.* 193 (2004) 357-397.
 
 ***
 
