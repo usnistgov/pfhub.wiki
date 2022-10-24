@@ -73,6 +73,10 @@ Oftentimes, the results of the phase field simulations are sensitive to the orie
 <img width="400" alt="Screen Shot 2022-10-24 at 2 45 09 PM" src="https://user-images.githubusercontent.com/9493686/197635776-f71f35cc-fb98-49f8-bdb1-7b42cd32b421.png">
 <img width="400" alt="Screen Shot 2022-10-24 at 2 45 28 PM" src="https://user-images.githubusercontent.com/9493686/197635791-41d1b86d-409d-414a-9d1f-53eb4fc9d71c.png">
 
+It is noteworthy that the shape of the dendrite varies with orientation (as observed by the difference in the dendrite center). The growth rate of the solid also varies with orientation as observed by the change in solid area fraction over time: 
 
+<img width="594" alt="Screen Shot 2022-10-24 at 3 12 31 PM" src="https://user-images.githubusercontent.com/9493686/197639807-55c5725c-118e-45a2-ab6e-1e81d98a4fe6.png">
+
+These effects are also influenced by the discretization of the mesh. Therefore, it is important to check the effect of orientation by misaligning the grids. 
 
     * Understand the kinetic behavior you are modeling. Have something to compare against.
