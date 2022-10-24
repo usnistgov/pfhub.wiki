@@ -158,20 +158,33 @@ If you need to write your own solvers, we provide some general guidelines below.
 The need for (non)linear solvers in a given code will depend on the equations you are solving and your choices of spatiotemporal discretizations.
 As a simple example, we can consider incremental changes to a 1D Allen-Cahn-type model for a driven phase transformation (i.e., a simplified form of BM3).
 For a spatial discretization with centered finite differences and time integration by Forward Euler, the equation at each point of the mesh will be of the form
-$$ \phi_i^{n+1} = \phi_i^n + \Delta t \left( \frac{\kappa}{\Delta x^2} (\phi_{i+1}^n - 2\phi_i^n + \phi_{i-1}^n) - g'(\phi_i^n) - Qp'(\phi_i^n) \right)  $$
-where $n$ corresponds to the time step of the solution, $i$ corresponds to the grid points, $\Delta t$ is the time step, $\Delta x$ is the grid spacing, $\kappa$ is the gradient energy coefficient, $Q$ is the driving force, and $g'$ and $p'$ are the derivatives of the double-well and interpolation function, respectively.
+
+$$
+\phi_i^{n+1} = \phi_i^n + \Delta t ( \phi_{i+1}^n - 2 \phi_i^n + \phi_{i-1}^n - g'(\phi_i^n) - Q p'(\phi_i^n) )
+$$
+
+where $n$ corresponds to the time step of the solution, $i$ corresponds to the grid points, $\Delta t$ is the time step, $Q$ is the driving force, and $g'$ and $p'$ are the derivatives of the double-well and interpolation function, respectively.
+Note that we assume values of 1 for mobility, $\kappa / \Delta x^2$, and the well height.
 All of the quantities on the right-hand side are known: we can evaluate each $\phi_i^{n+1}$ directly without needing to perform any linear or nonlinear solves.
 This is sometimes referred to as "linearization through explicit time stepping."
 
 A common approach to improve time step stability of a PFM is to employ a convex split of the governing equations where we decompose the nonlinear terms as $g(\phi) = g_+ (\phi) + g_- (\phi)$ and $p(\phi) = p_+ (\phi) + p_- (\phi)$, where $+$ indicates the purely convex portion of the function and $-$ is the remaining (presumably concave) portion.
 Typically, we solve this convex-split approach by ImEx methods such as Forward-Backward Euler:
-$$ \phi_i^{n+1} - \Delta t \left( \frac{\kappa}{\Delta x^2} (\phi_{i+1}^{n+1} - 2\phi_i^{n+1} + \phi_{i-1}^{n+1}) - g_+'(\phi_i^{n+1}) - Qp_+'(\phi_i^{n+1}) \right) = \phi_i^n - \Delta t \left( g_-'(\phi_i^n) + Qp_-'(\phi_i^n) \right)  $$
+
+$$
+\phi_i^{n+1} - \Delta t ( \phi_{i+1}^{n+1} - 2\phi_i^{n+1} + \phi_{i-1}^{n+1} - g_+'(\phi_i^{n+1}) - Qp_+'(\phi_i^{n+1}) ) = \phi_i^n - \Delta t ( g_-'(\phi_i^n) + Qp_-'(\phi_i^n) )
+$$
+
 This system of equations is now semi-implicit in nature, but we can form the convex split such that the left-hand side is fully linear, e.g., $g_+(\phi) = a \phi^2$ for $g(\phi) = \phi^2 (1-\phi)^2$.
 As a result, we need a linear solver for this scheme (such as a tridiagonal LU decomposition) to obtain $\{\phi^{n+1}\}$, but no nonlinear solver.
 We can use larger time step sizes than with Forward Euler, but we can easily "break" the system so that we don't observe a monotonic decrease in free energy.
 
 Lastly, we may choose to discretize this system by the Backward Euler method:
-$$ \phi_i^{n+1} - \Delta t \left( \frac{\kappa}{\Delta x^2} (\phi_{i+1}^{n+1} - 2\phi_i^{n+1} + \phi_{i-1}^{n+1}) - g'(\phi_i^{n+1}) - Qp'(\phi_i^{n+1}) \right) = \phi_i^n $$
+
+$$
+\phi_i^{n+1} - \Delta t (\phi_{i+1}^{n+1} - 2\phi_i^{n+1} + \phi_{i-1}^{n+1} - g'(\phi_i^{n+1}) - Qp'(\phi_i^{n+1})  = \phi_i^n
+$$
+
 The left-hand side is now fully implicit and nonlinear.
 We will need to perform a nonlinear solve at each time step, and this may or may not require the solution of additional linear systems.
 
@@ -206,7 +219,11 @@ The resulting **linearized fixed-point method** is then of the form:
 
 As a note, we may not need to explicitly assemble $\mathbf{J}$, or the associated linear solver in step (2) might arise "naturally" in the governing equations.
 For example, a pointwise Jacobi-type fixed-point iteration for the fully-implicit 1D Allen-Cahn example can be written as
-$$ \tilde{\phi_i}^{n+1} = \frac{\phi_i^n + \Delta t \left( \frac{\kappa}{\Delta x^2} (\phi_{i+1}^{n+1} + \phi_{i-1}^{n+1}) - g'(\phi_i^{n+1}) + g''(\phi_i^{n+1})\phi_i^{n+1} - Q p'(\phi_i^{n+1}) + Q p''(\phi_i^{n+1}) \phi_i^{n+1} \right)}{1 + \frac{2\kappa\Delta t}{\Delta x^2} + \Delta t \left( g''(\phi_i^{n+1}) + Q p''(\phi_i^{n+1}) \right)} $$
+
+$$
+\tilde{\phi_i}^{n+1} = \frac{\phi_i^n + \Delta t (\phi_{i+1}^{n+1} + \phi_{i-1}^{n+1} - g'(\phi_i^{n+1}) + g''(\phi_i^{n+1})\phi_i^{n+1} - Q p'(\phi_i^{n+1}) + Q p''(\phi_i^{n+1}) \phi_i^{n+1} )}{1 + 2 \Delta t + \Delta t ( g''(\phi_i^{n+1}) + Q p''(\phi_i^{n+1}) )}
+$$
+
 where $g''$ and $p''$ are second derivatives of the respective functions.
 This combines steps (1) and (2) into a single process as we sweep over the entire mesh to evaluate $\{\tilde{\phi}^{n+1}\}$.
 
@@ -228,7 +245,7 @@ However, if *iterative linear solvers* are employed, a few iterations of the lin
 This leads to the formation of an **inexact Newton method**:
 
 1. For the current guess of $u$, calculate $F(u)$ and its Jacobian matrix $\mathbf{J}$
-1. Perform $k$ iterations of an iterative linear solver to approximately solve $ \mathbf{J} \delta u = - F(u)$
+1. Perform $k$ iterations of an iterative linear solver to approximately solve $\mathbf{J} \delta u = - F(u)$
 1. Converged if $||\delta u|| < tol$
 1. Assemble the next guess as $\tilde{u} = u + \delta u$
 1. Assign $u = \tilde{u}$
