@@ -25,10 +25,33 @@ Four main types of spatial discretizations are used for phase-field modeling: fi
 Here we give a brief overview of the strengths and weaknesses of each of these spatial discretization approaches. Aiming for brevity over completeness, this discussion skips over the considerable nuance in the capabilities of these methods.
 
 ### Finite difference
+Finite difference discretizations are one of the most common spatial discretizations for phase-field codes. The field data is stored on the vertices of the mesh and derivatives are approximated using variable values at the point of interest and/or neighboring points. See the [Wikipedia page](https://en.wikipedia.org/wiki/Finite_difference_method) for a general introduction. While many flavors of finite difference methods exist, most finite difference phase-field codes use structured, uniform grids. 
+
+Strengths:
+- Simple to code
+- Minimal computational overhead
+- Adaptive meshing is possible
+
+Weaknesses:
+- Conservation is not guaranteed depending on the stencil 
+- Difficult to use on complex geometries (much more complicated on structured, non-uniform grids and much, much more complicated (impossible?) on unstructured grids)
+- Adaptive meshing is constrained by need for a structured mesh
+- Increased order of accuracy requires a wider stencil (i.e. points further away from the point of interest), which can be difficult for treating boundaries
 
 ### Finite volume
+With finite volume methods, the field data is stored for each element in the mesh (i.e., the "finite volume") and changes to the field data is calculated by summing the fluxes through the faces of the element. Therefore, finite volume methods are inherently conservative. Because the flux calculations are done on the faces, finite volume methods can be used on unstructured meshes. Also as a result of the emphasis on fluxes, finite volume methods solve the weak form of a PDE. See the [Wikipedia page](https://en.wikipedia.org/wiki/Finite_volume_method) for a general introduction.
+
+Strengths:
+- Naturally conservative
+- Can be used for arbitrary geometries (via unstructured meshes)
+- Simpler to implement than finite element methods
+
+Weaknesses:
+- More complicated to implement than finite difference or Fourier-pseudospectral
+- Orders of accuracy higher than two substantially increase complexity
 
 ### Finite element
+Finite element methods are the most complex of the common spatial discretization methods for phase-field codes. In a finite element method, field values are stored on pre-defined places of each element (the "degrees of freedom"). 
 
 ### Fourier Pseudospectral
 Strengths:
@@ -108,7 +131,7 @@ If iterative solvers are employed, the cost of each step will also with the over
 
 However, it is well-known that explicit solvers often have strict requirements for the stable time step size (e.g., $\Delta t \propto \Delta x^2$ for FE discretization of heat equation).
 By comparison, most implicit methods are either unconditionally stable or have much wider stability regions
-For a given time interval and similar order of accuracy, an explicit method will usually take many more time steps than an implicit method, which can increase the accumulated roundoff error (this will depend on the particular schemes).
+For a given time interval and similar order of accuracy, an explicit method will usually take many more time steps than an implicit method, which can dramatically increase the accumulated truncation error.
 Also, if the increase in stable step size is large enough, the implicit method may end up requiring less walltime to solve the entire model.
 
 **Memory usage:**
@@ -153,148 +176,31 @@ For example, SUNDIALS leverages Jacobian-free Newton-Krylov (JFNK) methods for m
 
 If you need to write your own solvers, we provide some general guidelines below.
 
-### When You Might Need Linear or Nonlinear Solvers
+For nonlinear systems of equations, you will likely employ a modified or inexact Newton method (likely JFNK) that performs a linear solve at each step or a Full Approximation Scheme (FAS) multigrid solver.
+These are powerful methods with extensive histories in the literature that can solve large numbers of unknowns and can scale across computational resources.
+When properly implemented, both can have similar levels of performance, but Newton methods are very sensitive to the linear solver and the globalization of the solve, while FAS is sensitive to the employed relaxation and prolongation/restriction schemes.
 
-The need for (non)linear solvers in a given code will depend on the equations you are solving and your choices of spatiotemporal discretizations.
-As a simple example, we can consider incremental changes to a 1D Allen-Cahn-type model for a driven phase transformation (i.e., a simplified form of BM3).
-For a spatial discretization with centered finite differences and time integration by Forward Euler, the equation at each point of the mesh will be of the form
+It is not trivial to switch between nonlinear solvers.
 
-$$
-\phi_i^{n+1} = \phi_i^n + \Delta t ( \phi_{i+1}^n - 2 \phi_i^n + \phi_{i-1}^n - g'(\phi_i^n) - Q p'(\phi_i^n) )
-$$
+For linear systems (either from the governing equations or within a Newton method), the choice will depend on the size of your simulation and whether you can easily evaluate a Jacobian matrix of your system.
+Up to a few thousand unknowns, direct linear solvers (e.g. LAPACK, UMFPACK, cuSolver, SuperLU) that offer dense or sparse variants of typical methods like LU decomposition and QR factorization will often be efficient, provided it is easy to provide the Jacobian matrix.
 
-where $n$ corresponds to the time step of the solution, $i$ corresponds to the grid points, $\Delta t$ is the time step, $Q$ is the driving force, and $g'$ and $p'$ are the derivatives of the double-well and interpolation function, respectively.
-Note that we assume values of 1 for mobility, $\kappa / \Delta x^2$, and the well height.
-All of the quantities on the right-hand side are known: we can evaluate each $\phi_i^{n+1}$ directly without needing to perform any linear or nonlinear solves.
-This is sometimes referred to as "linearization through explicit time stepping."
+Remember that dense direct solvers typically scale O(n^2) for required memory and O(n^3) for the number of operations and quickly become unsolvable.
+Sparse direct solvers have much different scaling requirements and will depend on the particular method or library.
 
-A common approach to improve time step stability of a PFM is to employ a convex split of the governing equations where we decompose the nonlinear terms as $g(\phi) = g_+ (\phi) + g_- (\phi)$ and $p(\phi) = p_+ (\phi) + p_- (\phi)$, where $+$ indicates the purely convex portion of the function and $-$ is the remaining (presumably concave) portion.
-Typically, we solve this convex-split approach by ImEx methods such as Forward-Backward Euler:
+For millions or billions of unknowns across large numbers of CPUs or GPUs, iterative solvers are usually necessary.
+Here, a wide range of options exist; in particular, relaxation, multigrid, and Krylov methods can all parallelize well.
+Stationary relaxation methods like the Jacobi, Gauss-Seidel, and SOR methods are attractive in that they consume very little memory, but they converge slowly and require the diagonal of the Jacobian matrix.
+However, these methods underpin many Geometric Multigrid solver methods, which can converge very rapidly on regular structured grids.
 
-$$
-\phi_i^{n+1} - \Delta t ( \phi_{i+1}^{n+1} - 2\phi_i^{n+1} + \phi_{i-1}^{n+1} - g_+'(\phi_i^{n+1}) - Qp_+'(\phi_i^{n+1}) ) = \phi_i^n - \Delta t ( g_-'(\phi_i^n) + Qp_-'(\phi_i^n) )
-$$
+With Krylov methods (e.g. Conjugate Gradient, GMRES, BiCGSTAB, TFQMR), at a minimum the user needs to evaluate Jacobian-vector products.
+For well-conditioned systems, convergence is generally much faster than relaxation methods, but quite often you will also need to supply a preconditioner, which contains an approximate inverse to the overall Jacobian.
+Many options are available for preconditioners, for example a single iteration of a relaxation or multigrid method, incomplete LU and Cholesky factorizations, or sparse approximate inverses.
+The goal is that the preconditioner should be much less expensive to assemble and invert than the actual Jacobian and should reduce the number of iterations of the Krylov solver.
 
-This system of equations is now semi-implicit in nature, but we can form the convex split such that the left-hand side is fully linear, e.g., $g_+(\phi) = a \phi^2$ for $g(\phi) = \phi^2 (1-\phi)^2$.
-As a result, we need a linear solver for this scheme (such as a tridiagonal LU decomposition) to obtain $\{\phi^{n+1}\}$, but no nonlinear solver.
-We can use larger time step sizes than with Forward Euler, but we can easily "break" the system so that we don't observe a monotonic decrease in free energy.
-
-Lastly, we may choose to discretize this system by the Backward Euler method:
-
-$$
-\phi_i^{n+1} - \Delta t (\phi_{i+1}^{n+1} - 2\phi_i^{n+1} + \phi_{i-1}^{n+1} - g'(\phi_i^{n+1}) - Qp'(\phi_i^{n+1})  = \phi_i^n
-$$
-
-The left-hand side is now fully implicit and nonlinear.
-We will need to perform a nonlinear solve at each time step, and this may or may not require the solution of additional linear systems.
-
-### Types of Nonlinear Solvers
-
-Two of the most common types of nonlinear methods you will encounter are **fixed-point methods**, which solve problems of the form $G(u) = u$, and **root finding methods**, which solve problems of the form $F(u) = 0$.
-We can usually convert fixed-point problems to root-finding problems by letting $F(u) = G(u) - u$, but the reverse conversion may not be as well-behaved and will be problem dependent.
-These methods have some similarities in underlying concepts, but the resulting algorithms and implementation can vastly differ.
-
-While not dicussed here, another important class of nonlinear methods are Full Approximation Scheme (FAS) multigrid solvers.
-In FAS, we obtain solutions of the system $A(u) = f$ by relaxing the residual and its error on progressively coarsened grids, after which we interpolate a set of corrections onto the finer grid levels.
-Depending on the forms of $A(u)$ and $f$, this method can look like a fixed-point or root-finding method can be applied to a wide range of systems, although the implementation can be quite complex.
-
-**Fixed-Point Methods:** A basic fixed-point method will often adopt the following approach:
-
-1. For the current guess of $u$, compute the nonlinear function, $G(u)$
-1. Calculate a new guess by $\tilde{u} = G(u)$
-1. Converged if $||u - \tilde{u}|| < tol$
-1. Assign $u = \tilde{u}$
-1. If not converged, go to (1)
-
-This is often referred to as functional iteration or Picard iteration.
-**While simple to implement, this basic scheme may converge slowly or fail to converge at all.**
-There are schemes to accelerate the convergence of the series (e.g., Anderson Mixing, Aitken's Delta-Squared Method), or we can linearize the nonlinear function about $\tilde{u}$ as $G(\tilde{u}) \approx G(u) + \mathbf{J} (\tilde{u} - u)$, where $\mathbf{J} = \nabla G(u)$ is the Jacobian matrix of the nonlinear system.
-The resulting **linearized fixed-point method** is then of the form:
-
-1. For the current guess of $u$, compute the nonlinear function, $G(u)$
-1. Solve the linear system $(\mathbf{I} - \mathbf{J})\tilde{u} = G(u) - \mathbf{J}u$
-1. Converged if $||u - \tilde{u}|| < tol$
-1. Assign $u = \tilde{u}$
-1. If not converged, go to (1)
-
-As a note, we may not need to explicitly assemble $\mathbf{J}$, or the associated linear solver in step (2) might arise "naturally" in the governing equations.
-For example, a pointwise Jacobi-type fixed-point iteration for the fully-implicit 1D Allen-Cahn example can be written as
-
-$$
-\tilde{\phi_i}^{n+1} = \frac{\phi_i^n + \Delta t (\phi_{i+1}^{n+1} + \phi_{i-1}^{n+1} - g'(\phi_i^{n+1}) + g''(\phi_i^{n+1})\phi_i^{n+1} - Q p'(\phi_i^{n+1}) + Q p''(\phi_i^{n+1}) \phi_i^{n+1} )}{1 + 2 \Delta t + \Delta t ( g''(\phi_i^{n+1}) + Q p''(\phi_i^{n+1}) )}
-$$
-
-where $g''$ and $p''$ are second derivatives of the respective functions.
-This combines steps (1) and (2) into a single process as we sweep over the entire mesh to evaluate $\{\tilde{\phi}^{n+1}\}$.
-
-**Root-Finding Methods:** In many cases, a root-finding method will often adopt some sort of Newton-type method where we linearize the function through a Taylor expansion, obtain a correction to the solution, and then iterate until convergence.
-For example, the classic **Newton-Raphson method** can be written as:
-
-1. For the current guess of $u$, calculate $F(u)$ and its Jacobian matrix $\mathbf{J}$
-1. Correct the solution by solving the linear system $\delta u = - \mathbf{J}^{-1} F(u)$
-1. Converged if $||\delta u|| < tol$
-1. Assemble the next guess as $\tilde{u} = u + \delta u$
-1. Assign $u = \tilde{u}$
-1. If not converged, go to (1)
-
-Immediately, we can recognize a similarity between the Newton-Raphson approach and the linearized fixed-point iteration: both perform a linearization about the current value of the function for a guess of $u$ and solve a linear system to obtain the next guess.
-(Note: this is part of why we say that fixed-point solutions can be obtained through an equivalent root-finding method.)
-
-Assembling $\mathbf{J}$ and solving the linear system for $\delta u$ can be exceptionally expensive.
-However, if *iterative linear solvers* are employed, a few iterations of the linear method can significantly reduce the residual of the nonlinear system.
-This leads to the formation of an **inexact Newton method**:
-
-1. For the current guess of $u$, calculate $F(u)$ and its Jacobian matrix $\mathbf{J}$
-1. Perform $k$ iterations of an iterative linear solver to approximately solve $\mathbf{J} \delta u = - F(u)$
-1. Converged if $||\delta u|| < tol$
-1. Assemble the next guess as $\tilde{u} = u + \delta u$
-1. Assign $u = \tilde{u}$
-1. If not converged, go to (1)
-
-We may make further modifications to this algorithm to potentially improve performance such as only evaluating $\mathbf{J}$ every few iterations.
-If we employ Krylov methods for step (2), we do not necessarily need to form the Jacobian and instead only need to evaluate matrix vector products $\mathbf{J} \delta u$.
-This leads to the popular and powerful **Jacobian-Free Newton-Krylov (JFNK) method**, which is employed by many community codes and software libraries.
-Also common are **Newton-Multigrid methods**, where a few multigrid iterations are performed in step (2).
-We may further try to "globalize" the solution by combining the inexact Newton method with a line-search method to find an optimal decrease in the residual, usually under the condition $||F(u + \alpha \delta u)|| < ||F(u)||$ with $\alpha$ between 0 and 1.
-
-If we examine the pointwise Jacobi scheme for the fully-implicit Allen-Cahn, we see that this is essentially an inexact Newton method that does one inner iteration of Jacobi relaxation at each outer Newton iteration.
-Thus, we can see that there are some general similarities between these broad classes of nonlinear methods.
-**However, it is rare that the resulting algorithms are exactly equivalent to each other and it can be nontrivial to switch from a fixed-point to a root-finding solver.**
-
-### Types of Linear Solvers
-
-In the above discussion, we've observed that linear solvers are necessary as a result of the discretization of the governing equations or because we need to solve a nonlinear system of equations.
-**The choice of solver will depend on the size of your simulation and whether you can easily evaluate a Jacobian matrix of your system.**
-Up to a few thousand unknowns, direct linear solvers (e.g. LAPACK, UMFPACK, cuSolver, SuperLU) that offer dense or sparse variants of typical methods like LU decomposition and QR factorization will often be efficient, provided it is easy to evaluate the entries of the Jacobian matrix.
-However, it is important to remember that dense direct solvers typically scale O(n^2) for required memory and O(n^3) for the number of operations and quickly become unsolvable.
-The scalability of sparse direct solvers will depend on the particular method and the implementing library.
-For millions or billions of unknowns across large numbers of CPUs or GPUs, iterative solvers are often necessary.
-Here, a wide range of options exist; in particular, relaxation, multigrid, and Krylov methods all parallelize well and have been employed in a variety of community codes and numerical libraries.
-
-Some of the simplest iterative methods are the are stationary relaxation methods such as the Jacobi, Gauss-Seidel, and (Symmetric) Successive Over-Relaxation methods.
-Clasically, these are derived by splitting the Jacobian matrix as $J = D - E - F$, where $D$ is the diagonal, $-E$ is the purely lower triangular portion, and $-F$ is the purely upper triangular portion.
-Depending on how we manipulate $D$, $E$, and $F$, we obtain the above methods or their symmetric variants; however, **we may not need to directly form the Jacobian or its submatrices**, as we observed in the above Allen-Cahn example.
-**The simplicity and low memory requirements of relaxation methods makes them attractive methods, but they often converge slowly.**
-The convergence can be improved by employing multigrid methods: **Geometric Multigrid methods converge rapidly by applying relaxation methods** on multiple levels of structured grids and are popular solvers for a wide range of problems.
-
-Krylov methods (e.g. Conjugate Gradient, GMRES, BiCGSTAB, TFQMR) are a powerful family of linear solvers that form a subspace from a linear operator (such as the Jacobian) and the residual vectors of the system (this is a very simplified explanation).
-While these methods can be formulated to directly use the Jacobian, **most only require the evaluation of Jacobian-vector products**, which is what leads to the "Jacobian-free" nature of JFNK methods.
-This Jacobian-vector product is typically evaluated in either a functional form if the Jacobian can be easily obtained (e.g., the kernel of a linear heat equation), but for methods such as JFNK, **the Jacobian-vector product is readily approximated by the Gateaux derivative**.
-These methods can therefore be **straightforward to implement, even with intricate linear functions**.
-However, **convergence is strongly dependent on the condition number of the operator matrix.**
-
-The performance of Krylov methods can be improved through **preconditioning**.
-Here, we form an approximation to the overall Jacobian matrix, $\mathbf{M} \approx \mathbf{J}$.
-Depending on the exact method, we will then find solutions to some linear system of the residual, e.g., $\mathbf{M} z = r$, at certain points of the algorithm.
-If done correctly, the computational time and the number of iterations to reach the desired tolerance will decrease.
-The preconditioner therefore needs to (1) be easy to form and assemble, (2) be easy to solve and apply, and (3) should capture essential physics of the system.
-**Designing preconditioners is problem-dependent and can have a huge impact on the overall model performance**.
-Many possible options have been applied by the phase-field community, including relaxation methods (e.g., Jacobi, Gauss-Seidel), multigrid methods (both geometric and algebraic), incomplete LU and Cholesky factorizations, sparse approximate inverses, and multiplicative or additive Schwarz methods.
-**You will likely need to experiment with the best preconditioner for your model,** which can require a significant amount of time if your libraries don't already provide them.
-
-In summary: when choosing linear solvers, **it is not trivial to switch from a relaxation or multigrid method to a Krylov method (or vice versa)**, although the former methods can be used as preconditioners for the latter.
-Changing from one Krylov method to another can be relatively straightforward, but **some Krylov methods only apply to symmetric positive definite matrices**.
-Modifying the preconditioner can have varying difficulty: switching from a Jacobi to a Gauss-Seidel preconditioner is trivial, but switching to an ILU preconditioner might require much more effort.
+It is not trivial to switch from a relaxation or multigrid solver to a Krylov solver (or vice versa), although the former methods can be used as preconditioners for the latter.
+Changing from one Krylov method to another can be relatively straightforward, but some are restricted to systems that are symmetric positive definite.
+Modifying the preconditioner can have varying difficulty: switching from a Jacobi to a Gauss-Seidel preconditioner is trivial, but switching to an ILU preconditioner would require much more effort.
 
 # Choosing appropriate numerical libraries and/or what to write yourself (Steve)
 
@@ -306,13 +212,7 @@ Modifying the preconditioner can have varying difficulty: switching from a Jacob
 
 ## Consider licensing
 
-# Further reading
-
-## Solver Methods:
-
-1. Y. Saad. *Iterative Methods for Sparse Linear Systems, Second Edition.* Society for Industrial and Applied Mechanics, 2003.
-1. W.L. Briggs, V. Emden Henson, S.F. McCormick. *A Multigrid Tutorial, Second Edition.* Society for Industrial and Applied Mechanics, 2000.
-1. D.A. Knoll, D.E. Keyes. "Jacobian-free Newton-Krylov methods: a survey of approaches and applications." *J. Comput. Phys.* 193 (2004) 357-397.
+# Further reading (TBD)
 
 ***
 
