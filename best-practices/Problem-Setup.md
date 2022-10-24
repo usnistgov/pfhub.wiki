@@ -70,8 +70,7 @@ As the number of elements in each direction is increased from 40 to 80 to 160, c
 
 Oftentimes, the results of the phase field simulations are sensitive to the orientation and alignment of the key microstructural features with the mesh/grid points. To demonstrate this we pick a simple solidification problem with dendritic structure formation. In this case, we utilize the solidification example from the MOOSE-based phase field module. This example problem can quickly demonstrate dendritic structure formation including the formation of secondary dendritic arms in a computationally cost-effective manner. Here, we use 4-fold symmetry of the structure and vary the reference angles to misorient the dendritic arms with respect to the mesh. Dendritic structures corresponding to 0 and 45 degree reference angle is presented below: 
 
-<img width="898" alt="Screen Shot 2022-10-24 at 10 43 05 AM" src="https://user-images.githubusercontent.com/9493686/197633685-02be4629-ac9c-4865-ac66-ccd5d915de63.png">
-<img width="693" alt="Screen Shot 2022-10-24 at 10 43 17 AM" src="https://user-images.githubusercontent.com/9493686/197633744-12341a63-b5e5-4775-9505-f0a57e6d9eff.png">
+<img width="898" alt="Screen Shot 2022-10-24 at 10 43 05 AM" src="https://user-images.githubusercontent.com/9493686/197633685-02be4629-ac9c-4865-ac66-ccd5d915de63.png"> <img width="693" alt="Screen Shot 2022-10-24 at 10 43 17 AM" src="https://user-images.githubusercontent.com/9493686/197633744-12341a63-b5e5-4775-9505-f0a57e6d9eff.png">
 
 
     * Understand the kinetic behavior you are modeling. Have something to compare against.
