@@ -1,7 +1,7 @@
 Daniel Schwen, Jon Guyer
 
 * Start small and ensure quality before getting bigger
-* Look for libraries or implementations that already exist: try not to write everything yourself
+* Consider whether to invoke an existing library or implementation to save time, or write it yourself to gain a deeper understanding or implement non-standard features
 
 ## Follow good coding practices
 
