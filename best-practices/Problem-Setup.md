@@ -92,7 +92,7 @@ It is noteworthy that the shape of the dendrite varies with orientation (as obse
 
 <img width="500" alt="Screen Shot 2022-10-25 at 12 46 45 PM" src="https://user-images.githubusercontent.com/9493686/197868532-26c5d0b4-86fc-4d59-b08c-a94a2f8e8869.png">
 
-This highlights the slight differences between the dendrite shapes, especially the secondary dendritic arms. Additionally, the growth rate of the solid also varies with orientation as observed by the change in solid area fraction over time: 
+This highlights the slight differences between the dendrite shapes, especially the center and the secondary dendritic arms. Additionally, the growth rate of the solid also varies with orientation as observed by the change in solid area fraction over time: 
 
 <img width="500" alt="Screen Shot 2022-10-24 at 3 12 31 PM" src="https://user-images.githubusercontent.com/9493686/197639807-55c5725c-118e-45a2-ab6e-1e81d98a4fe6.png">
 
