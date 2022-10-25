@@ -4,7 +4,7 @@ Daniel Schwen, Jon Guyer
 
 ## Follow good coding practices
 
-The choice of the programming language requires a a multitude of considerations
+The choice of the programming language requires a multitude of considerations
 
 * Ease of development, familiarity of the language by the development team
 * Target architecture and operating systems, portability
@@ -17,9 +17,14 @@ Comment code generously. Whether it is for other developers working on the code 
 
 > "Code is more often read than written."
 
-Documentation can be roughly split into API documentation and inline code documentation. The former facilitates reuse of the code. [Doxygen](https://doxygen.nl/) is the _de facto_ standard for C++ API documentation, but supports many other languages, such as C, C#, Java, and Python. The latter, inline code comments, improves the readability and should capture the intent of the documented code (which can be very valuable for debugging purposes).
+Documentation can be roughly split into API documentation and inline code documentation. 
 
-API documentation should be augmented by _design documents_ that offer a high level overview over a code, library, or framework. Design documentation describes the the way different pars of the code fit together and their roles in the overall project.
+* API documentation facilitates reuse of the code. [Doxygen](https://doxygen.nl/) is the _de facto_ standard for C++ API documentation, but supports many other languages, such as C, C#, Java, and Python using Sphinx. 
+
+* Inline code comments improve the readability and should capture the intent of the documented code (which can be very valuable for debugging purposes).
+
+API documentation should be augmented by _design documents_ that offer a high level overview over a code, library, or framework. Design 
+documentation describes the way different pars of the code fit together and their roles in the overall project.
 
 ### End-user documentation
 
@@ -32,9 +37,11 @@ Key to successful software projects with broad adoption is good end-user documen
 
 ### Version control and metadata
 
-To facilitate contributions to a code version control is indispensable. Version control keeps track of all changes to the code and keeps every team member working on the right version. Version control systems enable the use of code review workflows (such as the _pull request_ workflow on [GitHub](https://github.com). Code review in turn allows for input from multiple developers and for productive feedback and improvement cycles leading to a higher code quality. Open version control platforms also invite outside contributions and user engagement, leading to project growth.
+Facilitating contributions to a code version control is indispensable. Version control keeps track of all changes to the code and keeps every team member working on the right version. Version control systems enable the use of code review workflows (such as the _pull request_ workflow on [GitHub](https://github.com). Code review in turn allows for input from multiple developers and for productive feedback and improvement cycles leading to a higher code quality. Open version control platforms also invite outside contributions and user engagement, leading to project growth.
 
-On open platforms it it important to add and maintain metadata, such as the code license. Authorship is tracked through the version control system.
+On open platforms it is important to add and maintain metadata, such as the code license. Authorship is tracked through the version control system.
+
+* If you do not spell out your license, potential users must assume you are granting _no rights_ to copy or reuse it.
 
 ### Continuous integration and testing
 
