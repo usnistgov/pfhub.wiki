@@ -1,5 +1,8 @@
 Daniel Schwen, Jon Guyer
 
+People don't usually arrive at phase-field methods from a software development background.
+This page recommends some approaches to reduce errors and wasted time before reaching a usable state -- including the installation process.
+
 * Start small and ensure quality before getting bigger
 * Consider whether to invoke an existing library or implementation to save time, or write it yourself to gain a deeper understanding or implement non-standard features
 
