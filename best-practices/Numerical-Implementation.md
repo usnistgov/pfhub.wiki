@@ -27,41 +27,41 @@ Here we give a brief overview of the strengths and weaknesses of each of these s
 ### Finite difference
 Finite difference discretizations are one of the most common spatial discretizations for phase-field codes. The field data is stored on the vertices of the mesh and derivatives are approximated using variable values at the point of interest and/or neighboring points. See the [Wikipedia page](https://en.wikipedia.org/wiki/Finite_difference_method) for a general introduction. While many flavors of finite difference methods exist, most finite difference phase-field codes use structured, uniform grids. 
 
-Strengths:
-- Simple to code
-- Minimal computational overhead
-- Adaptive meshing is possible
-
-Weaknesses:
-- Conservation is not guaranteed depending on the stencil 
-- Difficult to use on complex geometries (much more complicated on structured, non-uniform grids and much, much more complicated (impossible?) on unstructured grids)
-- Adaptive meshing is constrained by need for a structured mesh
-- Increased order of accuracy requires a wider stencil (i.e. points further away from the point of interest), which can be difficult for treating boundaries
-
 ### Finite volume
 With finite volume methods, the field data is stored for each element in the mesh (i.e., the "finite volume") and changes to the field data is calculated by summing the fluxes through the faces of the element. Therefore, finite volume methods are inherently conservative. Because the flux calculations are done on the faces, finite volume methods can be used on unstructured meshes. Also as a result of the emphasis on fluxes, finite volume methods solve the weak form of a PDE. See the [Wikipedia page](https://en.wikipedia.org/wiki/Finite_volume_method) for a general introduction.
 
-Strengths:
-- Naturally conservative
-- Can be used for arbitrary geometries (via unstructured meshes)
-- Simpler to implement than finite element methods
-
-Weaknesses:
-- More complicated to implement than finite difference or Fourier-pseudospectral
-- Orders of accuracy higher than two substantially increase complexity
 
 ### Finite element
-Finite element methods are the most complex of the common spatial discretization methods for phase-field codes. In a finite element method, field values are stored on pre-defined places of each element (the "degrees of freedom"). 
+Finite element methods are the most complex of the common spatial discretization methods for phase-field codes. In a finite element method, field values are stored on pre-defined places of each element (the "degrees of freedom"). The field variables in the element are represented by a function of pre-defined type (e.g. bilinear) that passes through the field values at each degree of freedom (the "shape function"). Derivatives are calculated through derivatives of the shape function. The field variables are evolved using volumetric integrals over the element, where the integrals are calculated using [quadrature](https://en.wikipedia.org/wiki/Gaussian_quadrature). Therefore, although field variables are stored at the degrees of freedom for the element, the evolution expressions are calculated on "quadrature points", which often are not in the same locations as the degrees of freedom. Due to the expressions being integral expressions, finite element methods operate on the weak form of a PDE. See the [Wikipedia page](https://en.wikipedia.org/wiki/Finite_element_method) for a general introduction.
 
 ### Fourier Pseudospectral
-Strengths:
-- (list)
+Along with finite difference methods, Fourier pseudospectral methods are historically a common spatial discretization for phase-field codes. Although Fourier pseudospectral methods have similar theoretical underpinnings as finite element methods, in practice implementing a Fourier pseudospectral code is much different than the other methods listed here. In comparison to the other methods with a local representation of the fields, the Fourier pseudospectral method has a global representation of the fields using sines and cosines. As a result, derivatives of fields can be calculated using fast Fourier transforms (FFTs); in reciprocal space a spatial derivative becomes a multiplication with a wavenumber. This FFT-centric approach avoids the need for linear solvers that the other spatial discretications may need, leading to a popular semi-implicit time integration scheme (see below for more details). Fourier pseudospectral methods have the fastest spatial convergence of any scheme here, exponential convergence (as compared to polynomial convergence for the other methods). To balance these advantages, Fourier pseudospectral methods have restrictions that the other methods do not. The reliance on FFTs means that periodic boundary conditions are the only type of boundary conditions possible. The FFTs also require a uniform, structured mesh, so no adaptive meshing is possible in most situations (e.g. unless a coodinate tranformation is possible to project onto a uniform, structured mesh).
 
-Weaknesses: 
-- (list)
+### Spatial Discretization Summary Table
+| | Strengths | Weaknesses |
+| --- | :---: | :---: |
+| __Finite difference__ | Simple to code <br/> Minimal computational overhead <br/> Adaptive meshing is possible | Conservation is not guaranteed depending on the stencil <br/> Difficult to use on complex geometries (more complicated on non-uniform grids and much more complicated (impossible?) on unstructured grids) <br/> Adaptive meshing is constrained by need for a structured mesh |
+| __Finite volume__ | Naturally conservative <br/> Adaptive meshing is possible <br/> Can be used for arbitrary geometries (via unstructured meshes) <br/> Simpler to implement than finite element methods  | More complicated to implement than finite difference or Fourier-pseudospectral <br/> Orders of accuracy higher than two substantially increase complexity |
+| __Finite element__ | Adaptive meshing is possible <br/> Can be used for arbitrary geometries (via unstructured meshes) <br/> Fairly straightforward extension to higher orders of accuracy <br/> Popularity in other domains may aid multiphysics coupling | Most complicated to code <br/> Most computational overhead |
+| __Fourier pseudospectral__ | Simple to code <br/> Highest spatial error convergence rate <br/> "Free" implicit handling of linear terms | Limited to periodic boundary conditions <br/> Limited to uniform, structured meshes |
 
-(Add a discussion on adaptive meshing)
-(Add a discussion on SBM, IIM, etc)
+### Adaptive Mesh Refinement
+Adaptive mesh refinement (AMR) is the process of changing the mesh for a calculation so that the mesh is finer in regions where the spatial error is expected to be high (e.g. where fields are changing rapidly) and coarser where the spatial error is expected to be low (e.g. where feidls are changing slowly). An example of adaptive mesh refinement for the PFHub Benchmark 3 problem is shown below:
+
+(Insert BM3 AMR example)
+
+Note that in this example the mesh is finest near the solid-liquid interface and coarsest far from the interface in the liquid. PFHub Benchmark 3 is an example of a problem where adaptive meshing is particularly useful -- at any given time, the area of the interfacial region is a small fraction of the total area. The interfacial region needs a fine mesh to resolve the transition of the order parameter, but a coarse mesh can be used far into the liquid where only thermal diffusion is active. The [uploaded results](https://pages.nist.gov/pfhub/simulations/3a.1/) with by far the fastest run times for this simulations, using MOOSE and PRISMS-PF, both take advantage of adaptive meshing.
+
+In other cases, the benefits of adaptive mesh refinement may not be worth the computation overhead and increase in complexity. The early stages of evolution for PFHub Benchmark 1 are an example of this case. The composition field is rapidly varying almost everywhere in the domain and coarsening the mesh in any location would likely introduce substantial error. 
+
+Three main adaptive meshing schemes are adaptive unstructured meshes (full freedom of mesh shape, but high overhead), block-structured meshes (a mesh made of rectangular regions at different levels of refinement), quadtree/octree meshes (hierarchical mesh where refinement occurs by bisecting parent elements).
+
+### Methods for Solving Problems with Irregular Geometries on Uniform Meshes
+Although many phase-field problems of interest can be solved in a rectangular domain with boundary conditions applied on the boundaries of the computational domain, in some cases you may want to apply boundary conditions along an _internal_ boundary. There are two typical circumstances where this occurs. One circumstance is where the domain of interest has some complex (perhaps dynamic) shape but you do not want to have a body fitting mesh (e.g. due to code or method limitations). The second circumstance is that you are using a Fourier pseudospectral method and want to impose non-periodic boundary conditions. 
+
+Two methods have been developed to handle this issue -- to impose boundary conditions internally in a computational domain that decouple the solution domain from the computational domain. The [immersed interface method](https://epubs.siam.org/doi/book/10.1137/1.9780898717464) is a sharp-interface method for imposing internal boundary conditions. The [smoothed boundary method](https://doi.org/10.1088/0965-0393/20/7/075008) is a diffuse interface method for imposing internal boundary conditions. In some circumstances, these methods may provide a performant way to side-step the restrictions on the meshes for Fourier pseudospectral or finite difference phase-field codes.
+
+To date none of the PFHub uploads have used these methods, but Benchmark 6b is an example of where it may be appropriate.
 
 ## Choosing a Time Integration Method
 
@@ -319,15 +319,23 @@ In summary: when choosing linear solvers, **it is not trivial to switch from a r
 Changing from one Krylov method to another can be relatively straightforward, but **some Krylov methods only apply to symmetric positive definite matrices**.
 Modifying the preconditioner can have varying difficulty: switching from a Jacobi to a Gauss-Seidel preconditioner is trivial, but switching to an ILU preconditioner might require much more effort.
 
-# Choosing appropriate numerical libraries and/or what to write yourself (Steve)
+# Choosing appropriate numerical libraries and/or what to write yourself
+The phase-field and broader scientific computing community has developed many libraries that you may choose to use as you implement your phase-field model. As you decide which methods you want to use, an important consideration is whether you intend to write code for certain functionality yourself or whether you want to use an existing library/framework for that functionality.
 
 ## Investigate existing solutions before writing your own
+Before coding your own functionality, it is always a good idea to explore what solutions already exist. Researchers have devoted their careers to developing some scientific computing libraries and frameworks, and they may be better for your application than something you write yourself. Even in the cases where you _could_ write code for some functionality yourself that is an improvement over existing solutions, it may not be worth your time to actually do so. Finally, even if you decide that your best course is to write your own functionality, learning about other solutions may inform your approach and/or help you frame to potential users what distinguishes your implementation.
 
 ### Consider how existing libraries interact
+Some libraries are packages in a larger collection where interfaces for interoperability have already been developed. Such large collections include [Trilinos](https://trilinos.github.io/), [PETSc](https://petsc.org/release/), and [hypre](https://github.com/hypre-space/hypre)/[SAMRAI](https://github.com/LLNL/SAMRAI)/[SUNDIALS](https://sundials.readthedocs.io/en/latest/). Staying within an ecosystem may reduce your time to solution and will keep you on a well-traveled path if you reach out to developers or a user community for help. 
 
 ### Consider local expertise
+An important consideration for choosing a library or framework is who else uses it. If many other researchers in your organization use a particular library/framework, you may want to as well -- when you run into issues, they might be able to help you (and vice versa).
 
 ## Consider licensing
+Another consideration for choosing a library or framework is what the license terms are. For commercial software, license terms may dictate that a new license must be bought for each CPU core being used. With paid software, you may also want to consider the future of your work, even if you have access to that software now, that may not be true if you move institutions, your institution changes what they buy, etc. Other people who would be interested in using code that you develop would also have to pay for the underlying software.
+
+For open-source libraries and frameworks, a wide variety of open-source licenses exist. While a discussion of the differences between these licenses is out of the scope of this document, the details of the license may constrain how you can use the library/framework and how you can distribute derivative works. One reference for open-source licenses is the [Open Source Initiative](https://opensource.org/licenses). The terms of these licenses can be confusing and disputed. The legal department at you institution may be able to offer advice.
+
 
 # Further reading
 
@@ -358,13 +366,3 @@ Alex Chadwick, Steve Dewitt
 * Identify relevant conservation laws and symmetries for your model and carefully ensure they are respected even after long times
 * Start small and add complexity. Add pieces to the model one part at a time during debugging. Check to see if it is working, then add more, then test again.
 * Have an expectation going in (back of the envelope, consider basic physics) and if it doesn’t do that, figure out why.
-
-
-
-
-
-
-
-
-
-
