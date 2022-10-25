@@ -27,8 +27,9 @@ Documentation can be roughly split into API documentation and inline code docume
     - [Doxygen](https://doxygen.nl/) is the _de facto_ standard for C++ API documentation, but supports many other languages, such as C, C#, Java, and Python.
     - [Sphinx](https://www.sphinx-doc.org/) is the _de facto_ standard for Python API documentation.
     - [ReadTheDocs](https://readthedocs.org/) is a widely used hosting site for software documentation.
-
 * Inline code comments improve the readability and should capture the intent of the documented code (which can be very valuable for debugging purposes).
+    - Choose variable names that reflect their function, and don't be afraid of long names.
+    - Use longer comments and [docstrings](https://peps.python.org/pep-0257/) to provide context for larger blocks of code.
 
 API documentation should be augmented by _design documents_ that offer a high level overview over a code, library, or framework. Design 
 documentation describes the way different pars of the code fit together and their roles in the overall project.
