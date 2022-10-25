@@ -322,7 +322,7 @@ Modifying the preconditioner can have varying difficulties: switching from a Jac
 ## Choosing an appropriate parallelism approach
 (Discuss distributed vs shared, CPU vs GPU)
 ### Distributed memory
-(pretty much just MPI, also mention UPC or Legion or Chumbo or whatever that one is called)
+(pretty much just MPI, also mention UPC or Legion or Charm++?)
 ### Shared memory
 CPU/GPU, performance portability layers
 
