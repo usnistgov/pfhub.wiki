@@ -1,4 +1,4 @@
-Daniel Schwen, Jon Guyer
+Daniel Schwen ([@dschwen](https://github.com/dschwen)), Jon Guyer ([@guyer](https://github.com/guyer)), Trevor Keller ([@tkphd](https://github.com/tkphd))
 
 People don't usually arrive at phase-field methods from a software development background.
 This page recommends some approaches to reduce errors and wasted time before reaching a usable state -- including the installation process.
