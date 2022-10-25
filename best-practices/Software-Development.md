@@ -75,5 +75,5 @@ The optimal CI infrastructure builds and tests the project with all explicitly s
 While regression tests only guarantee to maintain the _status quo_, they do not guarantee the correctness of the simulation results. _Code verification_ is required to ensure the code does what it is designed to do. Several verification approaches exist.
 
 1. Comparison to analytic solutions. This is often only achievable for the simplest problems (after all most simulation software is developed precisely to _numerically_ solve problems that have no analytical solutions).
-2. Method of manufactured solutions (also known as _forced solutions_). Here, a user defined solution to an equation system is forced by applying boundary conditions and source terms derived from inserting the user defined solution into the equation system.
+2. [Method of manufactured solutions](https://www.osti.gov/servlets/purl/759450-wLI4Ux/native/) (also known as _forced solutions_). Here, a user defined solution to an equation system is forced by applying boundary conditions and source terms derived from inserting the user defined solution into the equation system.
 3. Scaling laws. Known scaling laws, such as coarsening rate over time or convergence rate as a function of domain discretization, can be tested to discover implementation errors.
