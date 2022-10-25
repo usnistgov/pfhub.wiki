@@ -1,6 +1,6 @@
 When writing your own phase-field simulation code or when choosing among existing codes, the numerical implementation of the model is an important consideration. This section of Phase-Field Best Practices Guide is split into two subsections -- one focused on choosing appropriate numerical methods and one focused on choosing whether to code your own solvers or use existing libraries (and how to choose between existing libraries. Although these subsections are presented sequentially, these choices are more iterative than sequential. For example, you may start out deciding that a certain set of numerical methods are promising, but then switch to others after considering the availability of libraries.
 
-# Choosing an appropriate numerical method
+# Choosing an appropriate collection of numerical methods
 There is no consensus on what the "best" numerical methods for phase-field modeling are. In fact, given the diversity of the models and settings under the phase field umbrella, it is unlikely that any single collection of methods would be optimal for all phase-field modeling. Instead, a wide variety of numerical methods are used in the literature. For most problems of interest there are multiple numerical methods that can be used to obtain a solution to the model equations (and perhaps some methods that _cannot_ obtain a solution). Several factors to consider when choosing between numerical methods are: general computational performance, appropriateness for the planned computing hardware (e.g., GPUs), scalability, ease of implementation, and availability of libraries. Each researcher may have their own unique balance of these factors that leads them to choose a numerical approach. 
 
 These choices can be very important. The performance of different methods for a given problem can vary by orders of magnitudes. Likewise the complexity to implement the methods can vary by orders of magnitude -- some solvers can be written in a few tens of lines of code, some may take tens of thousands of lines. The path-dependency of the choices are also variable. Transitioning from a spectral code to a finite element code might necessitate an entire rewrite. Transitioning from one implicit time integration method to another may take a few hours.
@@ -318,6 +318,13 @@ Many possible options have been applied by the phase-field community, including 
 In summary: when choosing linear solvers, **it is not trivial to switch from a relaxation or multigrid method to a Krylov method (or vice versa)**, although the former methods can be used as preconditioners for the latter.
 Changing from one Krylov method to another can be relatively straightforward, but **some Krylov methods only apply to symmetric positive definite matrices**.
 Modifying the preconditioner can have varying difficulty: switching from a Jacobi to a Gauss-Seidel preconditioner is trivial, but switching to an ILU preconditioner might require much more effort.
+
+## Choosing an appropriate parallelism approach
+(Discuss distributed vs shared, CPU vs GPU)
+### Distributed memory
+(pretty much just MPI, also mention UPC or Legion or Chumbo or whatever that one is called)
+### Shared memory
+CPU/GPU, performance portability layers
 
 # Choosing appropriate numerical libraries and/or what to write yourself
 The phase-field and broader scientific computing community has developed many libraries that you may choose to use as you implement your phase-field model. As you decide which methods you want to use, an important consideration is whether you intend to write code for certain functionality yourself or whether you want to use an existing library/framework for that functionality.
