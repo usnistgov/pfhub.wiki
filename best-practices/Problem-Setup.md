@@ -88,7 +88,7 @@ Oftentimes, the results of the phase field simulations are sensitive to the orie
 <img width="400" alt="Screen Shot 2022-10-24 at 2 45 09 PM" src="https://user-images.githubusercontent.com/9493686/197635776-f71f35cc-fb98-49f8-bdb1-7b42cd32b421.png">
 <img width="400" alt="Screen Shot 2022-10-24 at 2 45 28 PM" src="https://user-images.githubusercontent.com/9493686/197635791-41d1b86d-409d-414a-9d1f-53eb4fc9d71c.png">
 
-It is noteworthy that the shape of the dendrite varies with orientation (as observed by the difference in the dendrite center). For better comparison, we rotate the 45$^o$ dendrite to align the primary dendrite arms with the reference orientation dendrite: 
+It is noteworthy that the shape of the dendrite varies with orientation (as observed by the difference in the dendrite center). For better comparison, we rotate the $45^o$ dendrite to align the primary dendrite arms with the reference orientation dendrite: 
 
 <img width="400" alt="Screen Shot 2022-10-25 at 1 00 00 PM" src="https://user-images.githubusercontent.com/9493686/197870256-c9e2857b-6d93-42a9-9585-227d538d1fa4.png">
 
