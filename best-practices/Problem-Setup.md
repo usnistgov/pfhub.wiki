@@ -59,7 +59,8 @@ In [Problem 1b](https://pages.nist.gov/pfhub/benchmarks/benchmark1.ipynb/#(b)-Sq
 
 The simulation initial conditions and the microstructures at t = 10,000 are shown in the figure below.
 
-<img width="817" alt="problem1b_summary" src="https://user-images.githubusercontent.com/16142451/197873128-ae77c486-751a-42f3-b116-fb32d220a0cd.png">
+<img width="711" alt="Screen Shot 2022-10-25 at 3 25 26 PM" src="https://user-images.githubusercontent.com/3810555/197874871-82d8d1c7-75a7-4d73-bd0c-98ec294e41a5.png">
+
 
 As the number of elements in each direction is increased from 40 to 80 to 160, changes in the microstructure are observed. However, once the number of elements increases to 320, no further changes are observed in the microstructure. Therefore, the problem is converged with respect to mesh resolution at nx = ny = 160. For this number of elements, each element has size $\Delta x = \Delta y$ = 200 / 160 = 1.25. Therefore, the number of elements through the diffuse interface width is 4.47 / 1.25 = 3.6. Practical experience in the phase-field community has shown that somewhere between 3 to 5 elements through the interface are usually required to obtain mesh convergence; however, the appropriate resolution is problem-specific, and convergence should be tested for the specific physics and parameters at hand.
 
