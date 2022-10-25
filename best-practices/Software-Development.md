@@ -19,7 +19,10 @@ Comment code generously. Whether it is for other developers working on the code 
 
 Documentation can be roughly split into API documentation and inline code documentation. 
 
-* API documentation facilitates reuse of the code. [Doxygen](https://doxygen.nl/) is the _de facto_ standard for C++ API documentation, but supports many other languages, such as C, C#, Java, and Python using Sphinx. 
+* API documentation facilitates reuse of the code. 
+    - [Doxygen](https://doxygen.nl/) is the _de facto_ standard for C++ API documentation, but supports many other languages, such as C, C#, Java, and Python.
+    - [Sphinx](https://www.sphinx-doc.org/) is the _de facto_ standard for Python API documentation.
+    - [ReadTheDocs](https://readthedocs.org/) is a widely used hosting site for software documentation.
 
 * Inline code comments improve the readability and should capture the intent of the documented code (which can be very valuable for debugging purposes).
 
