@@ -30,6 +30,12 @@ documentation describes the way different pars of the code fit together and thei
 
 Key to successful software projects with broad adoption is good end-user documentation. To ease the learning curve for new users, this documentation should contain
 
+* Installation
+    - Hardware requirements and software dependencies
+    - How to build
+    - How to install
+    - HPC considerations
+    - "Run the docker image" is not a (complete) installation instruction
 * Introductory tutorials
 * Examples
 * Theory docs
