@@ -90,9 +90,7 @@ Oftentimes, the results of the phase field simulations are sensitive to the orie
 
 It is noteworthy that the shape of the dendrite varies with orientation (as observed by the difference in the dendrite center). For better comparison, we rotate the 45$^o$ dendrite to align the primary dendrite arms with the reference orientation dendrite: 
 
-<img width="400" alt="Screen Shot 2022-10-25 at 12 46 45 PM" src="https://user-images.githubusercontent.com/9493686/197868532-26c5d0b4-86fc-4d59-b08c-a94a2f8e8869.png">
-
-<img width="368" alt="Screen Shot 2022-10-25 at 1 00 00 PM" src="https://user-images.githubusercontent.com/9493686/197870256-c9e2857b-6d93-42a9-9585-227d538d1fa4.png">
+<img width="400" alt="Screen Shot 2022-10-25 at 1 00 00 PM" src="https://user-images.githubusercontent.com/9493686/197870256-c9e2857b-6d93-42a9-9585-227d538d1fa4.png">
 
 
 This highlights the slight differences between the dendrite shapes, especially the center and the secondary dendritic arms. Additionally, the growth rate of the solid also varies with orientation as observed by the change in solid area fraction over time: 
