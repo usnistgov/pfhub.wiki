@@ -46,22 +46,22 @@ Along with finite difference methods, Fourier pseudospectral methods are histori
 | __Fourier pseudospectral__ | Simple to code <br/> Highest spatial error convergence rate <br/> "Free" implicit handling of linear terms | Limited to periodic boundary conditions <br/> Limited to uniform, structured meshes |
 
 ### Adaptive Mesh Refinement
-Adaptive mesh refinement (AMR) is the process of changing the mesh for a calculation so that the mesh is finer in regions where the spatial error is expected to be high (e.g. where fields are changing rapidly) and coarser where the spatial error is expected to be low (e.g. where feidls are changing slowly). An example of adaptive mesh refinement for the PFHub Benchmark 3 problem is shown below:
+Adaptive mesh refinement (AMR) is the process of changing the mesh for a calculation so that the mesh is finer in regions where the spatial error is expected to be high (e.g., where fields are changing rapidly) and coarser where the spatial error is expected to be low (e.g., where fields are changing slowly). An example of adaptive mesh refinement for the PFHub Benchmark 3 problem is shown below:
 
 (Insert BM3 AMR example)
 
-Note that in this example the mesh is finest near the solid-liquid interface and coarsest far from the interface in the liquid. PFHub Benchmark 3 is an example of a problem where adaptive meshing is particularly useful -- at any given time, the area of the interfacial region is a small fraction of the total area. The interfacial region needs a fine mesh to resolve the transition of the order parameter, but a coarse mesh can be used far into the liquid where only thermal diffusion is active. The [uploaded results](https://pages.nist.gov/pfhub/simulations/3a.1/) with by far the fastest run times for this simulations, using MOOSE and PRISMS-PF, both take advantage of adaptive meshing.
+Note that in this example, the mesh is the finest near the solid-liquid interface and coarsest far from the interface in the liquid. PFHub Benchmark 3 is an example of a problem where adaptive meshing is particularly useful -- at any given time, the area of the interfacial region is a small fraction of the total area. The interfacial region needs a fine mesh to resolve the transition of the order parameter, but a coarse mesh can be used far into the liquid where only thermal diffusion is active. The [uploaded results](https://pages.nist.gov/pfhub/simulations/3a.1/) with by far the fastest run times for this simulations, using MOOSE and PRISMS-PF, both take advantage of adaptive meshing.
 
-In other cases, the benefits of adaptive mesh refinement may not be worth the computation overhead and increase in complexity. The early stages of evolution for PFHub Benchmark 1 are an example of this case. The composition field is rapidly varying almost everywhere in the domain and coarsening the mesh in any location would likely introduce substantial error. 
+In other cases, the benefits of adaptive mesh refinement may not be worth the computation overhead and increase in complexity. The early stages of evolution for PFHub Benchmark 1 are an example of this case. The composition field is rapidly varying almost everywhere in the domain, and coarsening the mesh in any location would likely introduce substantial error. 
 
 Three main adaptive meshing schemes are adaptive unstructured meshes (full freedom of mesh shape, but high overhead), block-structured meshes (a mesh made of rectangular regions at different levels of refinement), quadtree/octree meshes (hierarchical mesh where refinement occurs by bisecting parent elements).
 
 ### Methods for Solving Problems with Irregular Geometries on Uniform Meshes
-Although many phase-field problems of interest can be solved in a rectangular domain with boundary conditions applied on the boundaries of the computational domain, in some cases you may want to apply boundary conditions along an _internal_ boundary. There are two typical circumstances where this occurs. One circumstance is where the domain of interest has some complex (perhaps dynamic) shape but you do not want to have a body fitting mesh (e.g. due to code or method limitations). The second circumstance is that you are using a Fourier pseudospectral method and want to impose non-periodic boundary conditions. 
+Although many phase-field problems of interest can be solved in a rectangular domain with boundary conditions applied on the boundaries of the computational domain, in some cases, you may want to apply boundary conditions along an _internal_ boundary. There are two typical circumstances where this occurs. One circumstance is where the domain of interest has some complex (perhaps dynamic) shape but you do not want to have a body-fitting mesh (e.g., due to code or method limitations). The second circumstance is that you are using a Fourier pseudospectral method and want to impose non-periodic boundary conditions. 
 
 Two methods have been developed to handle this issue -- to impose boundary conditions internally in a computational domain that decouple the solution domain from the computational domain. The [immersed interface method](https://epubs.siam.org/doi/book/10.1137/1.9780898717464) is a sharp-interface method for imposing internal boundary conditions. The [smoothed boundary method](https://doi.org/10.1088/0965-0393/20/7/075008) is a diffuse interface method for imposing internal boundary conditions. In some circumstances, these methods may provide a performant way to side-step the restrictions on the meshes for Fourier pseudospectral or finite difference phase-field codes.
 
-To date none of the PFHub uploads have used these methods, but Benchmark 6b is an example of where it may be appropriate.
+To date, none of the PFHub uploads have used these methods, but Benchmark 6b is an example of where it may be appropriate.
 
 ## Choosing a Time Integration Method
 
@@ -73,7 +73,7 @@ Classic examples include:
 - Backward Euler (BE) method, a first-order implicit method
 - Crank-Nicolson (CN) method, a second-order semi-implicit method
 
-These methods often serve as prototypes for other families of general purpose time integrators that have successfully been employed in phase-field codes.
+These methods often serve as prototypes for other families of general-purpose time integrators that have successfully been employed in phase-field codes.
 **Many of the community codes that participate in PFHub already offer selections of time integrators; the documentation of those packages will often include suggestions on what to choose for your model.**
 
 If you are using a code that does not provide its own time integrators or you are writing your own code, there are many factors to consider when picking a scheme.
@@ -81,12 +81,12 @@ If you are using a code that does not provide its own time integrators or you ar
 You may need to experiment with different schemes to find the right balance of performance and accuracy for your needs.**
 This last step can require significant amounts of time and coding.
 
-If you need to implement your own time integrator, we provide a brief overview of integration schemes and their strengths and weaknesses, but the discussion serves as a relatively high-level overview.
+If you need to implement your own time integrator, we provide a brief overview of integration schemes and their strengths and weaknesses, but this discussion serves as a relatively high-level overview.
 Time integration is an active area of research across the phase-field, applied math, and computational science communities, and it is impossible to cover every consideration.
 
 ### General Guidelines
 
-1. For initial development, it is best to start with simpler schemes like Forward Euler. This will allow you to gain understanding of your model's behavior, check for bugs in the basic mechanics of the code, and start estimating the cost of simulations. If the model is inexpensive or you don't plan to use the code more than a few times, a basic integrator may be all you need.
+1. For initial development, it is best to start with simpler schemes like Forward Euler. This will allow you to gain an understanding of your model's behavior, check for bugs in the basic mechanics of the code, and start estimating the cost of simulations. If the model is inexpensive or you don't plan to use the code more than a few times, a basic integrator may be all you need.
 1. If you are forced to use small time steps on the scale of time you want to simulate, you might consider an implicit integrator (again, start with simpler schemes like BE or CN).
 1. If your model contains varying time scales (e.g. from coupled physics, concentration-dependent mobility) and you have difficulty maintaining a stable time step or find that the convergence is unpredictable, adaptive time stepping will likely be helpful. If your using explicit schemes, consider trying an embedded Runge-Kutta method. For implicit schemes, you might try a higher-order BDF method if your right-hand-side function is expensive to compute or a diagonally implicit Runge-Kutta method.
 1. If you need to solve an elliptic governing equation simultaneously ([as in Benchmark 6](https://pages.nist.gov/pfhub/benchmarks/benchmark6-hackathon.ipynb/)), the resulting system of differential-algebraic equations (DAEs) is likely to be very stiff. Even if the time-dependent portion is not expensive to evaluate, the cost of constantly performing the elliptic solve can be significant with explicit methods. Consider BDF methods, diagonally implicit or additive Runge-Kutta methods, or Rosenbrock methods.
