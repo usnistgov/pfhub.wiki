@@ -47,7 +47,6 @@ We used the results form Benchmark problems 1a and 1b to analyze the effect of b
 As can be seen in the figure above, for periodic boundary boundaries the $\alpha$ - $\beta$ domains are **continuous** on opposite sides of the system. For No-flux boundaries, the $\alpha$ - $\beta$ interfaces are **normal** to the boundary. For Dirichlet boundaries (bottom boundary of the right panel), the value of _c_ is **fixed** along the boundary. 
  
 # Convergence studies
-### Carry out time step convergence studies. Try higher-order schemes, adaptive time stepping, etc. For explicit time integration, know your stability limit.
 
 ### Carry out a convergence study on the interfacial width. Include impact on all coupled physics. (Demonstrate how to do it on PFHub).
 
@@ -62,6 +61,16 @@ The simulation initial conditions and the microstructures at t = 10,000 are show
 <img width="817" alt="problem1b_summary" src="https://user-images.githubusercontent.com/3810555/196849208-c2f56eca-5433-4a0b-ba8f-360d36d631a7.png">
 
 As the number of elements in each direction is increased from 40 to 80 to 160, changes in the microstructure are observed. However, once the number of elements increases to 320, no further changes are observed in the microstructure. Therefore, the problem is converged with respect to mesh resolution at nx = ny = 160. For this number of elements, each element has size $\Delta x = \Delta y$ = 200 / 160 = 1.25. Therefore, the number of elements through the diffuse interface width is 4.47 / 1.25 = 3.6. Practical experience in the phase-field community has shown that somewhere between 3 to 5 elements through the interface are usually required to obtain mesh convergence; however, the appropriate resolution is problem-specific, and convergence should be tested for the specific physics and parameters at hand.
+
+### Carry out time step convergence studies. Try higher-order schemes, adaptive time stepping, etc. For explicit time integration, know your stability limit.
+
+Details on explicit stability limit here.
+
+For codes that use an implicit time stepping scheme such as the MOOSE framework or FiPy, there is no stability limit above which results become unstable. However, discretization error still occurs in implicit schemes and increases with the size of the time step taken. Therefore, a convergence study should be carried out to ensure that the size of the time step does not affect the simulation results. As an example, we can again consider [Benchmark Problem 1](https://pages.nist.gov/pfhub/benchmarks/benchmark1.ipynb/) from the Phase-Field Community Hub. [Problem 1b](https://pages.nist.gov/pfhub/benchmarks/benchmark1.ipynb/#(b)-Square-no-flux) was solved with the phase-field module from the MOOSE framework using _nx_ = _ny_ = 160. The results are shown below. The microstructure at t = 1000 remains the same for $\Delta t = 0.1$, $\Delta t = 0.25$, and $\Delta t = 0.5$. Some differences in the microstructure are observed at $\Delta t = 1$, and further differences become apparent at $\Delta t = 4$. In practice, it is recommended to start with a given time step and gradually decrease it until no changes are apparent with further decreases in time step size.
+
+![Screen Shot 2022-10-24 at 9 43 26 PM](https://user-images.githubusercontent.com/3810555/197662555-124119a2-0bad-4bd4-a4c9-e5f684adad26.png)
+
+Adaptive time stepping can be useful to increase the time step size during portions of the simulation where there are fewer 
 
 * Assume your results are wrong until you prove to yourself they are right
     * Test rotations, translations, etc.; Purposely misalign problem with the mesh and see impact of result
