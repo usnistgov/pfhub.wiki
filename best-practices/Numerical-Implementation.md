@@ -172,7 +172,7 @@ Depending on your spatial/temporal discretizations and whether you need to solve
 **Many codes will already provide solvers that work well for their packages.**
 For example, if you were implementing a model in FEniCS, the developers have already exposed options from PETSC's nonlinear and linear solver interfaces and you can easily switch between different dense, sparse, and iterative methods.
 Even if you are implementing your own code, **solvers may already be available from the libraries you link to and you may not need to write your own.**
-For example, SUNDIALS leverages Jacobian-free Newton-Krylov (JFNK) methods for most of its time stepper modules and also provides a general nonlinear solver with several varieties of inexact Newton and fixed-point methods, and all a user needs to get started is their right-hand-side or residual functions.
+For example, SUNDIALS provides a set of linear and nonlinear solvers that are already optimized for its time stepping routines.
 
 If you need to write your own solvers, we provide some general guidelines below.
 
