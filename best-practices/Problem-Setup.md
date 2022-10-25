@@ -92,8 +92,6 @@ It is noteworthy that the shape of the dendrite varies with orientation (as obse
 
 <img width="500" alt="Screen Shot 2022-10-24 at 3 12 31 PM" src="https://user-images.githubusercontent.com/9493686/197639807-55c5725c-118e-45a2-ab6e-1e81d98a4fe6.png">
 
-<img width="886" alt="Screen Shot 2022-10-24 at 10 42 46 AM" src="https://user-images.githubusercontent.com/9493686/197863093-8d3cb6e9-9cef-441c-ab84-529588b8d8d9.png">
-
 
 These effects are also influenced by the discretization of the mesh. Therefore, it is important to check the effect of orientation by misaligning the grids. 
 
