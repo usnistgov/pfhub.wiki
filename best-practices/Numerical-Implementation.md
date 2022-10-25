@@ -144,6 +144,11 @@ More powerful solvers like Newton-Krylov methods will require more memory, but w
 While not universally true, this leads to a rule of thumb that for equal numbers of stages or steps, an explicit scheme will require less memory than an implicit scheme.
 However, low-order implicit schemes may be able to take significantly larger time steps than even high-order explicit schemes, which can equalize the overall cost.
 
+### Coupling and Consistency
+
+Comment about how hard it can be to solve multiple equations simultaneously.
+Do you solve multiple small systems or one large system?
+
 ### Semi-Implicit and ImEx Methods
 
 In semi-implicit and implicit-explicit (ImEx) methods, different terms in the governing equations are approximated by different implicit or explicit schemes.
