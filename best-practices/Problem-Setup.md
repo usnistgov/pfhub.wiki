@@ -70,7 +70,7 @@ For codes that use an implicit time stepping scheme such as the MOOSE framework 
 
 ![Screen Shot 2022-10-24 at 9 43 26 PM](https://user-images.githubusercontent.com/3810555/197662555-124119a2-0bad-4bd4-a4c9-e5f684adad26.png)
 
-Adaptive time stepping can be useful to increase the time step size during portions of the simulation where there are fewer 
+Adaptive time stepping can be useful to increase the time step size during time periods in the simulation where there are fewer microstructural changes, particularly for codes that use implicit time stepping schemes. However, convergence must still be checked for the parameters of the time stepping scheme being used. An example is the IterationAdaptiveDt time stepping scheme used in the MOOSE framework. This scheme attempts to increase or decrease the time step to keep the solver using a certain number of nonlinear iterations (controlled by the parameter `optimal_iterations`), within a window or plus or minus the parameter `iteration_window`. Higher values of `optimal_iteratio
 
 * Assume your results are wrong until you prove to yourself they are right
     * Test rotations, translations, etc.; Purposely misalign problem with the mesh and see impact of result
