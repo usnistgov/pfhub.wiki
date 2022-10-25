@@ -37,7 +37,7 @@ Key to successful software projects with broad adoption is good end-user documen
 
 ### Version control and metadata
 
-Facilitating contributions to a code version control is indispensable. Version control keeps track of all changes to the code and keeps every team member working on the right version. Version control systems enable the use of code review workflows (such as the _pull request_ workflow on [GitHub](https://github.com). Code review in turn allows for input from multiple developers and for productive feedback and improvement cycles leading to a higher code quality. Open version control platforms also invite outside contributions and user engagement, leading to project growth.
+To facilitate contributions to a code, version control is indispensable. Version control keeps track of all changes to the code and keeps every team member working on the right version. Version control systems enable the use of code review workflows (such as the _pull request_ workflow on [GitHub](https://github.com). Code review in turn allows for input from multiple developers and for productive feedback and improvement cycles leading to a higher code quality. Open version control platforms also invite outside contributions and user engagement, leading to project growth.
 
 On open platforms it is important to add and maintain metadata, such as the code license. Authorship is tracked through the version control system.
 
