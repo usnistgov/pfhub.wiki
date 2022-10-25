@@ -1,6 +1,7 @@
 Daniel Schwen, Jon Guyer
 
 * Start small and ensure quality before getting bigger
+* Look for libraries or implementations that already exist: try not to write everything yourself
 
 ## Follow good coding practices
 
