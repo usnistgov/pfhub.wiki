@@ -122,12 +122,12 @@ Additionally, from a working FE code, it is straightforward to implement either 
 
 By comparison, fully implicit methods will usually require the implementation of nonlinear and linear solvers.
 Some methods might allow for one of these eliminated: for example, the linearly implicit Rosenbrock Methods do not require a nonlinear solver.
-However, most codes will adopt a modified Newton method where a linear solve is required at each nonlinear iteration.
-The BE method can be a prototype for various flavors of implicit Runge-Kutta methods (IRK, DIRK, SDIRK, ESDIRK, etc.), Adams-Moulton methods, or Backward Differentiation Formula (BDF) methods, but there is less similarity between these methods than there is between the explicit methods.
+However, most codes will adopt a modified Newton method where a linear solver is required at each nonlinear iteration.
+The BE method can be a prototype for various flavors of implicit Runge-Kutta methods (IRK, DIRK, SDIRK, ESDIRK, etc.), Adams-Moulton methods, or Backward Differentiation Formula (BDF) methods, but there are fewer similarities between these methods than there is between the explicit methods.
 
 **Time step cost and size:**
-Due to the need to solve a (non-)linear system of equations, one time step of an implicit method can orders of magnitude more expensive than one time step of an explicit method.
-If iterative solvers are employed, the cost of each step will also with the overall conditioning of the system from one time step to the next.
+Due to the need to solve a (non-)linear system of equations, one time step of an implicit method can be orders of magnitude more expensive than one time step of an explicit method.
+If iterative solvers are employed, the cost of each step will also vary with the overall conditioning of the system from one time step to the next.
 
 However, it is well-known that explicit solvers often have strict requirements for the stable time step size (e.g., $\Delta t \propto \Delta x^2$ for FE discretization of heat equation).
 By comparison, most implicit methods are either unconditionally stable or have much wider stability regions
@@ -157,8 +157,8 @@ The largest stable or accurate time step size will typically be reduced compared
 
 ### Time Step Adaptivity
 
-When choosing the time step size of an integrator, there is a need to balance computational cost (i.e., larger step size, fewer time steps, lower cost) and the numerical accuracy (smaller step size, better approximation of time derivatives, lower error and improved solvability).
-Just as we can adaptively refine and coarsen the mesh of a spatial discretization to improve accuracy or reduce computational cost, we can also employ adaptive methods when choosing a time step.
+When choosing the time step size of an integrator, there is a need to balance computational cost (i.e., larger step size, fewer time steps, lower cost) and the numerical accuracy (smaller step size, better approximation of time derivatives, lower error, and improved solvability).
+Just as we can adaptively refine and coarsen the mesh of a spatial discretization to improve accuracy or reduce the computational cost, we can also employ adaptive methods when choosing a time step.
 In many Runge-Kutta and Rosenbrock methods, the scheme provides an embedded estimate of the error in the solution.
 A weighted norm of this error can be compared to a specified tolerance, which decides if the time step is accepted or rejected, and then the step size can be adjusted by a PID controller or some other filter.
 In multistep methods, we can derive estimates of the leading truncation error, which then allows us to check the accuracy of a step.
@@ -172,7 +172,7 @@ Depending on your spatial/temporal discretizations and whether you need to solve
 **Many codes will already provide solvers that work well for their packages.**
 For example, if you were implementing a model in FEniCS, the developers have already exposed options from PETSC's nonlinear and linear solver interfaces and you can easily switch between different dense, sparse, and iterative methods.
 Even if you are implementing your own code, **solvers may already be available from the libraries you link to and you may not need to write your own.**
-For example, SUNDIALS provides a set of linear and nonlinear solvers that are already optimized for its time stepping routines.
+For example, SUNDIALS provides a set of linear and nonlinear solvers that are already optimized for its time-stepping routines.
 
 If you need to write your own solvers, we provide some general guidelines below.
 
@@ -188,7 +188,7 @@ $$
 
 where $n$ corresponds to the time step of the solution, $i$ corresponds to the grid points, $\Delta t$ is the time step, $Q$ is the driving force, and $g'$ and $p'$ are the derivatives of the double-well and interpolation function, respectively.
 Note that we assume values of 1 for mobility, $\kappa / \Delta x^2$, and the well height.
-All of the quantities on the right-hand side are known: we can evaluate each $\phi_i^{n+1}$ directly without needing to perform any linear or nonlinear solves.
+All of the quantities on the right-hand side are known: we can evaluate each $\phi_i^{n+1}$ directly without needing to perform any linear or nonlinear solvers.
 This is sometimes referred to as "linearization through explicit time stepping."
 
 A common approach to improve time step stability of a PFM is to employ a convex split of the governing equations where we decompose the nonlinear terms as $g(\phi) = g_+ (\phi) + g_- (\phi)$ and $p(\phi) = p_+ (\phi) + p_- (\phi)$, where $+$ indicates the purely convex portion of the function and $-$ is the remaining (presumably concave) portion.
@@ -217,9 +217,9 @@ Two of the most common types of nonlinear methods you will encounter are **fixed
 We can usually convert fixed-point problems to root-finding problems by letting $F(u) = G(u) - u$, but the reverse conversion may not be as well-behaved and will be problem dependent.
 These methods have some similarities in underlying concepts, but the resulting algorithms and implementation can vastly differ.
 
-While not dicussed here, another important class of nonlinear methods are Full Approximation Scheme (FAS) multigrid solvers.
+While not discussed here, another important class of nonlinear methods is Full Approximation Scheme (FAS) multigrid solvers.
 In FAS, we obtain solutions of the system $A(u) = f$ by relaxing the residual and its error on progressively coarsened grids, after which we interpolate a set of corrections onto the finer grid levels.
-Depending on the forms of $A(u)$ and $f$, this method can look like a fixed-point or root-finding method can be applied to a wide range of systems, although the implementation can be quite complex.
+Depending on the forms of $A(u)$ and $f$, this method can look like a fixed-point or root-finding method that can be applied to a wide range of systems, although the implementation can be quite complex.
 
 **Fixed-Point Methods:** A basic fixed-point method will often adopt the following approach:
 
@@ -274,15 +274,15 @@ This leads to the formation of an **inexact Newton method**:
 1. Assign $u = \tilde{u}$
 1. If not converged, go to (1)
 
-We may make further modifications to this algorithm to potentially improve performance such as only evaluating $\mathbf{J}$ every few iterations.
-If we employ Krylov methods for step (2), we do not necessarily need to form the Jacobian and instead only need to evaluate matrix vector products $\mathbf{J} \delta u$.
+We may make further modifications to this algorithm to potentially improve performance, such as only evaluating $\mathbf{J}$ every few iterations.
+If we employ Krylov methods for step (2), we do not necessarily need to form the Jacobian and instead only need to evaluate matrix-vector products $\mathbf{J} \delta u$.
 This leads to the popular and powerful **Jacobian-Free Newton-Krylov (JFNK) method**, which is employed by many community codes and software libraries.
 Also common are **Newton-Multigrid methods**, where a few multigrid iterations are performed in step (2).
 We may further try to "globalize" the solution by combining the inexact Newton method with a line-search method to find an optimal decrease in the residual, usually under the condition $||F(u + \alpha \delta u)|| < ||F(u)||$ with $\alpha$ between 0 and 1.
 
 If we examine the pointwise Jacobi scheme for the fully-implicit Allen-Cahn, we see that this is essentially an inexact Newton method that does one inner iteration of Jacobi relaxation at each outer Newton iteration.
 Thus, we can see that there are some general similarities between these broad classes of nonlinear methods.
-**However, it is rare that the resulting algorithms are exactly equivalent to each other and it can be nontrivial to switch from a fixed-point to a root-finding solver.**
+**However, it is rare that the resulting algorithms are exactly equivalent to each other, and it can be nontrivial to switch from a fixed-point to a root-finding solver.**
 
 ### Types of Linear Solvers
 
@@ -292,32 +292,32 @@ Up to a few thousand unknowns, direct linear solvers (e.g. LAPACK, UMFPACK, cuSo
 However, it is important to remember that dense direct solvers typically scale O(n^2) for required memory and O(n^3) for the number of operations and quickly become unsolvable.
 The scalability of sparse direct solvers will depend on the particular method and the implementing library.
 For millions or billions of unknowns across large numbers of CPUs or GPUs, iterative solvers are often necessary.
-Here, a wide range of options exist; in particular, relaxation, multigrid, and Krylov methods all parallelize well and have been employed in a variety of community codes and numerical libraries.
+Here, a wide range of options exists; in particular, relaxation, multigrid, and Krylov methods all parallelize well and have been employed in a variety of community codes and numerical libraries.
 
-Some of the simplest iterative methods are the are stationary relaxation methods such as the Jacobi, Gauss-Seidel, and (Symmetric) Successive Over-Relaxation methods.
-Clasically, these are derived by splitting the Jacobian matrix as $J = D - E - F$, where $D$ is the diagonal, $-E$ is the purely lower triangular portion, and $-F$ is the purely upper triangular portion.
+Some of the simplest iterative methods are stationary relaxation methods such as the Jacobi, Gauss-Seidel, and (Symmetric) Successive Over-Relaxation methods.
+Classically, these are derived by splitting the Jacobian matrix as $J = D - E - F$, where $D$ is the diagonal, $-E$ is the purely lower triangular portion, and $-F$ is the purely upper triangular portion.
 Depending on how we manipulate $D$, $E$, and $F$, we obtain the above methods or their symmetric variants; however, **we may not need to directly form the Jacobian or its submatrices**, as we observed in the above Allen-Cahn example.
-**The simplicity and low memory requirements of relaxation methods makes them attractive methods, but they often converge slowly.**
+**The simplicity and low memory requirements of relaxation methods make them attractive methods, but they often converge slowly.**
 The convergence can be improved by employing multigrid methods: **Geometric Multigrid methods converge rapidly by applying relaxation methods** on multiple levels of structured grids and are popular solvers for a wide range of problems.
 
 Krylov methods (e.g. Conjugate Gradient, GMRES, BiCGSTAB, TFQMR) are a powerful family of linear solvers that form a subspace from a linear operator (such as the Jacobian) and the residual vectors of the system (this is a very simplified explanation).
 While these methods can be formulated to directly use the Jacobian, **most only require the evaluation of Jacobian-vector products**, which is what leads to the "Jacobian-free" nature of JFNK methods.
 This Jacobian-vector product is typically evaluated in either a functional form if the Jacobian can be easily obtained (e.g., the kernel of a linear heat equation), but for methods such as JFNK, **the Jacobian-vector product is readily approximated by the Gateaux derivative**.
-These methods can therefore be **straightforward to implement, even with intricate linear functions**.
+These methods can, therefore, be **straightforward to implement, even with intricate linear functions**.
 However, **convergence is strongly dependent on the condition number of the operator matrix.**
 
 The performance of Krylov methods can be improved through **preconditioning**.
 Here, we form an approximation to the overall Jacobian matrix, $\mathbf{M} \approx \mathbf{J}$.
 Depending on the exact method, we will then find solutions to some linear system of the residual, e.g., $\mathbf{M} z = r$, at certain points of the algorithm.
 If done correctly, the computational time and the number of iterations to reach the desired tolerance will decrease.
-The preconditioner therefore needs to (1) be easy to form and assemble, (2) be easy to solve and apply, and (3) should capture essential physics of the system.
+The preconditioner, therefore, needs to (1) be easy to form and assemble, (2) be easy to solve and apply, and (3) should capture the essential physics of the system.
 **Designing preconditioners is problem-dependent and can have a huge impact on the overall model performance**.
 Many possible options have been applied by the phase-field community, including relaxation methods (e.g., Jacobi, Gauss-Seidel), multigrid methods (both geometric and algebraic), incomplete LU and Cholesky factorizations, sparse approximate inverses, and multiplicative or additive Schwarz methods.
 **You will likely need to experiment with the best preconditioner for your model,** which can require a significant amount of time if your libraries don't already provide them.
 
 In summary: when choosing linear solvers, **it is not trivial to switch from a relaxation or multigrid method to a Krylov method (or vice versa)**, although the former methods can be used as preconditioners for the latter.
 Changing from one Krylov method to another can be relatively straightforward, but **some Krylov methods only apply to symmetric positive definite matrices**.
-Modifying the preconditioner can have varying difficulty: switching from a Jacobi to a Gauss-Seidel preconditioner is trivial, but switching to an ILU preconditioner might require much more effort.
+Modifying the preconditioner can have varying difficulties: switching from a Jacobi to a Gauss-Seidel preconditioner is trivial, but switching to an ILU preconditioner might require much more effort.
 
 ## Choosing an appropriate parallelism approach
 (Discuss distributed vs shared, CPU vs GPU)
@@ -327,7 +327,7 @@ Modifying the preconditioner can have varying difficulty: switching from a Jacob
 CPU/GPU, performance portability layers
 
 # Choosing appropriate numerical libraries and/or what to write yourself
-The phase-field and broader scientific computing community has developed many libraries that you may choose to use as you implement your phase-field model. As you decide which methods you want to use, an important consideration is whether you intend to write code for certain functionality yourself or whether you want to use an existing library/framework for that functionality.
+The phase-field and broader scientific computing community have developed many libraries that you may choose to use as you implement your phase-field model. As you decide which methods you want to use, an important consideration is whether you intend to write code for certain functionality yourself or whether you want to use an existing library/framework for that functionality.
 
 ## Investigate existing solutions before writing your own
 Before coding your own functionality, it is always a good idea to explore what solutions already exist. Researchers have devoted their careers to developing some scientific computing libraries and frameworks, and they may be better for your application than something you write yourself. Even in the cases where you _could_ write code for some functionality yourself that is an improvement over existing solutions, it may not be worth your time to actually do so. Finally, even if you decide that your best course is to write your own functionality, learning about other solutions may inform your approach and/or help you frame to potential users what distinguishes your implementation.
@@ -341,7 +341,7 @@ An important consideration for choosing a library or framework is who else uses 
 ## Consider licensing
 Another consideration for choosing a library or framework is what the license terms are. For commercial software, license terms may dictate that a new license must be bought for each CPU core being used. With paid software, you may also want to consider the future of your work, even if you have access to that software now, that may not be true if you move institutions, your institution changes what they buy, etc. Other people who would be interested in using code that you develop would also have to pay for the underlying software.
 
-For open-source libraries and frameworks, a wide variety of open-source licenses exist. While a discussion of the differences between these licenses is out of the scope of this document, the details of the license may constrain how you can use the library/framework and how you can distribute derivative works. One reference for open-source licenses is the [Open Source Initiative](https://opensource.org/licenses). The terms of these licenses can be confusing and disputed. The legal department at you institution may be able to offer advice.
+For open-source libraries and frameworks, a wide variety of open-source licenses exist. While a discussion of the differences between these licenses is out of the scope of this document, the details of the license may constrain how you can use the library/framework and how you can distribute derivative works. One reference for open-source licenses is the [Open Source Initiative](https://opensource.org/licenses). The terms of these licenses can be confusing and disputed. The legal department at your institution may be able to offer advice.
 
 
 # Further reading
@@ -372,4 +372,4 @@ Alex Chadwick, Steve Dewitt
 * Consider your temporal discretization scheme and use temporal error estimation when possible (implicit, explicit, etc.)
 * Identify relevant conservation laws and symmetries for your model and carefully ensure they are respected even after long times
 * Start small and add complexity. Add pieces to the model one part at a time during debugging. Check to see if it is working, then add more, then test again.
-* Have an expectation going in (back of the envelope, consider basic physics) and if it doesn’t do that, figure out why.
+* Have an expectation going in (back of the envelope, consider basic physics), and if it doesn’t do that, figure out why.
