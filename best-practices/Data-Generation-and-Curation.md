@@ -104,27 +104,7 @@ The *strongly* preferred method is to upload files directly. The following recor
       "encodingFormat": "png"
     }, {
       "@type": "DataDownload",
-      "contentUrl": "https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/spinodal.0005000.png", 
-      "encodingFormat": "png"
-    }, {
-      "@type": "DataDownload",
-      "contentUrl": "https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/spinodal.0010000.png", 
-      "encodingFormat": "png"
-    }, {
-      "@type": "DataDownload",
-      "contentUrl": "https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/spinodal.0020000.png", 
-      "encodingFormat": "png" 
-    }, {
-      "@type": "DataDownload",
-      "contentUrl": "https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/spinodal.0050000.png", 
-      "encodingFormat": "png"
-    }, {
-      "@type": "DataDownload",
       "contentUrl": "https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/spinodal.0100000.png", 
-      "encodingFormat": "png" 
-    }, {
-      "@type": "DataDownload",
-      "contentUrl": "https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/spinodal.0150000.png", 
       "encodingFormat": "png" 
     }, {
       "@type": "DataDownload",
