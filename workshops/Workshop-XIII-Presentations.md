@@ -17,6 +17,8 @@ agenda](https://github.com/usnistgov/pfhub/blob/6addbd4cd432e25d6e75edf8378206ce
   [Steven
   Silber](https://scholar.google.fi/citations?user=SNoP8vMAAAAJ&hl=fr)
 
+- [FAIR Principles for Phase-Field Practitioners](https://zenodo.org/record/7254581), [Trevor Keller](https://www.nist.gov/people/trevor-keller)
+
 - [PFHub Reimplementation for FAIR Data
   Collection](https://speakerdeck.com/wd15/pfhub-reimplementation-for-fair-data-collection),
   [Daniel Wheeler](https://www.nist.gov/people/daniel-wheeler)
