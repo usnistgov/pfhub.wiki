@@ -55,7 +55,18 @@ To facilitate contributions to a code, version control is indispensable. Version
 
 On open platforms, it is important to add and maintain metadata, such as the code license. Authorship is tracked through the version control system.
 
+#### License considerations
+
+> [Largely not unique to phase field, or even to scientific computing, so not a lot to say here, but should reference good guidance]
+
 * If you do not spell out your license, potential users must assume you are granting _no rights_ to copy or reuse it.
+* If your institution stipulates a license, use it.
+* If choosing your own, understand the implications of the license you apply:
+    - Some licenses may be incompatible with institutional requirements
+    - Some licenses, e.g., GPL, may be an obstacle to commercial adoption
+* Don't try to write your own!
+* http://choosealicense.org
+
 
 ### Continuous integration and testing
 
@@ -77,3 +88,7 @@ While regression tests only guarantee to maintain the _status quo_, they do not 
 1. Comparison to analytic solutions. This is often only achievable for the simplest problems (after all most simulation software is developed precisely to _numerically_ solve problems that have no analytical solutions).
 2. [Method of manufactured solutions](https://www.osti.gov/servlets/purl/759450-wLI4Ux/native/) (also known as _forced solutions_). Here, a user defined solution to an equation system is forced by applying boundary conditions and source terms derived from inserting the user defined solution into the equation system.
 3. Scaling laws. Known scaling laws, such as coarsening rate over time or convergence rate as a function of domain discretization, can be tested to discover implementation errors.
+
+## TODO
+
+- Am I disseminating this software?
