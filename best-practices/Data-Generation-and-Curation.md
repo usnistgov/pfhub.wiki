@@ -114,8 +114,6 @@ The *strongly* preferred method is to upload files directly. The following recor
 }
 ```
 
-Is this enough? What if the dataset is on your hard drive instead of a browser?
-
 ### Metadata Files
 
 After uploading the HiPerC simulation data, I also registered it with PFHub using `meta.yaml`. This file tells the website-generating machinery what to do with the dataset, and provides additional information about the resources required to perform the simulation.
@@ -135,16 +133,16 @@ data:
   - unit: KB
     value: '308224'
 - description: free energy data
-  url: https://f001.backblazeb2.com/file/hiperc-results/gpu-cuda-spinodal/free-energy-9pt.csv
+  url: https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/free-energy-9pt.csv
 - description: microstructure at t=0
   type: image
-  url: https://f001.backblazeb2.com/file/hiperc-results/gpu-cuda-spinodal/spinodal-000000.png
+  url: https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/spinodal-000000.png
 - description: microstructure at t=100,000
   type: image
-  url: https://f001.backblazeb2.com/file/hiperc-results/gpu-cuda-spinodal/spinodal-100000.png
+  url: https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/spinodal-100000.png
 - description: microstructure at t=200,000
   type: image
-  url: https://f001.backblazeb2.com/file/hiperc-results/gpu-cuda-spinodal/spinodal-200000.png
+  url: https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/spinodal-200000.png
 metadata:
   author:
     email: trevor.keller@nist.gov
@@ -167,16 +165,232 @@ metadata:
   timestamp: 18 December, 2017
 ```
 
----
+This file is not part of my dataset: it resides in the [PFHub repository on GitHub]. Furthermore, since the structure of this file specifically suits PFHub, it is of no use at all to other software, websites, or researchers.
 
-We are building a [structured data schema] for phase-field using [Schema.org] and the [schemaorg] library for Python. This is a medium-term project.
+## Structured Data Schemas
+
+In the Zenodo metadata above, note the `@context` fields: [Schema.org] is a [structured data schema] *and controlled vocabulary* for describing things on the Internet. How is this useful?
+
+Consider the [CodeMeta] project. It creates metadata files for software projects using [Schema.org] building blocks. There's even a handy [CodeMeta Generator]! If you maintain a phase-field software framework, you can (and should!) use it to document your code in a standards-compliant, machine-readable format. This improves interoperability and reusability!
+
+```json
+{
+    "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+    "@type": "SoftwareSourceCode",
+    "license": "https://spdx.org/licenses/CC-PDDC",
+    "codeRepository": "git+https://github.com/usnistgov/hiperc",
+    "dateCreated": "2017-08-07",
+    "dateModified": "2019-03-04",
+    "downloadUrl": "https://github.com/usnistgov/hiperc/releases/tag/v1.0",
+    "issueTracker": "https://github.com/usnistgov/hiperc/issues",
+    "name": "HiPerC",
+    "version": "1.0.0",
+    "description": "High-Performance Computing in C and CUDA",
+    "applicationCategory": "phase-field",
+    "developmentStatus": "inactive",
+    "programmingLanguage": ["C", "CUDA", "OpenCL", "OpenMP", "TBB"],
+    "author": [
+        {
+            "@type": "Person",
+            "@id": "https://orcid.org/my-orcid?orcid=0000-0002-2920-8302",
+            "givenName": "Trevor",
+            "familyName": "Keller",
+            "email": "trevor.keller@nist.gov",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "NIST"
+            }
+        }
+    ]
+}
+```
+
+That's nice! But what about our datasets? Shouldn't the [PFHub] metadata "describing" a dataset live alongside that data?
+
+## Towards a Phase-Field Schema
+
+We are working to build a phase-field schema (or schemas) using [Schema.org] and the [schemaorg] Python library. The work-alike port of `meta.yaml` looks like the following.
+
+> *N.B.:* We're going to deploy a generator similar to CodeMeta's so you won't have to write this!
+
+```json
+{
+    "@context": "https://www.schema.org",
+    "@type": "DataCatalog",
+    "author": [
+        {
+            "@type": "Person",
+            "affiliation": {
+                "@type": "GovernmentOrganization",
+                "name": "Materials Science and Engineering Division",
+                "parentOrganization": {
+                    "@type": "GovernmentOrganization",
+                    "name": "Material Measurement Laboratory",
+                    "parentOrganization": {
+                        "@type": "GovernmentOrganization",
+                        "address": {
+                            "@type": "PostalAddress",
+                            "addressCountry": "US",
+                            "addressLocality": "Gaithersburg",
+                            "addressRegion": "Maryland",
+                            "postalCode": "20899",
+                            "streetAddress": "100 Bureau Drive"
+                        },
+                        "identifier": "NIST",
+                        "name": "National Institute of Standards and Technology",
+                        "parentOrganization": "U.S. Department of Commerce",
+                        "url": "https://www.nist.gov"
+                    }
+                }
+            },
+            "email": "trevor.keller@nist.gov",
+            "familyName": "Keller",
+            "givenName": "Trevor",
+            "identifier": "tkphd",
+            "sameAs": "https://orcid.org/0000-0002-2920-8302"
+        }, {
+            "@type": "Person",
+            "affiliation": {
+                "@type": "GovernmentOrganization",
+                "name": "Materials Science and Engineering Division",
+                "parentOrganization": {
+                    "@type": "GovernmentOrganization",
+                    "name": "Material Measurement Laboratory",
+                    "parentOrganization": {
+                        "@type": "GovernmentOrganization",
+                        "address": {
+                            "@type": "PostalAddress",
+                            "addressCountry": "US",
+                            "addressLocality": "Gaithersburg",
+                            "addressRegion": "Maryland",
+                            "postalCode": "20899",
+                            "streetAddress": "100 Bureau Drive"
+                        },
+                        "identifier": "NIST",
+                        "name": "National Institute of Standards and Technology",
+                        "parentOrganization": "U.S. Department of Commerce",
+                        "url": "https://www.nist.gov"
+                    }
+                }
+            },
+            "email": "daniel.wheeler@nist.gov",
+            "familyName": "Wheeler",
+            "givenName": "Daniel",
+            "identifier": "wd15",
+            "sameAs": "https://orcid.org/0000-0002-2653-7418"
+        }
+    ],
+    "dataset": [
+        {
+            "@type": "Dataset",
+            "distribution": [
+                {
+                    "@type": "PropertyValue",
+                    "name": "parallel_nodes",
+                    "value": 1
+                }, {
+                    "@type": "PropertyValue",
+                    "name": "cpu_architecture",
+                    "value": "amd64"
+                }, {
+                    "@type": "PropertyValue",
+                    "name": "parallel_cores",
+                    "value": 12
+                }, {
+                    "@type": "PropertyValue",
+                    "name": "parallel_gpus",
+                    "value": 1
+                }, {
+                    "@type": "PropertyValue",
+                    "name": "gpu_architecture",
+                    "value": "nvidia"
+                }, {
+                    "@type": "PropertyValue",
+                    "name": "gpu_cores",
+                    "value": 6144
+                }, {
+                    "@type": "PropertyValue",
+                    "name": "wall_time",
+                    "unitCode": "SEC",
+                    "unitText": "s",
+                    "value": 384
+                }, {
+                    "@type": "PropertyValue",
+                    "name": "memory_usage",
+                    "unitCode": "E63",
+                    "unitText": "mebibyte",
+                    "value": 1835
+                }
+            ],
+            "name": "irl"
+        }, {
+            "@type": "Dataset",
+            "distribution": [
+                {
+                    "@type": "DataDownload",
+                    "contentUrl": "8a/free_energy_1.csv",
+                    "name": "free energy"
+                }, {
+                    "@type": "DataDownload",
+                    "contentUrl": "8a/solid_fraction_1.csv",
+                    "name": "solid fraction"
+                }, {
+                    "@type": "DataDownload",
+                    "contentUrl": "8a/free_energy_2.csv",
+                    "name": "free energy"
+                }, {
+                    "@type": "DataDownload",
+                    "contentUrl": "8a/solid_fraction_2.csv",
+                    "name": "solid fraction"
+                }, {
+                    "@type": "DataDownload",
+                    "contentUrl": "8a/free_energy_3.csv",
+                    "name": "free energy"
+                }, {
+                    "@type": "DataDownload",
+                    "contentUrl": "8a/solid_fraction_3.csv",
+                    "name": "solid fraction"
+                }
+            ],
+            "name": "output"
+        }
+    ],
+    "dateCreated": "2022-10-25T19:25:02+00:00",
+    "description": "A fake dataset for Benchmark 8a unprepared using FiPy by @tkphd & @wd15",
+    "isBasedOn": {
+        "@type": "SoftwareSourceCode",
+        "codeRepository": "https://github.com/tkphd/fake-pfhub-bm8a",
+        "description": "Fake benchmark 8a upload with FiPy",
+        "runtimePlatform": "fipy",
+        "targetProduct": "amd64",
+        "version": "9df6603e"
+    },
+    "isPartOf": {
+        "@type": "Series",
+        "identifier": "8a",
+        "name": "Homogeneous Nucleation",
+        "url": "https://pages.nist.gov/pfhub/benchmarks/benchmark8.ipynb"
+    },
+    "keywords": [
+        "phase-field",
+        "benchmarks",
+        "pfhub",
+        "fipy",
+        "homogeneous-nucleation"
+    ],
+    "license": "https://www.nist.gov/open/license#software"
+}
+```
 
 <!-- links -->
 
 [@tkphd]: https://github.com/tkphd
 [@wd15]: https://github.com/wd15
+[CodeMeta]: https://codemeta.github.io
+[CodeMeta Generator]: https://codemeta.github.io/codemeta-generator/
 [FAIR Principles]: https://www.go-fair.org/fair-principles/
 [PFHub]: https://pages.nist.gov/pfhub
+[PFHub repository on GitHub]: https://github.com/usnistgov/pfhub
 [Schema.org]: https://www.schema.org
 [Zenodo]: https://zenodo.org
 [fair-phase-field]: https://doi.org/10.5281/zenodo.7254581
