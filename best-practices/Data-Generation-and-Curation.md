@@ -67,7 +67,7 @@ Zenodo gives you the option to import a repository directly from GitHub. The ori
     {
       "@type": "Person", 
       "givenName": "Trevor",
-      "familyName":  Keller",
+      "familyName":  "Keller",
       "affiliation": "NIST"
     }
   ], 
@@ -93,7 +93,7 @@ The *strongly* preferred method is to upload files directly. The following recor
       "@type": "Person", 
       "@id": "https://orcid.org/0000-0002-2920-8302", 
       "givenName": "Trevor",
-      "familyName":  Keller",
+      "familyName":  "Keller",
       "affiliation": "NIST"
     }
   ], 
