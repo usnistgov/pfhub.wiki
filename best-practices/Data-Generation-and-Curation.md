@@ -63,19 +63,16 @@ Zenodo gives you the option to import a repository directly from GitHub. The ori
   "identifier": "https://doi.org/10.5281/zenodo.6540105", 
   "url": "https://zenodo.org/record/6540105", 
   "datePublished": "2022-05-11", 
-  "creator": [
-    {
+  "creator": [{
       "@type": "Person", 
       "givenName": "Trevor",
       "familyName":  "Keller",
-      "affiliation": "NIST"
-    }
-  ], 
+      "affiliation": "NIST"}], 
   "codeRepository": "https://github.com/tkphd/fair-phase-field-data/tree/v0.1.0"
 }
 ```
 
-The *strongly* preferred method is to upload files directly. The following record represents an upload for [Benchmark 1a using HiPerC](https://doi.org/10.5281/zenodo.1124941). I would consider this metadata ***rich!***
+The *strongly* preferred method is to upload files directly. The following record represents an upload for [Benchmark 1b using HiPerC](https://doi.org/10.5281/zenodo.1124941). I would consider this metadata ***rich!***
 
 ```json
 {
@@ -88,71 +85,106 @@ The *strongly* preferred method is to upload files directly. The following recor
   "license": "https://creativecommons.org/licenses/by/4.0/legalcode", 
   "url": "https://zenodo.org/record/1124941", 
   "datePublished": "2017-12-21", 
-  "creator": [
-    {
+  "creator": [{
       "@type": "Person", 
       "@id": "https://orcid.org/0000-0002-2920-8302", 
       "givenName": "Trevor",
       "familyName":  "Keller",
-      "affiliation": "NIST"
-    }
-  ], 
-  "keywords": [
-    "phase-field", 
-    "pfhub", 
-    "chimad"
-  ], 
-  "sameAs": [
-    "https://doi.org/10.6084/m9.figshare.5715103.v2"
-  ], 
+      "affiliation": "NIST"}], 
+  "keywords": ["phase-field", "pfhub", "chimad"], 
+  "sameAs": ["https://doi.org/10.6084/m9.figshare.5715103.v2"], 
   "distribution": [
     {
       "@type": "DataDownload",
       "contentUrl": "https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/free-energy-9pt.csv", 
       "encodingFormat": "csv"
-    }, 
-    {
+    }, {
       "@type": "DataDownload",
       "contentUrl": "https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/spinodal.0000000.png", 
       "encodingFormat": "png"
-    }, 
-    {
+    }, {
       "@type": "DataDownload",
       "contentUrl": "https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/spinodal.0005000.png", 
       "encodingFormat": "png"
-    }, 
-    {
+    }, {
       "@type": "DataDownload",
       "contentUrl": "https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/spinodal.0010000.png", 
       "encodingFormat": "png"
-    }, 
-    {
+    }, {
       "@type": "DataDownload",
       "contentUrl": "https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/spinodal.0020000.png", 
       "encodingFormat": "png" 
-    }, 
-    {
+    }, {
       "@type": "DataDownload",
       "contentUrl": "https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/spinodal.0050000.png", 
       "encodingFormat": "png"
-    }, 
-    {
+    }, {
       "@type": "DataDownload",
       "contentUrl": "https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/spinodal.0100000.png", 
       "encodingFormat": "png" 
-    }, 
-    {
+    }, {
       "@type": "DataDownload",
       "contentUrl": "https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/spinodal.0150000.png", 
       "encodingFormat": "png" 
-    }, 
-    {
+    }, {
       "@type": "DataDownload",
       "contentUrl": "https://zenodo.org/api/files/ce1ca4a3-b6bc-4e2c-9b70-8fe45fc243fd/spinodal.0200000.png", 
       "encodingFormat": "png" 
-    }
-  ], 
+    }]
 }
+```
+
+Is this enough? What if the dataset is on your hard drive instead of a browser?
+
+### Metadata Files
+
+After uploading the HiPerC simulation data, I also registered it with PFHub using `meta.yaml`. This file tells the website-generating machinery what to do with the dataset, and provides additional information about the resources required to perform the simulation.
+
+```yaml
+---
+benchmark:
+  id: 1b
+  version: '1'
+data:
+- name: run_time
+  values:
+  - sim_time: '200000'
+    wall_time: '7464'
+- name: memory_usage
+  values:
+  - unit: KB
+    value: '308224'
+- description: free energy data
+  url: https://f001.backblazeb2.com/file/hiperc-results/gpu-cuda-spinodal/free-energy-9pt.csv
+- description: microstructure at t=0
+  type: image
+  url: https://f001.backblazeb2.com/file/hiperc-results/gpu-cuda-spinodal/spinodal-000000.png
+- description: microstructure at t=100,000
+  type: image
+  url: https://f001.backblazeb2.com/file/hiperc-results/gpu-cuda-spinodal/spinodal-100000.png
+- description: microstructure at t=200,000
+  type: image
+  url: https://f001.backblazeb2.com/file/hiperc-results/gpu-cuda-spinodal/spinodal-200000.png
+metadata:
+  author:
+    email: trevor.keller@nist.gov
+    first: Trevor
+    github_id: tkphd
+    last: Keller
+  hardware:
+    acc_architecture: gpu
+    clock_rate: '1.48'
+    cores: '1792'
+    cpu_architecture: x86_64
+    nodes: 1
+    parallel_model: threaded
+  implementation:
+    repo:
+      url: https://github.com/usnistgov/hiperc
+      version: b25b14acda7c5aef565cdbcfc88f2df3412dcc46
+  simulation_name: hiperc_cuda
+  summary: HiPerC spinodal decomposition result using CUDA on a Tesla P100
+  timestamp: 18 December, 2017
 ```
 
 ---
