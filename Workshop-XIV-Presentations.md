@@ -4,7 +4,16 @@
 
 ### Benchmark Proposals
 
+- Separate category of "good problems" that don't necessarily get uploads?
+
 #### Benchmark proposal on Anisotropic Curvature Driving Force
+
+- Benchmark needs to be a well-specified, clean problem. Size changes/dynamics may lack that. 
+- Lagrange multiplier that fixes the amount of phase field?
+- Cahn-Allen or Cahn-Hilliard?
+- Work up a specification and then the group can figure out what is benchmark and what is pedagogy.
+    - What would be in an upload?
+    - Pedagogically rich
 
 #### Triple Junction Benchmark for Multiphase-field and Multi-order Parameter Models
 
