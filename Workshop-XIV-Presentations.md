@@ -17,6 +17,23 @@
 
 #### Triple Junction Benchmark for Multiphase-field and Multi-order Parameter Models
 
+- Definite pedagogical interest
+- In a sharp-interface, we know what the answer should be, but there are a whole bunch of models that might work or not
+- Work up a specification and then the group can figure out what is benchmark and what is pedagogy.
+    - What would be in an upload?
+    - Pedagogically rich
+- Critical choices introduced when going from 2 phase to triple junction. N-phase then follows.
+- Can get spurious phase at planar interface (with multi-phase, not mulit-order-parameter). 
+    - Triple junction is part B? 
+    - If there's an issue with flat, we should do it first. 
+    - Spurious third phase needs noise to arise at flat interface.
+    - Start with planar AB, BC, CA interfaces, with Gaussian seed or noise to introduce some C, A, or B.
+- This is a "problem" with these models. Comes from philosophical choice that phase variables are phase fractions. What are we benchmarking?
+- There are remedies to get rid of spurious phases. How good is a given model at predicting engineering properties?
+- What do people in the multi-order-parameter community think about this? Multi-order vs multi-phase apostasy.
+- Define problems that can be benchmarked against different methods. Does chosen model get the benchmark result?
+- $\theta$-$\phi$
+
 #### PFC Benchmark Proposal
 
 ```
