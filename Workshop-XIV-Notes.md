@@ -30,7 +30,7 @@
 - There are remedies to get rid of spurious phases. How good is a given model at predicting engineering properties?
 - What do people in the multi-order-parameter community think about this? Multi-order vs multi-phase apostasy.
 - Define problems that can be benchmarked against different methods. Does chosen model get the benchmark result?
-- $\theta$-$\phi$
+- $\theta$ - $\phi$
 
 ### PFC Benchmark Proposal
 
