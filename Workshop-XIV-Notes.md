@@ -1,8 +1,16 @@
 # Workshop XIV Notes
 
+## Workshop XV
+
+April 25-27, 2023
+
 ## Benchmark Proposals
 
 - Separate category of "good problems" that don't necessarily get uploads?
+- Champions 
+    - draft a wiki page for pedagogical problems
+    - draft a pull request for benchmark proposals
+    - PFHub admins will put out a call for reviewers/beta-testers
 
 ### Benchmark proposal on Anisotropic Curvature Driving Force
 
@@ -119,7 +127,17 @@
 
 ## Phase Field Best Practices
 
+- Wiki is open for edits and contributions now
+- Plan for half-day working hours at Workshop XV for *generating* text
+- Use GH Discussions
+
 ## GPU Phase Field
+
+- next steps?
+- pedagogical exemplar
+- benchmarking?
+- performance metrics
+    - need bigger benchmarks to "fill" a GPU
 
 ## New Upload Scheme for PFHub Benchmark Submissions
 
@@ -165,3 +183,7 @@ describing materials software and attribution
 - Make point quickly
 - Objective is to provoke follow-ups
 - Don't overprepare
+
+## Gold Standards
+
+Steve's going to do it
