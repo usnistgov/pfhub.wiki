@@ -66,6 +66,7 @@ On open platforms, it is important to add and maintain metadata, such as the cod
     - Some licenses, e.g., GPL, may be an obstacle to commercial adoption
 * Don't try to write your own!
 * http://choosealicense.org
+* https://tldrlegal.com
 
 
 ### Continuous integration and testing
