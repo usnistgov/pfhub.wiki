@@ -1,4 +1,4 @@
-While the phase-field method is a powerful tool for modeling microstructure evolution, the value gained by its use depends on how it is used. The PF Hub community has compiled a set of **Best Practices** that help to ensure the best outcomes from your use of the phase-field method.
+While the phase-field method is a powerful tool for modeling microstructure evolution, the value gained by its use depends on how it is used. The PFHub community has compiled a set of **Best Practices** that help to ensure the best outcomes from your use of the phase-field method.
 
 These best practices have been broken down into several categories:
 
