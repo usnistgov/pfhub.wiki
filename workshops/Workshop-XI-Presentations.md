@@ -5,7 +5,7 @@
 [Link to a PDF of the
 agenda](https://github.com/usnistgov/pfhub/blob/ce2de397515fef7eec04b46aa82a6a2393764be9/docs/CHiMaD_PF-XI_final-agenda.pdf).
 
-## Presenation Links
+## Presentation Links
 
 - [Preparing for Exascale Phase-Field Simulations: Phase-Field
   Modeling in ExaAM and
