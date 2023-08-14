@@ -1,12 +1,14 @@
 Mike Tonks, Damien Tourret
 
-How you present and disseminate your results is also a critical aspect of applying the phase-field method. Here, we provided recommended practices on disseminating your results.
+How you present and disseminate your results is also a critical aspect of applying the phase-field method. Here, we provide recommended practices on disseminating your results.
 
 # For postprocessing and plotting:
 
 ## Present dimensional results whenever possible
 
-If you nondimensionalize your model, dimensionalize your results before plotting
+The phase-field method is inherently dimensional, meaning that each of its model parameters have specific dimensions in terms of length, time, energy, etc. This values vary for different materials and systems, based on material properties such as free energies, diffusivities, interfacial energies, and so on. However, it is a common practice to nondimensionalize a model to simplify the numerical solution. Nondimensionalization has also been used to avoid the need to have accurate material properties for a specific material system. In those cases, results are qualitative at best and are not material specific.
+
+It is always recommended to present material-specific results using dimensional properties whenever possible. Therefore, if you nondimensionalize your model, dimensionalize your results before plotting.
 
 ## Automate postprocessing and plot generation
 
