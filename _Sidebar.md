@@ -8,7 +8,7 @@ PFHub Wiki Contents
   - [Wiki Admin](./Home#admin)
 - [Benchmark Presentations](./Benchmark-Presentations)
 - [Peter Voorhees Phase Field Lectures](./Peter-Voorhees-Lectures)
-- [Phase-Field Method Best Practices](./Phase-Field-Method-Best-Practices)
+- [Phase-Field Method Recommended Practices](./Phase-Field-Method-Recommended-Practices)
   - [Model Formulation](./Model-Formulation)
   - [Numerical Implementation](./Numerical-Implementation)
   - [Data Generation and Curation](./Data-Generation-and-Curation)
