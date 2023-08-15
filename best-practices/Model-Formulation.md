@@ -31,7 +31,8 @@ We're now in a position to write down something that looks like a phase field mo
   * If possible, run a small test problem with and without approximations and to quantify their impact
   * Consider how approximations change in different dimensions and symmetries
   * If possible, avoid assuming symmetry to reduce the complexity of your problem
-* Carefully consider your length and time scales
+
+# Carefully consider your length and time scales
   
 a) **Identify the Smallest Feature Size of Interest in Your Problem:** The smallest feature size refers to the smallest spatial scale that needs to be accurately resolved in your simulation. This could be, for example, the width of an interface between two distinct materials or the size of a fine structure. Properly resolving the smallest features is essential for capturing detailed interactions and behaviors in your system.
 
