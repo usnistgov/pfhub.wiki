@@ -6,7 +6,7 @@ Nana Ofori-Opuku, Jim Warren, Pierre-Clement Simon
   * Consider good examples from the literature (Can we list these on PFHub?)
 * Clearly define the equations, parameters, initial conditions, and boundary conditions
 Perhaps the most critical aspect of creating a phase field model is the care that needs to taken when formulating the model.  Specifically, all of the variables need to be clearly defined, and ideally should be either parameters that can be traced to thermodynamic variables or other physical constraints. Typically a phase field model is written as an integral 
-$$\int dV\left[f({\mathrm variables and their gradients}\right]$$
+$$\int dV\left[f({\mathrm variables}{\mathrm and}\marthm{ their}{\mathrm gradients}\right]$$
 
   * Think through the definition of every variable. Determine the best independent variable.
   * Clearly define and pose your physical problem before solving (Show example)
