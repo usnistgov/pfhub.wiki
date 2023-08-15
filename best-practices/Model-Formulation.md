@@ -35,6 +35,10 @@ In order to write down evolution equations we need to resort to the know laws of
   * Consider every boundary term and make sure you aren’t eliminating important terms. Check the fluxes (add benchmark problem or discussion to Poisson problem?)
   * (Show examples on PFHub, possibly benchmark problems?)
 * Be mindful of your assumptions and approximations
+Having clearly defined the mathematical framework underlying the problem, it becomes important, prior to progressing further, to contemplate and thoroughly grasp the various assumptions and approximations inherent within the formulation. Often, the exacting mathematical underpinnings from which the model has arisen may have presented challenges of being intractable in their complexity, or alternatively, they might have been of an impractical nature or even lacking contact with empirical observations.
+
+The considerations surrounding assumptions and approximations are distributed throughout various places throughout the model's formulation. Foremost, are the descriptors of thermodynamic energy density, which provide the basis for our understanding of energy relationships, as well as the delineations of boundary conditions and the specifications of initial conditions. Notably, the latter two warrant attention since, in the absence of these conditions, the partial differential equations that determine the temporal evolution of our problem could only hypothetically yield an infinite set of solutions.
+
   * If possible, run a small test problem with and without approximations and to quantify their impact
   * Consider how approximations change in different dimensions and symmetries
   * If possible, avoid assuming symmetry to reduce the complexity of your problem
