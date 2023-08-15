@@ -10,7 +10,7 @@ Perhaps the most critical aspect of creating a phase field model is the care tha
 At this point we need to think through the definition of every variable and determine the best independent variable.  Often one can attack this by thinking about what is being held _fixed_.  For example you may be considering a system at fixed temperature and volume (as is often convenient for computations). In that case, one would probably start with a Helmholtz free energy.  We consider this below, although one can make similar arguments in other situations!
 
 Elaborating, typically a phase field model is written as an integral of an energy density, and in this case we consider the energy to be free energy  We then write
-$$F=\int dV\left[w({\nbox{variables and their gradients}})\right].$$
+$$F=\int dV\left[w(\text{variables and their gradients})\right].$$
 
 So we need to determine a (free) energy _density_ $w$, that is, a free energy per unit volume.  In bulk thermodynamics, a free energy is usually thought of $F=F(T,V, N_i)$ where $V$ and $N_i$ are volume and particle numbers. If we decide we don't want to consider elasticity, then we can divide through by the volume and compute the bulk density $f=f(T,n_i)$, with $n_i=N_i/V$. It is then usually postulated that in addition to the thermodynamic variables there are any number of _phase fields_ $\phi_j$ and the total density is written $$w=w(T,n_i,\phi_j, \nabla n_i, \nabla\phi_j)$$
 
