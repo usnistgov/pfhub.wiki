@@ -40,11 +40,11 @@ a) **Identify the Smallest Feature Size of Interest in Your Problem:** The small
 
 b) **Identify the Smallest Time Scale of Interest in Your Problem:** The smallest time scale corresponds to the fastest processes occurring in your system. It's important to accurately capture these time scales to ensure that rapid events are not overlooked or misrepresented.
 
-**Additional Item 5: The time steps you consider shall be small enough to allow capturing the kinetics of the process you want to model.** Choosing appropriate time steps is crucial to accurately capture dynamic processes. Smaller time steps are necessary to capture fast kinetics and prevent underestimation or distortion of time-dependent phenomena.
+**Additional Item 2: The time steps you consider shall be small enough to allow capturing the kinetics of the process you want to model.** Choosing appropriate time steps is crucial to accurately capture dynamic processes. Smaller time steps are necessary to capture fast kinetics and prevent underestimation or distortion of time-dependent phenomena.
 
 c) **Identify the Smallest Length Scales of Interest for All Physics and Consider How They Interact:** This involves analyzing the smallest spatial scales relevant to each physical process in your simulation. Understanding how these different length scales interact is essential for capturing multi-scale effects accurately.
 
-**Additional Item 2: Depending on the numerical method used for solving the equations, you may need 5-10 mesh elements to resolve the interface.** The mesh resolution, i.e., the number of mesh elements used to discretize the domain, plays a crucial role in capturing interfaces accurately. Higher mesh resolution is required to resolve fine interfaces properly.
+**Additional Item 3: Depending on the numerical method used for solving the equations, you may need 5-10 mesh elements to resolve the interface.** The mesh resolution, i.e., the number of mesh elements used to discretize the domain, plays a crucial role in capturing interfaces accurately. Higher mesh resolution is required to resolve fine interfaces properly.
 
 1. **The Sample Size You Consider Will Be Relevant to Your Feature Size:** The size of the simulation domain should be appropriately chosen based on the scale of the features you are interested in. Having a domain that is much larger than necessary can lead to unnecessary computational costs, while having a domain that is too small might exclude important interactions.
     
@@ -54,7 +54,7 @@ c) **Identify the Smallest Length Scales of Interest for All Physics and Conside
     
 4. **Be Mindful of Initial Conditions You Select:** Poorly chosen initial conditions, especially for interfaces or abrupt changes, can lead to numerical artifacts, excessive computational demands, and inaccurate results. It's important to select physically meaningful initial conditions that smoothly transition into the desired system state.
     
-    **Additional Item 7: They may also result in numerical artifacts that lead to artificial stabilization of unstable phases.** Inaccurate initial conditions can stabilize phases that would otherwise be unstable, leading to unrealistic outcomes in your simulation.
+    **Additional Item 4: They may also result in numerical artifacts that lead to artificial stabilization of unstable phases.** Inaccurate initial conditions can stabilize phases that would otherwise be unstable, leading to unrealistic outcomes in your simulation.
     
 5. **Using Automatic Time Stepping Integrator Algorithms Can Benefit PF Simulations:** Automatic time stepping algorithms adjust the time step size during simulation based on the system's dynamics. This can improve simulation efficiency by using larger time steps during stable periods and smaller steps during dynamic events.
     
