@@ -14,9 +14,11 @@ $$F=\int dV\left[w(variables\quad and\quad their\quad gradients)\right].$$
 
 So we need to determine a (free) energy _density_ $w$, that is, a free energy per unit volume.  In bulk thermodynamics, a free energy is usually thought of $F=F(T,V, N_i)$ where $V$ and $N_i$ are volume and particle numbers. If we decide we don't want to consider elasticity, then we can divide through by the volume and compute the bulk density $f=f(T,n_i)$, with $n_i=N_i/V$. It is then usually postulated that in addition to the thermodynamic variables there are any number of _phase fields_ $\phi_j$ and the total density is written $$w=w(T,n_i,\phi_j, \nabla n_i, \nabla\phi_j)$$
 
-Once one has decided on the thermodynamic picture. It is best to get a bit more specific in posing your physical problem. We already decided to formulate things in terms of a free energy (so we're at fixed temperature).  Now lets say we want to consider a binary solution where there are just two phases (say liquid and solid).  We could have considered three components $c_1, c_2, c_3$, or five phases $\phi_1 ...\phi_5$
+## Clearly define and pose your physical problem before solving (Show example)
+Once one has decided on the thermodynamic picture. It is best to get a bit more specific in posing your physical problem. We already decided to formulate things in terms of a free energy (so we're at fixed temperature).  Now lets say we want to consider a binary solution where there are just two phases (say liquid and solid).  We could have considered three components $n_1, n_2, n_3$, or five phases $\phi_1 ...\phi_5$, but again, lets keep it simple.  For a binary we have $n_1$ and $n_2$.  We could formulate the problem in terms of these variable or we can move to concentrations by assuming a fixed molar volume for all of the components ($v_m=V/N$). In that case, we have that $n_1+n_2=N/V=1/v_m$, and then $c_1+c_2=1$, where $c_1=n_1*v_m$.  In this case we can pick $c_1$ or $c_2$ as the independent variable and label it $c$.  As the reader can see, these types of exercises are highly non-trivial, require substantial care, and need to be done with rigor to understand the host of approximations and assumptions that can be made (at a minimum here we have ignored elasticity, different molar volumes for the species, and other issues are external fields, and there will be more to come!). 
+
  
-  * Clearly define and pose your physical problem before solving (Show example)
+ 
   * Complete dimensional analysis and understanding relevant scales; state the reference frame
   * Plot your free energy before implementing it
   * Consider the impact of interpolation functions, barrier functions, etc.
