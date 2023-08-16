@@ -1,4 +1,5 @@
-![Photo of Attendees]()
+![Photo of In-Person Attendees](https://github.com/usnistgov/pfhub/assets/1830725/f57647b5-ef6d-45bc-b932-1e4c8e27e64e)
+![Photo of Virtual Attendees]()
 
 ## Agenda
 
