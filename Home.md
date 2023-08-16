@@ -84,13 +84,13 @@ gather feedback on the existing problems.
 
 - Workshop XIII; May 10-12, 2022;
   [agenda](https://github.com/usnistgov/pfhub/blob/6addbd4cd432e25d6e75edf8378206ce8df7b070/docs/CHiMaD_PFXIII_Agenda.pdf),
-  [presentations](./Workshop-XIII-Presentations)
+  [presentations](./Workshop-XIII-Presentations#presentation-links)
 
 - Workshop XIV; Oct 25-27, 2022
 
 - Workshop XV; Aug 15-17, 2023;
   [agenda](./Workshop-XV-Presentations#agenda),
-  [presentations](./Workshop-XV-Presentations)
+  [presentations](./Workshop-XV-Presentations#presentation-links)
 
 ### Phase Field Benchmark / PFHub publications
 
