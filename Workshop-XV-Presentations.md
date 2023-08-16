@@ -1,0 +1,36 @@
+![Photo of Attendees]()
+
+## Agenda
+
+### Tuesday, August 15
+
+- 12 noon   Welcome & Lunch - Guyer
+- 1 pm        Recommended Practices writing - Tonks
+
+#### Wednesday, August 16
+
+- 9 pm        Triple Junction Model Updates - Daubner
+- 9:45 am   Nucleation Benchmark Updates - Mancias
+- 10:30 am Break
+- 10:45 am Machine Learning Model - Dingreville
+- 11:45 am Lunch
+- 1 pm       PFHub Uploads - Wheeler
+- 2:30 pm  Break
+- 3 pm       Periodic Boundary Conditions - Joy & Keller
+- 4 pm       Lightning Talks
+- 5 pm       Pizza
+
+### Thursday, August 17
+
+- 9 am       Phase Field Crystal Benchmark Proposal - Pinomaa
+- 10 am     MaRDA - Wheeler
+- 10:20 am Break
+- 10:35 am Spectral Cahn-Hilliard - Keller
+- 11:05 am Wrap-Up - Guyer
+- 12 noon  Adjourn & Lunches to go
+
+## Presentation Links
+
+- [Recommended Practices for PFHub](https://docs.google.com/document/d/1np29pwmzOw2Ez-gdinWgIlZ0KVT1jRPLUhbGK2-KuPk), [Mike Tonks](https://tonks.mse.ufl.edu/)
+- [Triple junction benchmark](https://zenodo.org/record/8253280),
+  [Simon Daubner](https://orcid.org/0000-0002-7944-6026)
