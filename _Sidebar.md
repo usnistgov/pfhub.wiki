@@ -23,6 +23,7 @@ PFHub Wiki Contents
   - [Workshop XI](./Workshop-XI-Presentations)
   - [Workshop XIII](./Workshop-XIII-Presentations)
   - [Workshop XIV](./Workshop-XIV-Presentations)
+  - [Workshop XV](./Workshop-XV-Presentations)
 - Miscellaneous
   - [Archive of Chat Meetings](./Chat-Meetings)
   - [PFHub Dependency Graph](./PFHub-Dependency-Graph)
