@@ -88,6 +88,10 @@ gather feedback on the existing problems.
 
 - Workshop XIV; Oct 25-27, 2022
 
+- Workshop XV; Aug 15-17, 2023;
+  [agenda](./Workshop-XV-Presentations#agenda),
+  [presentations](./Workshop-XV-Presentations)
+
 ### Phase Field Benchmark / PFHub publications
 
 The main task of the phase field working group is to generate phase
