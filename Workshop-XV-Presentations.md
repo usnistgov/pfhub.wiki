@@ -35,5 +35,6 @@
 - [Recommended Practices for PFHub](https://docs.google.com/document/d/1np29pwmzOw2Ez-gdinWgIlZ0KVT1jRPLUhbGK2-KuPk), [Mike Tonks](https://tonks.mse.ufl.edu/)
 - [Triple junction benchmark](https://zenodo.org/record/8253280),
   [Simon Daubner](https://orcid.org/0000-0002-7944-6026)
-- [MaRDA Working Group for Phase Field Schema](https://slides.com/danielwheeler-1/phase-field-schema-marda), Daniel Wheeler
-- [PFHub Update and Ideas](https://slides.com/danielwheeler-1/pfhub-workshop-oct-2022), Daniel Wheeler
+- [Edits to the Nucleation Benchmark](https://speakerdeck.com/joseam2/edits-to-nucleation-benchmark), [José Mancias](https://arroyavelab.tamu.edu/people/jose-mancias/)
+- [MaRDA Working Group for Phase Field Schema](https://slides.com/danielwheeler-1/phase-field-schema-marda), [Daniel Wheeler](https://orcid.org/0000-0002-2653-7418)
+- [PFHub Update and Ideas](https://slides.com/danielwheeler-1/pfhub-workshop-oct-2022), [Daniel Wheeler](https://orcid.org/0000-0002-2653-7418)
