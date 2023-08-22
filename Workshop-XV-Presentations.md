@@ -38,3 +38,5 @@
 - [Edits to the Nucleation Benchmark](https://speakerdeck.com/joseam2/edits-to-nucleation-benchmark), [José Mancias](https://arroyavelab.tamu.edu/people/jose-mancias/)
 - [MaRDA Working Group for Phase Field Schema](https://slides.com/danielwheeler-1/phase-field-schema-marda), [Daniel Wheeler](https://orcid.org/0000-0002-2653-7418)
 - [PFHub Update and Ideas](https://slides.com/danielwheeler-1/pfhub-workshop-oct-2022), [Daniel Wheeler](https://orcid.org/0000-0002-2653-7418)
+- [Effect of Periodic Initial Conditions on PFHub 1a Convergence](https://zenodo.org/record/8270614), David Joy
+- [Two scattered topics: Update on BM1b gold solution, ExaAM's GPU-accelerated phase-field codes](https://zenodo.org/record/8269660), [Stephen DeWitt](https://orcid.org/0000-0002-9550-293X)
