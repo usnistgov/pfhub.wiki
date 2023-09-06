@@ -22,9 +22,9 @@ For images, visualization applications such Paraview often have ways of saving a
 
 ## Provide all of the information needed for someone else to reproduce your results
 
-A critical aspect of scientific publication is the reproduction of results by other researchers. For papers using the phase-field method, that means you need to provide enough information that the reader could reproduce your results. These values do not have to be provided in the main body of the paper, but can be in appendices or supplemental information. The provided information should include:
+A critical aspect of scientific publication is the reproduction of results by other researchers. For papers using the phase-field method, that means you need to provide enough information that the reader could reproduce your results. This information does not have to be provided in the main body of the paper, but can be in appendices or supplemental information. The provided information should include:
 
-* The value used for every parameter in the model
+* The value used for every parameter in the model. Even if the values are given in one of your references, you should still provide the values in your paper. 
 * The domain dimension and size
 * Initial conditions and boundary conditions
 * Other conditions used for each simulation, including temperature and length of time.
