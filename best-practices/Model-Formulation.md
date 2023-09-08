@@ -50,10 +50,13 @@ $$\frac{\partial\rho {\bf v}}{\partial t}+\nabla\cdot\left( \rho {\bf v}\otimes{
 Our final expression is energy conservation.  Just like the equation for momentum and mass, we start with a continuity form, and assume a flux of internal energy ${\bf J_e}$, and distinguish between the total energy density $e_T$, the internal energy density $e$ and the kinetic energy density $e_k=e_T-e= \frac{1}{2}\rho v^2$ and write
 $$\frac{\partial e_T}{\partial t}+\nabla\cdot\left(e_T{\bf v}+{\bf J_e}\right)=0.$$ We can then use the momentum equation as well as the mass continuity equation (along with incompressibility) to arrive at $$\frac{D e}{D t}+\nabla\cdot{\bf J_e}=\nabla{\bf v}:\sigma.$$ 
 
-## First Law
+## First Law of Thermodynamics
 Above we were using the Helmholtz Free energy, so we will continue with that, remembering that $f=e-Ts$.  We have that
-$$de=Tds-\mu_i dn_i.$$ For a single 
+$$de=Tds+\mu_i dn_i,$$ and $$df=-sdT+\mu_i dn_i.$$ We will need this expression as we consider the implications of the second law. 
 
+## Second Law of Thermodynamics 
+When considering the second law of thermodynamics in a continuum sense, we need to define a positive definite quantity, the entropy production $\Lambda\ge0$. Then, using the usual continuity arguments we have
+$$\frac{\partial s}{\partial t}+\nabla\cdot\left(s{\bf v}+{\bf J_s}\right)=\Lambda.$$
 
 
  
