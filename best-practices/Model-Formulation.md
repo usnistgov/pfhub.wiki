@@ -34,7 +34,8 @@ The law of conservation of mass can be simply written as $$\frac{\partial \rho_i
 $$\frac{D}{Dt}=\frac{\partial}{\partial t}+{\bf v}\cdot\nabla,$$ the "Lagrangian derivative" or "material derivative".  The we can write the mass conservation equation as $$\frac{D \rho_i}{Dt}+ \nabla\cdot{\bf J_i}+\rho_i\nabla\cdot{\bf v}=0.$$. If the system in incompressible (a common assumption), then $\nabla\cdot{\bf v}=0$ and we can write
 $$\frac{D \rho_i}{Dt}+ \nabla\cdot{\bf J_i}=0.$$
 
-The law of conservation of momentum (Newton's second Law) can be 
+The law of conservation of momentum (Newton's second Law) for a incompressible system can be written
+$$\frac{\partial\rho {\bf v}}{\partial t}+\nabla\left(\cdot{\rho {\bf v}{\bf v}-\sigma\right)=0.$$ Where $\sigma$ is the stress tensor.
 
 
 
