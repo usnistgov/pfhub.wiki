@@ -42,8 +42,8 @@ $$\frac{D \rho_i}{Dt}+ \nabla\cdot{\bf J_i}=0.$$
 The law of conservation of momentum (Newton's second Law) for a system without body forces (like gravity) can be written
 $$\frac{\partial\rho {\bf v}}{\partial t}+\nabla\cdot\left( \rho {\bf v}\otimes{\bf v}-\sigma\right)=0.$$ Where $\sigma$ is the stress tensor.  Using continuity and incompressibility as assumptions we get $$\rho\frac{D{\bf v}}{Dt}=\nabla\cdot\sigma.$$
 
-Our final expression is energy conservation.  Just like the equation for momentum and mass, we start with a continuity form, and assume a flux of energy ${\bf J_e}$, and write
-$$\frac{\partial e}{\partial t}+\nabla\cdot\left(e{\bf v}+{\bf J_e}\right)=0.$$
+Our final expression is energy conservation.  Just like the equation for momentum and mass, we start with a continuity form, and assume a flux of internal energy ${\bf J_e}$, and distinguish between the total energy density $e_T$, the internal energy density $e$ and the kinetic energy density $e_k=e_T-e= \frac{1}{2}\rho v^2$ and write
+$$\frac{\partial e_T}{\partial t}+\nabla\cdot\left(e_T{\bf v}+{\bf J_e}\right)=0.$$
 
 
 
