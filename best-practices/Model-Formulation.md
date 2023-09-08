@@ -40,7 +40,7 @@ If the system in incompressible (a common assumption), then $\nabla\cdot{\bf v}=
 $$\frac{D \rho_i}{Dt}+ \nabla\cdot{\bf J_i}=0.$$ 
 
 The law of conservation of momentum (Newton's second Law) for a system without body forces (like gravity) can be written
-$$\frac{\partial\rho {\bf v}}{\partial t}+\nabla\cdot\left( \rho {\bf v}{\bf v}-\sigma\right)=0.$$ Where $\sigma$ is the stress tensor.  Using continuity and incompressibility as assumptions we get. 
+$$\frac{\partial\rho {\bf v}}{\partial t}+\nabla\cdot\left( \rho {\bf v}\otimes{\bf v}-\sigma\right)=0.$$ Where $\sigma$ is the stress tensor.  Using continuity and incompressibility as assumptions we get 
 
 
 
