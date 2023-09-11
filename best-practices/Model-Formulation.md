@@ -56,7 +56,8 @@ $$de=Tds+\mu_i dn_i,$$ and $$df=-sdT+\mu_i dn_i.$$ We will need this expression 
 
 ## Second Law of Thermodynamics 
 When considering the second law of thermodynamics in a continuum sense, we need to define a positive definite quantity, the entropy production $\Lambda\ge0$. Then, using the usual continuity arguments we have
-$$\frac{\partial s}{\partial t}+\nabla\cdot\left(s{\bf v}+{\bf J_s}\right)=\Lambda.$$
+$$\frac{\partial s}{\partial t}+\nabla\cdot\left(s{\bf v}+{\bf J_s}\right)=\Lambda.$$ For incompressible flows we have
+$$\frac{Ds}{Dt}+\nabla\cdot{\bf J_s}=\Lambda.$$
 
 
  
