@@ -51,6 +51,7 @@ Our final expression is energy conservation.  Just like the equation for momentu
 $$\frac{\partial e_T}{\partial t}+\nabla\cdot\left(e_T{\bf v}+{\bf J_e}\right)=0.$$ We can then use the momentum equation as well as the mass continuity equation (along with incompressibility) to arrive at $$\frac{D e}{D t}+\nabla\cdot{\bf J_e}=\nabla{\bf v}:\sigma.$$ 
 
 ## First Law of Thermodynamics
+THIS NEEDS REPAIR DO NOT USE
 Above we were using the Helmholtz Free energy, so we will continue with that, remembering that $f=e-Ts$.  We have that
 $$de=Tds+\mu_i dn_i,$$ and $$df=-sdT+\mu_i dn_i.$$ We will need this expression as we consider the implications of the second law. 
 
