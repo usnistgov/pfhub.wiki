@@ -7,19 +7,24 @@ Nana Ofori-Opuku, Jim Warren, Pierre-Clement Simon
 ## General Considerations on the formulation of phase field models
 Phase field models are, quite generally,  extensions of classical non-equilibrium thermodynamics. There are quite a few treatments of this in the literature.  Here we will follow formulations similar to those developed by Sekerka and Bi in "Interfaces for the Twenty-First Century." 
 
-Specifically, we are going to consider a single phase field $\phi$ that distinguishes between two phases (could be liquid-solid, could be solid-gas, etc.) and postulate that the total entropy of a system of volume $V$ can be written as $$S = \int s^{NC} dV,$$ 
+In thermodynamics one usually starts from consideration of the internal energy $E$, where $E=E(S,M_i,V)$, and $S$ is the entropy, $V$ is the volume and $M_i$ is the mass of species $i$. If we decide we don't want to consider elasticity we can divide through by the volume and compute the bulk energy density $e=e(s,\rho_i)$, with $\rho_i=M_i/V$, and similarly $s=S/V$. It is then usually postulated that in addition to the thermodynamic variables there are any number of _phase fields_ $\phi_j$ and the internal energy density is written $$e=e(s,rho_i,\phi_j)$$.  
+
+Here we are going to consider a single phase field $\phi$ that distinguishes between two phases (could be liquid-solid, could be solid-gas, etc.) and postulate that the total entropy of a system of volume $V$ can be written as $$S = \int s^{NC} dV,$$ 
 where $$s^{NC}=s-\frac{\epsilon^2}{2}|\nabla\phi|^2-\sum_i \frac{\alpha_i^2}{2}|\nabla\rho_i|^2.$$
-Here the superscript $NC$ is meant to indicate that this is a non-classical definition of the entropy density $s$.  We have also included the mass density of specific species $\rho_i$. Also, we have chosen the simplest possible forms of the non-classical extensions (that is, simple square-gradient penalties). The entropy density is itself a function, of course: $$s=s(e,\rho_i,\phi)$$. 
+Here the superscript $NC$ is meant to indicate that this is a non-classical definition of the entropy density $s$.   We have chosen the simplest possible forms of the non-classical extensions (that is, simple square-gradient penalties). The entropy density is itself a function, of course, $$s=s(e,\rho_i,\phi).$$. 
+
+We have chosen the entropy to "extend" non-classically, as it is the star actor in the second law of thermodynamics, so we can write
+
+
+
+
 
 ## Clearly define the equations, parameters, initial conditions, and boundary conditions
 Perhaps the most critical aspect of creating a phase field model is the care that needs to taken when formulating the model.  Specifically, all of the variables need to be clearly defined, and ideally should be either parameters that can be traced to thermodynamic variables or other physical constraints. 
  
 At this point we need to think through the definition of every variable and determine the best independent variable.  Often one can attack this by thinking about what is being held _fixed_.  For example you may be considering a system at fixed temperature and volume (as is often convenient for computations). In that case, one would probably start with a Helmholtz free energy.  We consider this below, although one can make similar arguments in other situations!  We will start with a fairly general approach to begin.
 
-Elaborating, typically a phase field model is written as an integral of an energy density. We then write
-$$E=\int dV\left[w(\text{variables and their gradients})\right].$$
 
-So we need to determine an internal energy _density_ $w$, that is, an energy per unit volume.  In bulk thermodynamics, the energy is $E=E(S,V,N_i)$ where $S$ is the entropy, $V$ is the volume and $N_i$ the particle numbers. If we decide we don't want to consider elasticity or compressibility then we can divide through by the volume and compute the bulk energy density $e=e(s,n_i)$, with $n_i=N_i/V$, and similarly $s=S/V$. It is then usually postulated that in addition to the thermodynamic variables there are any number of _phase fields_ $\phi_j$ and the total density is written $$w=w(s,n_i,\phi_j, \nabla n_i, \nabla\phi_j)$$
 
 ## Clearly define and pose your physical problem before solving 
 Once one has decided on the thermodynamic picture. It is best to get a bit more specific in posing your physical problem.  Now lets say we want to consider a binary solution where there are just two phases (say liquid and solid).  We could have considered three components $n_1, n_2, n_3$, or five phases $\phi_1 ...\phi_5$, but again, lets keep it simple.  For a binary we have $n_1$ and $n_2$.  We could formulate the problem in terms of these variable or we can move to concentrations by assuming a fixed molar volume for all of the components ($v_m=V/N$). In that case, we have that $n_1+n_2=N/V=1/v_m$, and then $c_1+c_2=1$, where $c_1=n_1*v_m$.  In this case we can pick $c_1$ or $c_2$ as the independent variable and label it $c$.  As the reader can see, these types of exercises are highly non-trivial, require substantial care, and need to be done with rigor to understand the host of approximations and assumptions that can be made (at a minimum here we have ignored elasticity, different molar volumes for the species, and other issues are external fields, and there will be more to come!). 
