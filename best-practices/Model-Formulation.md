@@ -7,8 +7,9 @@ Nana Ofori-Opuku, Jim Warren, Pierre-Clement Simon
 ## General Considerations on the formulation of phase field models
 Phase field models are, quite generally,  extensions of classical non-equilibrium thermodynamics. There are quite a few treatments of this in the literature.  Here we will follow formulations similar to those developed by Sekerka and Bi in "Interfaces for the Twenty-First Century." 
 
-Specifically, we are going to consider a single phase field that distinguishes between two phases (could be liquid-solid, could be solid-gas, etc.) and postulate that the total entropy of a system of volume $V$ can be written as $$S = \int s^{NC} dV,$$ 
-where $$s^{NC}=s-\frac{\epsilon^2}{2}|\nabla\phi|^2-\sum_i \frac{\alpha_i^2}{2}|\nabla\rho_i|^2$$
+Specifically, we are going to consider a single phase field $\phi$ that distinguishes between two phases (could be liquid-solid, could be solid-gas, etc.) and postulate that the total entropy of a system of volume $V$ can be written as $$S = \int s^{NC} dV,$$ 
+where $$s^{NC}=s-\frac{\epsilon^2}{2}|\nabla\phi|^2-\sum_i \frac{\alpha_i^2}{2}|\nabla\rho_i|^2.$$
+Here the superscript $NC$ is meant to indicate that this is a non-classical definition of the entropy density $s$.  We have also included the mass density of specific species $\rho_i$. Also, we have chosen the simplest possible forms of the non-classical extensions (that is, simple square-gradient penalties). The entropy density is itself a function, of course: $$s=s(e,\rho_i,\phi)$$. 
 
 ## Clearly define the equations, parameters, initial conditions, and boundary conditions
 Perhaps the most critical aspect of creating a phase field model is the care that needs to taken when formulating the model.  Specifically, all of the variables need to be clearly defined, and ideally should be either parameters that can be traced to thermodynamic variables or other physical constraints. 
