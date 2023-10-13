@@ -46,7 +46,7 @@ $$\frac{\partial e_T}{\partial t}+\nabla\cdot\left(e_T{\bf v}+{\bf J_e}\right)=0
 
 ## First Law of Thermodynamics
 We now write down the laws of thermodynamics for the densities. 
-$$e=Ts-p+\sum\rho_i\mu_i,$$ where $p$ is the hydrostatic pressure, $$p=-1/3 \Tr\sigma.$$
+$$e=Ts-p+\sum\rho_i\mu_i,$$ where $p$ is the hydrostatic pressure, $$p=-\frac{1}{3}{\mathrm Tr\sigma.$$
 
 ## Second Law
 
