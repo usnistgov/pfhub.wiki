@@ -47,13 +47,15 @@ $$\frac{\partial e_T}{\partial t}+\nabla\cdot\left(e_T{\bf v}+{\bf J_e}\right)=0
 ## First Law of Thermodynamics
 We now write down the laws of thermodynamics for the densities. 
 $$e=Ts-p+\sum\rho_i\mu_i,$$ where $p$ is the hydrostatic pressure, $$p=-\frac{1}{3}{\mathrm Tr}\sigma,$$  and $\mu_i$ and $T$ are defined as derivatives of $e$ through the expression
-$$de=Tds+\sum\mu_i d\rho_i+\frac{\partial e}{\partial\phi}d\phi.$$
+$$de=Tds+\sum\mu_i d\rho_i+\frac{\partial e}{\partial\phi}d\phi.$$. Of course, given where we're headed, let's rewrite this as 
+$$ds=\frac{1}{T}de-\sum\frac{\mu_i}{T}d\rho_i+\frac{\partial s}{\partial \phi}d\phi.$$
 
 ## Second Law
 
 We have chosen the entropy to "extend" non-classically, as it is the star actor in the second law of thermodynamics, so we can write the entropy production (which must be positive) as
-$$S^{\mathrm prod}=\frac{dS}{dt}+\int {\bf J_s}\cdot{\bf dA}\ge0,$$ where ${\bf J_s}$ is the flux of entropy.
+$$S^{\mathrm prod}=\frac{dS}{dt}+\int {\bf J_s}\cdot{\bf dA}\ge0,$$ where ${\bf J_s}$ is the flux of entropy.  We can compute 
 
+$$S^{\mathrm prod}=\int \sum\left\frac{\mu_i}{T}\right)^{NC}\frac{d\rho_i}{dt}+S_\phi\frac{d\phi}{dt}+\frac{1}{T}\frac{de}{dt}+\int {\bf J_s}-\sum \alpha_i^2\nabla\rho_i\frac{d\rho_i}{dt}-\epsilon^2\nabla^2\phi\frac{d\phi}{dt}\cdot{\bf dA}\ge0,$$
 
 
 
