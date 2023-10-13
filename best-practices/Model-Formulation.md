@@ -53,9 +53,13 @@ $$ds=\frac{1}{T}de-\sum\frac{\mu_i}{T}d\rho_i+\frac{\partial s}{\partial \phi}d\
 ## Second Law
 
 We have chosen the entropy to "extend" non-classically, as it is the star actor in the second law of thermodynamics, so we can write the entropy production (which must be positive) as
-$$S^{\mathrm prod}=\frac{dS}{dt}+\int {\bf J_s}\cdot{\bf dA}\ge0,$$ where ${\bf J_s}$ is the flux of entropy.  We can compute 
+$$S^{\mathrm prod}=\frac{dS}{dt}+\int {\bf J_s}\cdot{\bf dA}\ge0,$$ where ${\bf J_s}$ is the flux of entropy.  We can compute (for an incompressible system)
 
-$$S^{\mathrm prod}=\int \left[\sum\left(-\frac{\mu_i}{T}\right)^{NC}\frac{d\rho_i}{dt}+S_\phi\frac{d\phi}{dt}+\frac{1}{T}\frac{de}{dt}\right]dV+\int \left[{\bf J_s}-\sum \alpha_i^2\nabla\rho_i\frac{d\rho_i}{dt}-\epsilon^2\nabla\phi\frac{d\phi}{dt}\right]\cdot{\bf dA}\ge0,$$
+$$S^{\mathrm prod}=\int \left[\sum -\left(\frac{\mu_i}{T}\right)^{NC}\frac{D\rho_i}{Dt}+S_\phi\frac{D\phi}{Dt}+\frac{1}{T}\frac{De}{Dt}\right]dV+\int \left[{\bf J_s}-\sum \alpha_i^2\nabla\rho_i\frac{D\rho_i}{Dt}-\epsilon^2\nabla\phi\frac{D\phi}{Dt}\right]\cdot{\bf dA}\ge0,$$ where we have introduced 
+$$-\left(\frac{\mu_i}{T}\right)^{NC}=\frac{\partial s}{\partial \rho_i}+\alpha_i\nabla^2\rho_i,$$ and
+$$S_\phi=\frac{\partial s}{\partial\phi}-\epsilon^2\nabla^2\phi.$$
+
+
 
 
 
