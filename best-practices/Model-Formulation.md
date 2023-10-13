@@ -59,7 +59,9 @@ $$S_\phi=\frac{\partial s}{\partial\phi}-\epsilon^2\nabla^2\phi.$$
 
 At this point we can insert the equations of motion we got from our conservation laws and do _a lot_ of algebra, which we leave as an amusing exercise for the reader.  We eventually find that
 
-$$S^{\mathrm prod}=\int \left[-\sum\nabla\left(\frac{\mu_i}{T}\right)^{NC}J_i+S_\phi\frac{D\phi}{Dt}+\nabla \frac{1}{T}\cdot\J_e+\frac{1}{T}Y:\nabla {bf v}\right]dV,$$ where we introduced the tensor $Y$.
+$$S^{\mathrm prod}=\int \left[-\sum\nabla\left(\frac{\mu_i}{T}\right)^{NC}\cdot{\bf J_i}+S_\phi\frac{D\phi}{Dt}+\nabla \frac{1}{T}\cdot{\bf J_e}+\frac{1}{T}Y:\nabla {bf v}\right]dV,$$ and. $$J_s=s^{NC}{\bf v} + \frac{1}{T}{\bf J_e}-\sum \left(\frac{\mu_i}{T}\right)^{NC}{J_i}+\sum epsilon_i^2\frac{D\rho_i}{Dt}\nabla\rho_i+alpha^2\frac{D\phi}{Dt}\nabla\phi.$$
+
+where we introduced the tensor $Y$.
 
 
 
