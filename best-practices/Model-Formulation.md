@@ -60,14 +60,14 @@ At this point we can insert the equations of motion we got from our conservation
 $$S^{\mathrm prod}=\int \left[-\sum\nabla\left(\frac{\mu_i}{T}\right)^{NC}\cdot{\bf J_i}+S_\phi\frac{D\phi}{Dt}+\nabla \frac{1}{T}\cdot{\bf J_e}+\frac{1}{T}Y:\nabla {\bf v}\right]dV,$$ and $$J_s=s^{NC}{\bf v} + \frac{1}{T}{\bf J_e}-\sum \left(\frac{\mu_i}{T}\right)^{NC}{\bf J_i}+\sum \alpha_i^2\frac{D\rho_i}{Dt}\nabla\rho_i+\epsilon^2\frac{D\phi}{Dt}\nabla\phi.$$ It is worth noting that this form for $J_s$ eliminates the explicit surface terms from the entropy production. We have also introduced the tensor $Y$ which is rather a complicated beast (it came from all those integrations by parts which we have skipped in this presentation), and has the form
 $$\frac{Y}{T}=\frac{\sigma}{T}+\sum \alpha_i^2\nabla\rho_i\otimes\nabla\rho_i+\epsilon^2\nabla\phi\otimes\nabla\phi+\left(\frac{p}{T}-\sum \alpha_i^2\rho_i\nabla^2\rho_i-\sum\frac{\alpha_i^2}{2}|\nabla\rho_i|^2-\frac{\epsilon^2}{2}|\nabla\phi|^2\right){\bf I},$$ where $\bf I$ is the identity tensor. 
 
-##Constitutive Equations and Evolution Equations 
+## Constitutive Equations and Evolution Equations 
 After all this work we can now find constitutive equations.  Inspection of the final expression for $S^{\mathrm prod}$, suggests a that we can guarantee it be positive definite (which is required from the second law) by assuming
 $$J_i= -M_i\nabla\left(\frac{\mu_i}{T}\right)^{NC},$$
 $$J_e=M_T\nabla\frac{1}{T},$$
 $$Y_{kl}=\eta\left(\frac{\partial v_k}{\partial x_l}+\frac{\partial v_l}{\partial x_k}\right),$$
 $$\frac{D\phi}{Dt}=M_\phi S_\phi,$$ where we have introduced mobilities and the viscosity $\eta$.  Inserting these into our equations of motion, we (at last!) arrive at general evolution equations
 $$\frac{D e}{D t}=M_T\nabla^2\frac{1}{T}=\nabla{\bf v}:\sigma,$$
-$$\frac{D \rho_i}{D t}=\nabla\cdot M_i\nabla\left(\frac{\mu_i}{T}-\right)=\nabla{\bf v}:\sigma.$$
+$$\frac{D \rho_i}{D t}=\nabla\cdot M_i\nabla\left(\frac{\partial s}{\partial t}-\alpha_i\nabla^2\rho_i\right)$$
 
 
 
