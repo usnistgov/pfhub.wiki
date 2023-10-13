@@ -13,7 +13,8 @@ Here we are going to consider a single phase field $\phi$ that distinguishes bet
 where $$s^{NC}=s-\frac{\epsilon^2}{2}|\nabla\phi|^2-\sum_i \frac{\alpha_i^2}{2}|\nabla\rho_i|^2.$$
 Here the superscript $NC$ is meant to indicate that this is a non-classical definition of the entropy density $s$.   We have chosen the simplest possible forms of the non-classical extensions (that is, simple square-gradient penalties). The entropy density is itself a function, of course, $$s=s(e,\rho_i,\phi).$$. 
 
-We have chosen the entropy to "extend" non-classically, as it is the star actor in the second law of thermodynamics, so we can write
+We have chosen the entropy to "extend" non-classically, as it is the star actor in the second law of thermodynamics, so we can write the entropy production (which must be positive) as
+$$S^{\mathrm prod}=\frac{dS}{dt}+\int {\bf J_s}\cdot{\bf dA}\ge0,$$ where ${\bf J_s}$ is the flux of entropy.
 
 
 
