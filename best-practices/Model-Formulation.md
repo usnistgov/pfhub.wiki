@@ -66,8 +66,10 @@ $$J_i= -M_i\nabla\left(\frac{\mu_i}{T}\right)^{NC},$$
 $$J_e=M_T\nabla\frac{1}{T},$$
 $$Y_{kl}=\eta\left(\frac{\partial v_k}{\partial x_l}+\frac{\partial v_l}{\partial x_k}\right),$$
 $$\frac{D\phi}{Dt}=M_\phi S_\phi,$$ where we have introduced mobilities and the viscosity $\eta$.  Inserting these into our equations of motion, we (at last!) arrive at general evolution equations
-$$\frac{D e}{D t}=M_T\nabla^2\frac{1}{T}=\nabla{\bf v}:\sigma,$$
-$$\frac{D \rho_i}{D t}=\nabla\cdot M_i\nabla\left(\frac{\partial s}{\partial t}-\alpha_i\nabla^2\rho_i\right)$$
+$$\frac{D e}{D t}=M_T\nabla^2\frac{1}{T}+\nabla{\bf v}:\sigma,$$
+$$\frac{D \rho_i}{D t}=\nabla\cdot M_i\nabla\left(\frac{\partial s}{\partial \rho_i}-\alpha_i\nabla^2\rho_i\right)$$
+$$\frac{D\phi}{Dt}=M_\phi\left(\frac{\partial s}{\partial\phi}-\epsilon^2\nabla^2\phi\right).$$
+$$\sigma=$$
 
 
 
