@@ -62,8 +62,6 @@ $$S_\phi=\frac{\partial s}{\partial\phi}-\epsilon^2\nabla^2\phi.$$
 
 
 
-
-
 ## Clearly define the equations, parameters, initial conditions, and boundary conditions
 Perhaps the most critical aspect of creating a phase field model is the care that needs to taken when formulating the model.  Specifically, all of the variables need to be clearly defined, and ideally should be either parameters that can be traced to thermodynamic variables or other physical constraints. 
  
@@ -77,45 +75,6 @@ Once one has decided on the thermodynamic picture. It is best to get a bit more 
 We're now in a position to write down something that looks like a phase field model.  We have a variable $c$ and for two phases we only need a single phase field variable $\phi$ that, in the usual tradition takes on the value $\phi=1$ in the solid, and $\phi=0$ in the liquid. $$w=w(c,\phi,\nabla c,\nabla \phi)$$, and we can go one step further and write $$w=e(s,c,\phi) +\frac{\epsilon^2}{2}\left|\nabla c\right|^2+\frac{\alpha^2}{2}\left|\nabla \phi\right|^2.$$
 
 We have now made a few more _major_ assumptions.  We have postulated that the energy density can be written as a ''bulk'' piece that interpolates between two phases $\left(e(c,\phi)\right)$ and a pair of gradient terms that have an energy cost for creating interfaces.  We could have made other assumptions, especially around the form of the gradient terms form, were we could have introduced anisotropy into the picture by making the cost of interfaces different in different directions. We choose to not do that here.  We now are almost ready to write down our equations of evolution!
-
-## Evolution equations and dimensional analysis
-In order to write down evolution equations we need to resort to the know laws of physics.  For continuum theories, we really have only a few ideas to fall back on
-* Conservation of mass
-* Conservation of energy (First Law of Thermodynamics)
-* Conservation of momentum and maybe angular momentum if absolutely necessary
-* The second law of thermodynamics (entropy increases, free energy decreases...)
-
-A complete discussion of how to use the above rules in this context is outside the scope of this best-practice guide, but we offer a highly abbreviated discussion of the ''flavor,'' following the ideas of irreversible thermodynamics (we largely are following works like deGroot and Mazur, although the continuum mechanics community may be more comfortable with Noll, Coleman, and Truesdale).  
-
-## Mass
-The first idea is that we need to specify a flux of particles $${\bf J}_i=\rho_i \left({\bf v}_i-{\bf v}\right),$$ where ${\bf v}_i$ is the velocity of the particles of species $i$, and $\rho_i$ is the mass density of species $i$.  In general we want to work in a center-of-mass frame $${\bf v}=\frac{\sum_i \rho_i {\bf v}_i}{\sum_i \rho_i}.$$ Notice that this implies (by construction) that $\sum_i {\bf J_i}=0$.
-
-The law of conservation of mass can be simply written as $$\frac{\partial \rho_i}{\partial t}+\nabla\cdot(\rho_i {\bf v}_i)=0.$$ Then we use the definition of ${\bf J}_i$ to rewrite that as $$\frac{\partial \rho_i}{\partial t}+ \nabla\cdot\left({\bf J_i}+\rho_i{\bf v}\right)=0.$$   Note that if we sum this equation over $i$, we get the continuity equation
-$$\frac{\partial \rho}{\partial t}+ \nabla\cdot\left(\rho{\bf v}\right)=0.$$
-
-At this point is is common to introduce the notation 
-$$\frac{D}{Dt}=\frac{\partial}{\partial t}+{\bf v}\cdot\nabla,$$ the "Lagrangian derivative" or "material derivative".  The we can write the mass conservation equation as $$\frac{D \rho_i}{Dt}+ \nabla\cdot{\bf J_i}+\rho_i\nabla\cdot{\bf v}=0.$$ 
-
-If the system in incompressible (a common assumption), then $\nabla\cdot{\bf v}=0$ and we can write
-$$\frac{D \rho_i}{Dt}+ \nabla\cdot{\bf J_i}=0.$$ 
-
-## Momentum
-The law of conservation of momentum (Newton's second Law) for a system without body forces (like gravity) can be written
-$$\frac{\partial\rho {\bf v}}{\partial t}+\nabla\cdot\left( \rho {\bf v}\otimes{\bf v}-\sigma\right)=0.$$ Where $\sigma$ is the stress tensor.  Using continuity and incompressibility as assumptions we get $$\rho\frac{D{\bf v}}{Dt}=\nabla\cdot\sigma.$$
-
-## Energy 
-Our final expression is energy conservation.  Just like the equation for momentum and mass, we start with a continuity form, and assume a flux of internal energy ${\bf J_e}$, and distinguish between the total energy density $e_T$, the internal energy density $e$ and the kinetic energy density $e_k=e_T-e= \frac{1}{2}\rho v^2$ and write
-$$\frac{\partial e_T}{\partial t}+\nabla\cdot\left(e_T{\bf v}+{\bf J_e}\right)=0.$$ We can then use the momentum equation as well as the mass continuity equation (along with incompressibility) to arrive at $$\frac{D e}{D t}+\nabla\cdot{\bf J_e}=\nabla{\bf v}:\sigma.$$ 
-
-## First Law of Thermodynamics
-THIS NEEDS REPAIR DO NOT USE
-Above we were using the Helmholtz Free energy, so we will continue with that, remembering that $f=e-Ts$.  We have that
-$$de=Tds+\mu_i dn_i,$$ and $$df=-sdT+\mu_i dn_i.$$ We will need this expression as we consider the implications of the second law. 
-
-## Second Law of Thermodynamics 
-When considering the second law of thermodynamics in a continuum sense, we need to define a positive definite quantity, the entropy production $\Lambda\ge0$. Then, using the usual continuity arguments we have
-$$\frac{\partial s}{\partial t}+\nabla\cdot\left(s{\bf v}+{\bf J_s}\right)=\Lambda.$$ For incompressible flows we have
-$$\frac{Ds}{Dt}+\nabla\cdot{\bf J_s}=\Lambda.$$
 
 
  
