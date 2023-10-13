@@ -55,7 +55,7 @@ $$ds=\frac{1}{T}de-\sum\frac{\mu_i}{T}d\rho_i+\frac{\partial s}{\partial \phi}d\
 We have chosen the entropy to "extend" non-classically, as it is the star actor in the second law of thermodynamics, so we can write the entropy production (which must be positive) as
 $$S^{\mathrm prod}=\frac{dS}{dt}+\int {\bf J_s}\cdot{\bf dA}\ge0,$$ where ${\bf J_s}$ is the flux of entropy.  We can compute 
 
-$$S^{\mathrm prod}=\int \sum\left(\frac{\mu_i}{T}\right)^{NC}\frac{d\rho_i}{dt}+S_\phi\frac{d\phi}{dt}+\frac{1}{T}\frac{de}{dt}+\int {\bf J_s}-\sum \alpha_i^2\nabla\rho_i\frac{d\rho_i}{dt}-\epsilon^2\nabla^2\phi\frac{d\phi}{dt}\cdot{\bf dA}\ge0,$$
+$$S^{\mathrm prod}=\int \left[\sum\left(-\frac{\mu_i}{T}\right)^{NC}\frac{d\rho_i}{dt}+S_\phi\frac{d\phi}{dt}+\frac{1}{T}\frac{de}{dt}\right]dV+\int \left[{\bf J_s}-\sum \alpha_i^2\nabla\rho_i\frac{d\rho_i}{dt}-\epsilon^2\nabla\phi\frac{d\phi}{dt}\right]\cdot{\bf dA}\ge0,$$
 
 
 
