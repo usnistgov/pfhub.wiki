@@ -7,11 +7,50 @@ Nana Ofori-Opuku, Jim Warren, Pierre-Clement Simon
 ## General Considerations on the formulation of phase field models
 Phase field models are, quite generally,  extensions of classical non-equilibrium thermodynamics. There are quite a few treatments of this in the literature.  Here we will follow formulations similar to those developed by Sekerka and Bi in "Interfaces for the Twenty-First Century." 
 
-In thermodynamics one usually starts from consideration of the internal energy $E$, where $E=E(S,M_i,V)$, and $S$ is the entropy, $V$ is the volume and $M_i$ is the mass of species $i$. If we decide we don't want to consider elasticity we can divide through by the volume and compute the bulk energy density $e=e(s,\rho_i)$, with $\rho_i=M_i/V$, and similarly $s=S/V$. It is then usually postulated that in addition to the thermodynamic variables there are any number of _phase fields_ $\phi_j$ and the internal energy density is written $$e=e(s,rho_i,\phi_j)$$.  
+In thermodynamics one usually starts from consideration of the internal energy $E$, where $E=E(S,M_i,V)$, and $S$ is the entropy, $V$ is the volume and $M_i$ is the mass of species $i$. If we decide we don't want to consider elasticity we can divide through by the volume and compute the bulk energy density $e=e(s,\rho_i)$, with $\rho_i=M_i/V$, and similarly $s=S/V$. It is then usually postulated that in addition to the thermodynamic variables there are any number of _phase fields_ $\phi_j$ and the internal energy density is written $$e=e(s,\rho_i,\phi_j)$$.  
 
 Here we are going to consider a single phase field $\phi$ that distinguishes between two phases (could be liquid-solid, could be solid-gas, etc.) and postulate that the total entropy of a system of volume $V$ can be written as $$S = \int s^{NC} dV,$$ 
 where $$s^{NC}=s-\frac{\epsilon^2}{2}|\nabla\phi|^2-\sum_i \frac{\alpha_i^2}{2}|\nabla\rho_i|^2.$$
-Here the superscript $NC$ is meant to indicate that this is a non-classical definition of the entropy density $s$.   We have chosen the simplest possible forms of the non-classical extensions (that is, simple square-gradient penalties). The entropy density is itself a function, of course, $$s=s(e,\rho_i,\phi).$$. 
+Here the superscript $NC$ is meant to indicate that this is a non-classical definition of the entropy density $s$.   We have chosen the simplest possible forms of the non-classical extensions (that is, simple square-gradient penalties). The entropy density is itself a function, of course, $$s=s(e,\rho_i,\phi).$$.   
+
+To close the deal we now need to work our way through the various continuum-versions of the laws of nature. 
+
+## Evolution equations and dimensional analysis
+In order to write down evolution equations we need to resort to the know laws of physics.  For continuum theories, we really have only a few ideas to fall back on
+* Conservation of mass
+* Conservation of energy (First Law of Thermodynamics)
+* Conservation of momentum and maybe angular momentum if absolutely necessary
+* The second law of thermodynamics (entropy increases, free energy decreases...)
+
+A complete discussion of how to use the above rules in this context is outside the scope of this best-practice guide, but we offer a highly abbreviated discussion of the ''flavor,'' following the ideas of irreversible thermodynamics (we largely are following works like deGroot and Mazur, although the continuum mechanics community may be more comfortable with Noll, Coleman, and Truesdale), as well as the aforementioned work by Sekerka and Bi.  
+
+## Mass
+The first idea is that we need to specify a flux of particles $${\bf J}_i=\rho_i \left({\bf v}_i-{\bf v}\right),$$ where ${\bf v}_i$ is the velocity of the particles of species $i$.  In general we want to work in a center-of-mass frame $${\bf v}=\frac{\sum_i \rho_i {\bf v}_i}{\sum_i \rho_i}.$$ Notice that this implies (by construction) that $\sum_i {\bf J_i}=0$.
+
+The law of conservation of mass can be simply written as $$\frac{\partial \rho_i}{\partial t}+\nabla\cdot(\rho_i {\bf v}_i)=0.$$ Then we use the definition of ${\bf J}_i$ to rewrite that as $$\frac{\partial \rho_i}{\partial t}+ \nabla\cdot\left({\bf J_i}+\rho_i{\bf v}\right)=0.$$   Note that if we sum this equation over $i$, we get the continuity equation
+$$\frac{\partial \rho}{\partial t}+ \nabla\cdot\left(\rho{\bf v}\right)=0.$$
+
+At this point is is common to introduce the notation 
+$$\frac{D}{Dt}=\frac{\partial}{\partial t}+{\bf v}\cdot\nabla,$$ the "Lagrangian derivative" or "material derivative".  The we can write the mass conservation equation as $$\frac{D \rho_i}{Dt}+ \nabla\cdot{\bf J_i}+\rho_i\nabla\cdot{\bf v}=0.$$ 
+
+If the system in incompressible (a common assumption, although we'd have to abandon that if we want to consider gasses), then $\nabla\cdot{\bf v}=0$ and we can write
+$$\frac{D \rho_i}{Dt}+ \nabla\cdot{\bf J_i}=0.$$ 
+
+## Momentum
+The law of conservation of momentum (Newton's second Law) for a system without body forces (like gravity) can be written
+$$\frac{\partial\rho {\bf v}}{\partial t}+\nabla\cdot\left( \rho {\bf v}\otimes{\bf v}-\sigma\right)=0.$$ Where $\sigma$ is the stress tensor.  Using continuity and incompressibility as assumptions we get $$\rho\frac{D{\bf v}}{Dt}=\nabla\cdot\sigma.$$
+
+## Energy 
+Our final expression is energy conservation.  Just like the equation for momentum and mass, we start with a continuity form, and assume a flux of internal energy ${\bf J_e}$, and distinguish between the total energy density $e_T$, the internal energy density $e$ and the kinetic energy density $e_k=e_T-e= \frac{1}{2}\rho v^2$ and write
+$$\frac{\partial e_T}{\partial t}+\nabla\cdot\left(e_T{\bf v}+{\bf J_e}\right)=0.$$ We can then use the momentum equation as well as the mass continuity equation (along with incompressibility) to arrive at $$\frac{D e}{D t}+\nabla\cdot{\bf J_e}=\nabla{\bf v}:\sigma.$$ 
+
+## First Law of Thermodynamics
+THIS NEEDS REPAIR DO NOT USE
+Above we were using the Helmholtz Free energy, so we will continue with that, remembering that $f=e-Ts$.  We have that
+$$de=Tds+\mu_i dn_i,$$ and $$df=-sdT+\mu_i dn_i.$$ We will need this expression as we consider the implications of the second law. 
+
+
+## Second Law
 
 We have chosen the entropy to "extend" non-classically, as it is the star actor in the second law of thermodynamics, so we can write the entropy production (which must be positive) as
 $$S^{\mathrm prod}=\frac{dS}{dt}+\int {\bf J_s}\cdot{\bf dA}\ge0,$$ where ${\bf J_s}$ is the flux of entropy.
