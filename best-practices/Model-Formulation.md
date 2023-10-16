@@ -15,7 +15,7 @@ Here the superscript $NC$ is meant to indicate that this is a non-classical defi
 
 To close the deal we now need to work our way through the various continuum-versions of the laws of nature. 
 
-## Evolution equations and dimensional analysis
+## Evolution equations 
 In order to write down evolution equations we need to resort to the know laws of physics.  For continuum theories, we really have only a few ideas to fall back on
 * Conservation of mass
 * Conservation of energy (First Law of Thermodynamics)
@@ -69,16 +69,19 @@ $$\frac{D\phi}{Dt}=M_\phi S_\phi,$$ where we have introduced mobilities and the 
 $$\frac{D e}{D t}=M_T\nabla^2\frac{1}{T}+\nabla{\bf v}:\sigma,$$
 $$\frac{D \rho_i}{D t}=\nabla\cdot M_i\nabla\left(-\frac{\partial s}{\partial \rho_i}-\alpha_i\nabla^2\rho_i\right)$$
 $$\frac{D\phi}{Dt}=M_\phi\left(\frac{\partial s}{\partial\phi}-\epsilon^2\nabla^2\phi\right).$$
-$$\frac{\sigma}{T}=\frac{\eta}{T}\left(\frac{\partial v_k}{\partial x_l}+\frac{\partial v_l}{\partial x_k}\right)-\sum \alpha_i^2\nabla\rho_i\otimes\nabla\rho_i+\epsilon^2\nabla\phi\otimes\nabla\phi-\left(\frac{p}{T}-\sum \alpha_i^2\rho_i\nabla^2\rho_i-\sum\frac{\alpha_i^2}{2}|\nabla\rho_i|^2-\frac{\epsilon^2}{2}|\nabla\phi|^2\right){\bf I}$$
+$$\frac{\sigma}{T}=\frac{\eta}{T}\left(\frac{\partial v_k}{\partial x_l}+\frac{\partial v_l}{\partial x_k}\right)-\sum \alpha_i^2\nabla\rho_i\otimes\nabla\rho_i+\epsilon^2\nabla\phi\otimes\nabla\phi-\left(\frac{p}{T}-\sum \alpha_i^2\rho_i\nabla^2\rho_i-\sum\frac{\alpha_i^2}{2}|\nabla\rho_i|^2-\frac{\epsilon^2}{2}|\nabla\phi|^2\right){\bf I},$$ with
+$$\rho\frac{D{\bf v}}{Dt}=\nabla\cdot\sigma.$$
 
 
-
+## Further reduction of the problem
+We have presented the derivation of equations of evolution for a two-phase, multicomponent system.  Most phase field treatments ignore the velocity terms, but for pedagogical purposes we have retained all of the terms that arise from flow (for an incompressible system). 
 
 ## Clearly define the equations, parameters, initial conditions, and boundary conditions
 Perhaps the most critical aspect of creating a phase field model is the care that needs to taken when formulating the model.  Specifically, all of the variables need to be clearly defined, and ideally should be either parameters that can be traced to thermodynamic variables or other physical constraints. 
  
 At this point we need to think through the definition of every variable and determine the best independent variable.  Often one can attack this by thinking about what is being held _fixed_.  For example you may be considering a system at fixed temperature and volume (as is often convenient for computations). In that case, one would probably start with a Helmholtz free energy.  We consider this below, although one can make similar arguments in other situations!  We will start with a fairly general approach to begin.
 
+## Dimensional Analysis
 
 
 ## Clearly define and pose your physical problem before solving 
