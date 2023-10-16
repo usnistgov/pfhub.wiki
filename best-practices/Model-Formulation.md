@@ -11,7 +11,7 @@ In thermodynamics one usually starts from consideration of the internal energy $
 
 Here we are going to consider a single phase field $\phi$ that distinguishes between two phases (could be liquid-solid, could be solid-gas, etc.) and postulate that the total entropy of a system of volume $V$ can be written as $$S = \int s^{NC} dV,$$ 
 where $$s^{NC}=s-\frac{\epsilon^2}{2}|\nabla\phi|^2-\sum_i \frac{\alpha_i^2}{2}|\nabla\rho_i|^2.$$
-Here the superscript $NC$ is meant to indicate that this is a non-classical definition of the entropy density $s$.   We have chosen the simplest possible forms of the non-classical extensions (that is, simple square-gradient penalties). The entropy density is itself a function, of course, $$s=s(e,\rho_i,\phi).$$.   
+Here the superscript $NC$ is meant to indicate that this is a non-classical definition of the entropy density $s$.   We have chosen the simplest possible forms of the non-classical extensions (that is, simple square-gradient penalties). The entropy density is itself a function, of course, $$s=s(e,\rho_i,\phi).$$   
 
 To close the deal we now need to work our way through the various continuum-versions of the laws of nature. 
 
@@ -41,13 +41,13 @@ The law of conservation of momentum (Newton's second Law) for a system without b
 $$\frac{\partial\rho {\bf v}}{\partial t}+\nabla\cdot\left( \rho {\bf v}\otimes{\bf v}-\sigma\right)=0.$$ Where $\sigma$ is the stress tensor.  Using continuity and incompressibility as assumptions we get $$\rho\frac{D{\bf v}}{Dt}=\nabla\cdot\sigma.$$
 
 ## Energy 
-Our final expression is energy conservation.  Just like the equation for momentum and mass, we start with a continuity form, and assume a flux of internal energy ${\bf J_e}$, and distinguish between the total energy density $e_T$, the internal energy density $e$ and the kinetic energy density $e_k=e_T-e= \frac{1}{2}\rho v^2$ and write
+Our final conservation expression is for energy.  Just like the equation for momentum and mass, we start with a continuity form, and assume a flux of internal energy ${\bf J_e}$, and distinguish between the total energy density $e_T$, the internal energy density $e$ and the kinetic energy density $e_k=e_T-e= \frac{1}{2}\rho v^2$ and write
 $$\frac{\partial e_T}{\partial t}+\nabla\cdot\left(e_T{\bf v}+{\bf J_e}\right)=0.$$ We can then use the momentum equation as well as the mass continuity equation (along with incompressibility) to arrive at $$\frac{D e}{D t}+\nabla\cdot{\bf J_e}=\nabla{\bf v}:\sigma.$$ 
 
 ## First Law of Thermodynamics
 We now write down the laws of thermodynamics for the densities. 
 $$e=Ts-p+\sum\rho_i\mu_i,$$ where $p$ is the hydrostatic pressure, $$p=-\frac{1}{3}{\mathrm Tr}\sigma,$$  and $\mu_i$ and $T$ are defined as derivatives of $e$ through the expression
-$$de=Tds+\sum\mu_i d\rho_i+\frac{\partial e}{\partial\phi}d\phi.$$. Of course, given where we're headed, let's rewrite this as 
+$$de=Tds+\sum\mu_i d\rho_i+\frac{\partial e}{\partial\phi}d\phi.$$ Of course, given where we're headed, let's rewrite this as 
 $$ds=\frac{1}{T}de-\sum\frac{\mu_i}{T}d\rho_i+\frac{\partial s}{\partial \phi}d\phi.$$
 
 ## Second Law
@@ -57,7 +57,7 @@ $$S^{\mathrm prod}=\frac{dS}{dt}+\int {\bf J_s}\cdot{\bf dA}\ge0,$$ where ${\bf 
 $$S^{\mathrm prod}=\int \left[\sum -\left(\frac{\mu_i}{T}\right)^{NC}\frac{D\rho_i}{Dt}+S_\phi\frac{D\phi}{Dt}+\frac{1}{T}\frac{De}{Dt}\right]dV+\int \left[{\bf J_s}-\sum \alpha_i^2\nabla\rho_i\frac{D\rho_i}{Dt}-\epsilon^2\nabla\phi\frac{D\phi}{Dt}\right]\cdot{\bf dA},$$ where we have introduced $$-\left(\frac{\mu_i}{T}\right)^{NC}=\frac{\partial s}{\partial \rho_i}+\alpha_i\nabla^2\rho_i,$$ and
 $$S_\phi=\frac{\partial s}{\partial\phi}-\epsilon^2\nabla^2\phi.$$
 At this point we can insert the equations of motion we got from our conservation laws and do _a lot_ of algebra, which we leave as an amusing exercise for the reader.  We eventually find that
-$$S^{\mathrm prod}=\int \left[-\sum\nabla\left(\frac{\mu_i}{T}\right)^{NC}\cdot{\bf J_i}+S_\phi\frac{D\phi}{Dt}+\nabla \frac{1}{T}\cdot{\bf J_e}+\frac{1}{T}Y:\nabla {\bf v}\right]dV,$$ and $$J_s=s^{NC}{\bf v} + \frac{1}{T}{\bf J_e}-\sum \left(\frac{\mu_i}{T}\right)^{NC}{\bf J_i}+\sum \alpha_i^2\frac{D\rho_i}{Dt}\nabla\rho_i+\epsilon^2\frac{D\phi}{Dt}\nabla\phi.$$ It is worth noting that this form for $J_s$ eliminates the explicit surface terms from the entropy production. We have also introduced the tensor $Y$ which is rather a complicated beast (it came from all those integrations by parts which we have skipped in this presentation), and has the form
+$$S^{\mathrm prod}=\int \left[-\sum\nabla\left(\frac{\mu_i}{T}\right)^{NC}\cdot{\bf J_i}+S_\phi\frac{D\phi}{Dt}+\nabla \frac{1}{T}\cdot{\bf J_e}+\frac{1}{T}Y:\nabla {\bf v}\right]dV,$$ and $${\bf J_s}=s^{NC}{\bf v} + \frac{1}{T}{\bf J_e}-\sum \left(\frac{\mu_i}{T}\right)^{NC}{\bf J_i}+\sum \alpha_i^2\frac{D\rho_i}{Dt}\nabla\rho_i+\epsilon^2\frac{D\phi}{Dt}\nabla\phi.$$ It is worth noting that this form for $J_s$ eliminates the explicit surface terms from the entropy production. We have also introduced the tensor $Y$ which is rather a complicated beast (it came from all those integrations by parts which we have skipped in this presentation), and has the form
 $$\frac{Y}{T}=\frac{\sigma}{T}+\sum \alpha_i^2\nabla\rho_i\otimes\nabla\rho_i+\epsilon^2\nabla\phi\otimes\nabla\phi+\left(\frac{p}{T}-\sum \alpha_i^2\rho_i\nabla^2\rho_i-\sum\frac{\alpha_i^2}{2}|\nabla\rho_i|^2-\frac{\epsilon^2}{2}|\nabla\phi|^2\right){\bf I},$$ where $\bf I$ is the identity tensor. 
 
 ## Constitutive Equations and Evolution Equations 
@@ -65,11 +65,12 @@ After all this work we can now find constitutive equations.  Inspection of the f
 $$J_i= -M_i\nabla\left(\frac{\mu_i}{T}\right)^{NC},$$
 $$J_e=M_T\nabla\frac{1}{T},$$
 $$Y_{kl}=\eta\left(\frac{\partial v_k}{\partial x_l}+\frac{\partial v_l}{\partial x_k}\right),$$
-$$\frac{D\phi}{Dt}=M_\phi S_\phi,$$ where we have introduced mobilities and the viscosity $\eta$.  Inserting these into our equations of motion, we (at last!) arrive at general evolution equations
+$$\frac{D\phi}{Dt}=M_\phi S_\phi,$$ where we have introduced mobilities and the viscosity $\eta$.  It should be emphasized that we could have assumed all sorts of "cross-couplings" between the various fluxes here, but instead we have made the simplest assumptions.  Inserting these into our equations of motion, we (at last!) arrive at general evolution equations
 $$\frac{D e}{D t}=M_T\nabla^2\frac{1}{T}+\nabla{\bf v}:\sigma,$$
 $$\frac{D \rho_i}{D t}=\nabla\cdot M_i\nabla\left(-\frac{\partial s}{\partial \rho_i}-\alpha_i\nabla^2\rho_i\right)$$
 $$\frac{D\phi}{Dt}=M_\phi\left(\frac{\partial s}{\partial\phi}-\epsilon^2\nabla^2\phi\right).$$
-$$\sigma=$$
+$$\frac{\sigma}{T}=\frac{\eta}{T}\left(\frac{\partial v_k}{\partial x_l}+\frac{\partial v_l}{\partial x_k}\right)-\sum \alpha_i^2\nabla\rho_i\otimes\nabla\rho_i+\epsilon^2\nabla\phi\otimes\nabla\phi-\left(\frac{p}{T}-\sum \alpha_i^2\rho_i\nabla^2\rho_i-\sum\frac{\alpha_i^2}{2}|\nabla\rho_i|^2-\frac{\epsilon^2}{2}|\nabla\phi|^2\right){\bf I}$$
+
 
 
 
