@@ -74,21 +74,16 @@ $$\rho\frac{D{\bf v}}{Dt}=\nabla\cdot\sigma.$$
 
 
 ## Further reduction of the problem
-We have presented the derivation of equations of evolution for a two-phase, multicomponent system.  Most phase field treatments ignore the velocity terms, but for pedagogical purposes we have retained all of the terms that arise from flow (for an incompressible system). These terms should not just be tossed away without careful consideration of the system of interest! Nonetheless, now that we have taken care to show how these terms arise, and also, for careful readers, how to extend this approach to multiple phases and additional gradient corrections, we will proceed with some more simplifications for a less complex system.  For those who are interested in solid state systems that can creep, the work of Mishin, Warren, Sekerka, and Boettinger (2013) extends this framework.  Here we eliminate the ${\bf v}$ equations by fiat, assuming that only diffusion controls the evolution of the system, which is often reasonable in microgravity situations.  We can also go further, and consider an isothermal system. Then we have 
-
-$$\frac{\partial \rho_i}{\partial t}=\nabla\cdot M_i\nabla\left(-\frac{\partial s}{\partial \rho_i}-\alpha_i\nabla^2\rho_i\right)$$
-$$\frac{\partial\phi}{\partial t}=M_\phi\left(\frac{\partial s}{\partial\phi}-\epsilon^2\nabla^2\phi\right).$$
+We have presented the derivation of equations of evolution for an incompressible, two-phase, multicomponent system.  Most phase field treatments ignore the velocity terms, but for pedagogical purposes we have retained all of the terms that arise from flow (for an incompressible system). These terms should not just be tossed away without careful consideration of the system of interest! Nonetheless, now that we have taken care to show how these terms arise, and also, for careful readers, how to extend this approach to multiple phases and additional gradient corrections, we will proceed with some more simplifications for a less complex system.  For those who are interested in solid state systems that can creep, the work of Mishin, Warren, Sekerka, and Boettinger (2013) extends this framework.  Here we eliminate the ${\bf v}$ equations by fiat, assuming that only diffusion controls the evolution of the system, which is often reasonable in microgravity situations.  We can also go further, and consider an isothermal system. Then we have 
+$$\frac{\partial \rho_i}{\partial t}=\nabla\cdot M_i\nabla\left(-\frac{\partial s}{\partial \rho_i}-\alpha_i\nabla^2\rho_i\right),$$ $$\frac{\partial\phi}{\partial t}=M_\phi\left(\frac{\partial s}{\partial\phi}-\epsilon^2\nabla^2\phi\right).$$
 
 This system of equations should be adequate to describe a diffusion-controlled multicomponent, isothermal, two-phase system.  One could, of course, retain thermal diffusion, add more phases, retain the velocity terms and more! 
 
 
 ## Clearly define the equations, parameters, initial conditions, and boundary conditions
 Now that we have specified that we wish to consider, a diffusion-controlled multicomponent, isothermal, two-phase system. We still need to decide on the specifics of the system, and, in particular, the thermodynamic state functions that detail how the energy or entropy vary.  All of the variables need to be clearly defined, and ideally should be either parameters that can be traced to thermodynamic variables or other physical constraints.  Clearly we wish to consider an isothermal system, so we can use a Legendre transformation to replace $s$ in the above expressions with the Helmholtz free energy $f=e-Ts$. 
-
-## Get the Temperature right here
-
-$$\frac{\partial \rho_i}{\partial t}=\nabla\cdot M_i\nabla\left(\frac{\partial f}{\partial \rho_i}-\alpha_i\nabla^2\rho_i\right)$$
-$$\frac{\partial\phi}{\partial t}=M_\phi\left(\frac{\partial f}{\partial\phi}-\epsilon^2\nabla^2\phi\right).$$
+$$\frac{\partial \rho_i}{\partial t}=\nabla\cdot M_i\nabla\left(\frac{1}{T}\frac{\partial f}{\partial \rho_i}-\alpha_i\nabla^2\rho_i\right)$$
+$$\frac{\partial\phi}{\partial t}=M_\phi\left(\frac{1}{T}\frac{\partial f}{\partial\phi}-\epsilon^2\nabla^2\phi\right).$$
 
  
 At this point we need to think through the definition of every variable and determine the best independent variable.  Often one can attack this by thinking about what is being held _fixed_.  For example you may be considering a system at fixed temperature and volume (as is often convenient for computations). In that case, one would probably start with a Helmholtz free energy.  We consider this below, although one can make similar arguments in other situations!  We will start with a fairly general approach to begin.
