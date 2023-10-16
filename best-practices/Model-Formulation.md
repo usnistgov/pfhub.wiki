@@ -88,6 +88,8 @@ $$\frac{\partial\phi}{\partial t}=M_\phi\left(\frac{1}{T}\frac{\partial f}{\part
  
 At this point we need to think through the definition of every variable and determine the best independent variable.  Often one can attack this by thinking about what is being held _fixed_.  For example you may be considering a system at fixed temperature and volume (as is often convenient for computations). In that case, one would probably start with a Helmholtz free energy.  We consider this below, although one can make similar arguments in other situations!  We will start with a fairly general approach to begin.
 
+##State function
+
 ## Dimensional Analysis
 
 
