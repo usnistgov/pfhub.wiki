@@ -96,8 +96,9 @@ Start with the ordinary free energy of the pure components as liquid and solid p
 #### Step 2 
 Form a function that represents both liquid and solid for pure A $$f^A(\phi,T)=(1-p(\phi))F^A_S+p(\phi)F^A_L+W^Ag(\phi),$$
 This function combines the free energies of the liquid and solid with the interpolating function $p(\phi)$ and adds an energy hump, W^A, between them. A similar expression can be obtained for component B.
-3. Form the function, $f(\phi,c,T)$,e that represents (for example) a regular solution of A and B,
-$$f(\phi,c,T)=(1-c)f^A(\phi)+cf^B(\phi) +RT((1-c)\ln(1-c)+c\ln c)+c(1-c)\left[\Omega_S(1-p(\phi))+\Omega_L p(\phi)\right]
+#### Step 3
+Form the function, $f(\phi,c,T)$,e that represents (for example) a regular solution of A and B,
+$$f(\phi,c,T)=(1-c)f^A(\phi)+cf^B(\phi) +RT((1-c)\ln(1-c)+c\ln c)+c(1-c)\left[\Omega_S(1-p(\phi))+\Omega_L p(\phi)\right],$$
 where ÄL and ÄS are the regular solution parameters of the liquid and solid
 that again are combined with the interpolating function p(Á). The gas constant
 R0 and the regul
