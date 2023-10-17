@@ -90,35 +90,14 @@ $$\frac{\partial c}{\partial t}=\nabla\cdot M_i\nabla\left(\frac{\partial f}{\pa
 $$\frac{\partial\phi}{\partial t}=M_\phi\left(\epsilon^2\nabla^2\phi-\frac{\partial f}{\partial\phi}\right).$$
 
 ### State function
-We now need to specify $f(c,T,\phi)$.  Note that we have retained the $T$ dependence here, even though we are considering an isothermal system. Isothermal does not mean temperature independent! Additionally, in the expressions just above we "absorbed" $T$ into some of the coefficients.  These parameters can depend on $T$, but often the dependencies are unknown or should only be included if the phenomena under consideration demand such an inclusion. Following the treatment in the Annual Reviews of Materials Research (2001) by Boettinger, Warren, Beckerman and Karma we note that the free energy can be determined through a multi-step process where the two components are called $A$ and $B$ respectively:
+We now need to specify $f(c,T,\phi)$.  Note that we have retained the $T$ dependence here, even though we are considering an isothermal system. Isothermal does not mean temperature independent! Additionally, in the expressions just above we "absorbed" $T$ into some of the coefficients.  These parameters can depend on $T$, but often the dependencies are unknown or should only be included if the phenomena under consideration demand such an inclusion. Following the treatment in the Annual Reviews of Materials Research (2001) by Boettinger, Warren, Beckerman and Karma (Annu. Rev. Mater. Res. 2002.32:163-194) we note that the free energy can be determined through a multi-step process where the two components are called $A$ and $B$ respectively:
 #### Step 1
 Start with the ordinary free energy of the pure components as liquid and solid phases, $f_L^A(T)$,$f_L^B(T)$,$f_S^A(T)$,$f_S^B(T)$. They are functions of temperature only.
-#### Step 2 Form a function, f A(Á; T), that represents both liquid and solid for pure A
-as
-f A(Á; T) D (1 ¡ p(Á)) f S
-A (T ) C p(Á) f L
-A (T ) C WAg(Á)
-D f S
-A
-C p(Á)
-£
-f L
-A (T ) ¡ f S
-A (T )
-¤
-C WAg(Á): 9.
-This function combines the free energies of the liquid and solid with the
-interpolating function p(Á) and adds an energy hump, WA, between them. A
-similar expression can be obtained for component B here and in all expressions
-below for a pure substance.
-3. Form the function, f (Á; c; T), that represents (for example) a regular
-Annu. Rev. Mater. Res. 2002.32:163-194. Downloaded from www.annualreviews.org
-Access provided by National Institute of Standards and Technology on 10/17/23. For personal use only.
-170 BOETTINGER ET AL.
-solution of A and B,
-f (Á; c; T) D (1 ¡ c) f A(Á; T) C cfB(Á; T)
-C R0T [(1 ¡ c)ln(1 ¡ c) C c ln c]
-Cc(1 ¡ c) fÄS [1 ¡ p(Á)] C ÄL p(Á)g; 10.
+#### Step 2 
+Form a function that represents both liquid and solid for pure A $$f^A(\phi,T)=(1-p(\phi))F^A_S+p(\phi)F^A_L+W^Ag(\phi),$$
+This function combines the free energies of the liquid and solid with the interpolating function $p(\phi)$ and adds an energy hump, W^A, between them. A similar expression can be obtained for component B.
+3. Form the function, $f(\phi,c,T)$,e that represents (for example) a regular solution of A and B,
+$$f(\phi,c,T)=(1-c)f^A(\phi)+cf^B(\phi) +RT((1-c)\ln(1-c)+c\ln c)+c(1-c)\left[\Omega_S(1-p(\phi))+\Omega_L p(\phi)\right]
 where ÄL and ÄS are the regular solution parameters of the liquid and solid
 that again are combined with the interpolating function p(Á). The gas constant
 R0 and the regul
