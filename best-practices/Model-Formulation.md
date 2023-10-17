@@ -15,7 +15,7 @@ Here the superscript $NC$ is meant to indicate that this is a non-classical defi
 
 To close the deal we now need to work our way through the various continuum-versions of the laws of nature. 
 
-## Evolution equations 
+### Evolution equations 
 In order to write down evolution equations we need to resort to the know laws of physics.  For continuum theories, we really have only a few ideas to fall back on
 * Conservation of mass
 * Conservation of energy (First Law of Thermodynamics)
@@ -24,7 +24,7 @@ In order to write down evolution equations we need to resort to the know laws of
 
 A complete discussion of how to use the above rules in this context is outside the scope of this best-practice guide, but we offer a highly abbreviated discussion of the ''flavor,'' following the ideas of irreversible thermodynamics (we largely are following works like deGroot and Mazur, although the continuum mechanics community may be more comfortable with Noll, Coleman, and Truesdale), as well as the aforementioned work by Sekerka and Bi.  
 
-## Mass
+### Mass
 The first idea is that we need to specify a flux of particles $${\bf J}_i=\rho_i \left({\bf v}_i-{\bf v}\right),$$ where ${\bf v}_i$ is the velocity of the particles of species $i$.  In general we want to work in a center-of-mass frame $${\bf v}=\frac{\sum_i \rho_i {\bf v}_i}{\sum_i \rho_i}.$$ Notice that this implies (by construction) that $\sum_i {\bf J_i}=0$.
 
 The law of conservation of mass can be simply written as $$\frac{\partial \rho_i}{\partial t}+\nabla\cdot(\rho_i {\bf v}_i)=0.$$ Then we use the definition of ${\bf J}_i$ to rewrite that as $$\frac{\partial \rho_i}{\partial t}+ \nabla\cdot\left({\bf J_i}+\rho_i{\bf v}\right)=0.$$   Note that if we sum this equation over $i$, we get the continuity equation
@@ -36,21 +36,21 @@ $$\frac{D}{Dt}=\frac{\partial}{\partial t}+{\bf v}\cdot\nabla,$$ the "Lagrangian
 If the system in incompressible (a common assumption, although we'd have to abandon that if we want to consider gasses), then $\nabla\cdot{\bf v}=0$ and we can write
 $$\frac{D \rho_i}{Dt}+ \nabla\cdot{\bf J_i}=0.$$ 
 
-## Momentum
+### Momentum
 The law of conservation of momentum (Newton's second Law) for a system without body forces (like gravity) can be written
 $$\frac{\partial\rho {\bf v}}{\partial t}+\nabla\cdot\left( \rho {\bf v}\otimes{\bf v}-\sigma\right)=0.$$ Where $\sigma$ is the stress tensor.  Using continuity and incompressibility as assumptions we get $$\rho\frac{D{\bf v}}{Dt}=\nabla\cdot\sigma.$$
 
-## Energy 
+### Energy 
 Our final conservation expression is for energy.  Just like the equation for momentum and mass, we start with a continuity form, and assume a flux of internal energy ${\bf J_e}$, and distinguish between the total energy density $e_T$, the internal energy density $e$ and the kinetic energy density $e_k=e_T-e= \frac{1}{2}\rho v^2$ and write
 $$\frac{\partial e_T}{\partial t}+\nabla\cdot\left(e_T{\bf v}+{\bf J_e}\right)=0.$$ We can then use the momentum equation as well as the mass continuity equation (along with incompressibility) to arrive at $$\frac{D e}{D t}+\nabla\cdot{\bf J_e}=\nabla{\bf v}:\sigma.$$ 
 
-## First Law of Thermodynamics
+### First Law of Thermodynamics
 We now write down the laws of thermodynamics for the densities. 
 $$e=Ts-p+\sum\rho_i\mu_i,$$ where $p$ is the hydrostatic pressure, $$p=-\frac{1}{3}{\mathrm Tr}\sigma,$$  and $\mu_i$ and $T$ are defined as derivatives of $e$ through the expression
 $$de=Tds+\sum\mu_i d\rho_i+\frac{\partial e}{\partial\phi}d\phi.$$ Of course, given where we're headed, let's rewrite this as 
 $$ds=\frac{1}{T}de-\sum\frac{\mu_i}{T}d\rho_i+\frac{\partial s}{\partial \phi}d\phi.$$
 
-## Second Law
+### Second Law
 
 We have chosen the entropy to "extend" non-classically, as it is the star actor in the second law of thermodynamics, so we can write the entropy production (which must be positive) as
 $$S^{\mathrm prod}=\frac{dS}{dt}+\int {\bf J_s}\cdot{\bf dA}\ge0,$$ where ${\bf J_s}$ is the flux of entropy.  We can compute (for an incompressible system)
@@ -60,7 +60,7 @@ At this point we can insert the equations of motion we got from our conservation
 $$S^{\mathrm prod}=\int \left[-\sum\nabla\left(\frac{\mu_i}{T}\right)^{NC}\cdot{\bf J_i}+S_\phi\frac{D\phi}{Dt}+\nabla \frac{1}{T}\cdot{\bf J_e}+\frac{1}{T}Y:\nabla {\bf v}\right]dV,$$ and $${\bf J_s}=s^{NC}{\bf v} + \frac{1}{T}{\bf J_e}-\sum \left(\frac{\mu_i}{T}\right)^{NC}{\bf J_i}+\sum \alpha_i^2\frac{D\rho_i}{Dt}\nabla\rho_i+\epsilon^2\frac{D\phi}{Dt}\nabla\phi.$$ It is worth noting that this form for $J_s$ eliminates the explicit surface terms from the entropy production. We have also introduced the tensor $Y$ which is rather a complicated beast (it came from all those integrations by parts which we have skipped in this presentation), and has the form
 $$\frac{Y}{T}=\frac{\sigma}{T}+\sum \alpha_i^2\nabla\rho_i\otimes\nabla\rho_i+\epsilon^2\nabla\phi\otimes\nabla\phi+\left(\frac{p}{T}-\sum \alpha_i^2\rho_i\nabla^2\rho_i-\sum\frac{\alpha_i^2}{2}|\nabla\rho_i|^2-\frac{\epsilon^2}{2}|\nabla\phi|^2\right){\bf I},$$ where $\bf I$ is the identity tensor. 
 
-## Constitutive Equations and Evolution Equations 
+### Constitutive Equations and Evolution Equations 
 After all this work we can now find constitutive equations.  Inspection of the final expression for $S^{\mathrm prod}$, suggests a that we can guarantee it be positive definite (which is required from the second law) by assuming
 $$J_i= -M_i\nabla\left(\frac{\mu_i}{T}\right)^{NC},$$
 $$J_e=M_T\nabla\frac{1}{T},$$
@@ -73,7 +73,7 @@ $$\frac{\sigma}{T}=\frac{\eta}{T}\left(\frac{\partial v_k}{\partial x_l}+\frac{\
 $$\rho\frac{D{\bf v}}{Dt}=\nabla\cdot\sigma.$$
 
 
-## Further reduction of the problem
+### Further reduction of the problem
 We have presented the derivation of equations of evolution for an incompressible, two-phase, multicomponent system.  Most phase field treatments ignore the velocity terms, but for pedagogical purposes we have retained all of the terms that arise from flow (for an incompressible system). These terms should not just be tossed away without careful consideration of the system of interest! Nonetheless, now that we have taken care to show how these terms arise, and also, for careful readers, how to extend this approach to multiple phases and additional gradient corrections, we will proceed with some more simplifications for a less complex system.  For those who are interested in solid state systems that can creep, the work of Mishin, Warren, Sekerka, and Boettinger (2013) extends this framework.  Here we eliminate the ${\bf v}$ equations by fiat, assuming that only diffusion controls the evolution of the system, which is often reasonable in microgravity situations.  We can also go further, and consider an isothermal system. Then we have 
 $$\frac{\partial \rho_i}{\partial t}=\nabla\cdot M_i\nabla\left(-\frac{\partial s}{\partial \rho_i}-\alpha^2_i\nabla^2\rho_i\right),$$ $$\frac{\partial\phi}{\partial t}=M_\phi\left(\frac{\partial s}{\partial\phi}+\epsilon^2\nabla^2\phi\right).$$
 
@@ -90,6 +90,38 @@ $$\frac{\partial c}{\partial t}=\nabla\cdot M_i\nabla\left(\frac{\partial f}{\pa
 $$\frac{\partial\phi}{\partial t}=M_\phi\left(\epsilon^2\nabla^2\phi-\frac{\partial f}{\partial\phi}\right).$$
 
 ### State function
+We now need to specify $f(c,T,\phi)$.  Note that we have retained the $T$ dependence here, even though we are considering an isothermal system. Isothermal does not mean temperature independent! Additionally, in the expressions just above we "absorbed" $T$ into some of the coefficients.  These parameters can depend on $T$, but often the dependencies are unknown or should only be included if the phenomena under consideration demand such an inclusion. Following the treatment in the Annual Reviews of Materials Research (2001) by Boettinger, Warren, Beckerman and Karma we note that the free energy can be determined through a multi-step process where the two components are called $A$ and $B$ respectively:
+#### Step 1
+Start with the ordinary free energy of the pure components as liquid and solid phases, $f_L^A(T)$,$f_L^B(T)$,$f_S^A(T)$,$f_S^B(T)$. They are functions of temperature only.
+#### Step 2 Form a function, f A(Á; T), that represents both liquid and solid for pure A
+as
+f A(Á; T) D (1 ¡ p(Á)) f S
+A (T ) C p(Á) f L
+A (T ) C WAg(Á)
+D f S
+A
+C p(Á)
+£
+f L
+A (T ) ¡ f S
+A (T )
+¤
+C WAg(Á): 9.
+This function combines the free energies of the liquid and solid with the
+interpolating function p(Á) and adds an energy hump, WA, between them. A
+similar expression can be obtained for component B here and in all expressions
+below for a pure substance.
+3. Form the function, f (Á; c; T), that represents (for example) a regular
+Annu. Rev. Mater. Res. 2002.32:163-194. Downloaded from www.annualreviews.org
+Access provided by National Institute of Standards and Technology on 10/17/23. For personal use only.
+170 BOETTINGER ET AL.
+solution of A and B,
+f (Á; c; T) D (1 ¡ c) f A(Á; T) C cfB(Á; T)
+C R0T [(1 ¡ c)ln(1 ¡ c) C c ln c]
+Cc(1 ¡ c) fÄS [1 ¡ p(Á)] C ÄL p(Á)g; 10.
+where ÄL and ÄS are the regular solution parameters of the liquid and solid
+that again are combined with the interpolating function p(Á). The gas constant
+R0 and the regul
 
 ## Dimensional Analysis
 
