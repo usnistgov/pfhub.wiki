@@ -92,10 +92,10 @@ $$\frac{\partial\phi}{\partial t}=M_\phi\left(\epsilon^2\nabla^2\phi-\frac{\part
 ### State function
 We now need to specify $f(c,T,\phi)$.  Note that we have retained the $T$ dependence here, even though we are considering an isothermal system. Isothermal does not mean temperature independent! Additionally, in the expressions just above we "absorbed" $T$ into some of the coefficients.  These parameters can depend on $T$, but often the dependencies are unknown or should only be included if the phenomena under consideration demand such an inclusion. Following the treatment in the Annual Reviews of Materials Research (2001) by Boettinger, Warren, Beckerman and Karma (Annu. Rev. Mater. Res. 2002.32:163-194) we note that the free energy can be determined through a multi-step process where the two components are called $A$ and $B$ respectively:
 #### Step 1
-Start with the ordinary free energy of the pure components as liquid and solid phases, $f_L^A(T)$,$f_L^B(T)$,$f_S^A(T)$,$f_S^B(T)$. They are functions of temperature only.
+Start with the ordinary free energy of the pure components as liquid and solid phases, $f_L^A(T)$, $f_L^B(T)$, $f_S^A(T)$, $f_S^B(T)$. They are functions of temperature only.
 #### Step 2 
 Form a function that represents both liquid and solid for pure A $$f^A(\phi,T)=(1-p(\phi))F^A_S+p(\phi)F^A_L+W^Ag(\phi),$$
-This function combines the free energies of the liquid and solid with the interpolating function $p(\phi)$ and adds an energy hump, W^A, between them. A similar expression can be obtained for component B.
+This function combines the free energies of the liquid and solid with the interpolating function $p(\phi)$ and adds an energy hump, W^A, between them. A similar expression can be obtained for component B. Note that $p(0)=0,$, $p(1)=1$ and $p'=0$ when $\phi=0$ or $\phi=1$.
 #### Step 3
 Form the function, $f(\phi,c,T)$,e that represents (for example) a regular solution of A and B,
 $$f(\phi,c,T)=(1-c)f^A(\phi)+cf^B(\phi) +RT((1-c)\ln(1-c)+c\ln c)+c(1-c)\left[\Omega_S(1-p(\phi))+\Omega_L p(\phi)\right],$$
