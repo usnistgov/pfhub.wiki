@@ -89,7 +89,7 @@ Additionally, we will now only consider only a two component systems, so we only
 $$\frac{\partial c}{\partial t}=\nabla\cdot M_i\nabla\left(\frac{\partial f}{\partial c}-\alpha^2\nabla^2c\right)$$
 $$\frac{\partial\phi}{\partial t}=M_\phi\left(\epsilon^2\nabla^2\phi-\frac{\partial f}{\partial\phi}\right).$$
 
-###State function
+### State function
 
 ## Dimensional Analysis
 
