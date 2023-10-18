@@ -85,7 +85,7 @@ Now that we have specified that we wish to consider, a diffusion-controlled mult
 $$\frac{\partial \rho_i}{\partial t}=\nabla\cdot M_i\nabla\left(\frac{1}{T}\frac{\partial f}{\partial \rho_i}-\alpha^2_i\nabla^2\rho_i\right)$$
 $$\frac{\partial\phi}{\partial t}=M_\phi\left(-\frac{1}{T}\frac{\partial f}{\partial\phi}+\epsilon^2\nabla^2\phi\right).$$
 
-Additionally, we will now only consider only a two component systems, so we only have species $\rho_1$ and $\rho_2$. Note that the total density $\rho=\rho_1+\rho_2$ is a constant (for an incompressible system).   We could formulate the problem in terms of these variables or we can move to a concentration $c_1=\rho_1/(\rho_1+\rho_2)$.  Clearly $c_1+c_2=1$, so we only have one independent variable. In this case we can pick $c_1$ or $c_2$ as the independent variable and label it $c$.  As the reader can see, these types of exercises are highly non-trivial, require substantial care, and need to be done with rigor to understand the host of approximations and assumptions that can be made (at a minimum here we have ignored elasticity, different molar volumes for the species, and other issues are external fields, and there will be more to come!). We move to a concentraion picture and redefine the mobilities, $\alpha$ and $\epsilon$ in such a way that the following expressions hold:
+Additionally, we will now only consider only a two component systems, so we only have species $\rho_1$ and $\rho_2$. Note that the total density $\rho=\rho_1+\rho_2$ is a constant (for an incompressible system).   We could formulate the problem in terms of these variables or we can move to a concentration $c_1=\rho_1/(\rho_1+\rho_2)$.  Clearly $c_1+c_2=1$, so we only have one independent variable. In this case we can pick $c_1$ or $c_2$ as the independent variable and label it $c$.  As the reader can see, these types of exercises are highly non-trivial, require substantial care, and need to be done with rigor to understand the host of approximations and assumptions that can be made (at a minimum here we have ignored elasticity, different molar volumes for the species, and other issues are external fields, and there will be more to come!). We move to a concentraion picture and redefine the mobilities, $\alpha$, and $\epsilon$ in such a way that the following expressions hold:
 $$\frac{\partial c}{\partial t}=\nabla\cdot M_i\nabla\left(\frac{\partial f}{\partial c}-\alpha^2\nabla^2c\right)$$
 $$\frac{\partial\phi}{\partial t}=M_\phi\left(\epsilon^2\nabla^2\phi-\frac{\partial f}{\partial\phi}\right).$$
 
@@ -97,11 +97,11 @@ Start with the ordinary free energy of the pure components as liquid and solid p
 Form a function that represents both liquid and solid for pure A $$f^A(\phi,T)=(1-p(\phi))F^A_S+p(\phi)F^A_L+W^Ag(\phi),$$
 This function combines the free energies of the liquid and solid with the interpolating function $p(\phi)$ and adds an energy hump, $W^Ag(\phi)$, between them. A similar expression can be obtained for component B. Note that $g(\phi)$ has minima at $\phi=0$ and $\phi=1$ with a maximum at $\phi=0.5$ while $p(0)=0$, $p(1)=1$ and $p'=0$ when $\phi=0$ or $\phi=1$.
 #### Step 3
-Form the function, $f(\phi,c,T)$,e that represents (for example) a regular solution of A and B,
+Form the function, $f(\phi,c,T)$, that represents (for example) a regular solution of A and B,
 $$f(\phi,c,T)=(1-c)f^A(\phi)+cf^B(\phi) +RT((1-c)\ln(1-c)+c\ln c)+c(1-c)\left[\Omega_S(1-p(\phi))+\Omega_L p(\phi)\right],$$
-where ÄL and ÄS are the regular solution parameters of the liquid and solid
-that again are combined with the interpolating function p(Á). The gas constant
-R0 and the regul
+where $\Omega_L$ and $\Omega_S$ are the regular solution parameters of the liquid and solid that again are combined with the interpolating function p(Á). The gas constant R needs to be chosen with the correct normalization so that RT has units of energy per unit volume. 
+
+With this specific choice of a regular solution free energy we at last have fully specified a system and its evolution!  
 
 ## Dimensional Analysis
 
