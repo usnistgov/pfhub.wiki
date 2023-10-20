@@ -90,29 +90,24 @@ $$\frac{\partial c}{\partial t}=\nabla\cdot M_i\nabla\left(\frac{\partial f}{\pa
 $$\frac{\partial\phi}{\partial t}=M_\phi\left(\epsilon^2\nabla^2\phi-\frac{\partial f}{\partial\phi}\right).$$
 
 ### State function
-We now need to specify $f(c,T,\phi)$.  Note that we have retained the $T$ dependence here, even though we are considering an isothermal system. Isothermal does not mean temperature independent! Additionally, in the expressions just above we "absorbed" $T$ into some of the coefficients.  These parameters can depend on $T$, but often the dependencies are unknown or should only be included if the phenomena under consideration demand such an inclusion. Following the treatment in the Annual Reviews of Materials Research (2001) by Boettinger, Warren, Beckerman and Karma (Annu. Rev. Mater. Res. 2002.32:163-194) we note that the free energy can be determined through a multi-step process where the two components are called $A$ and $B$ respectively:
+We now need to specify $f(c,T,\phi)$.  Note that we have retained the $T$ dependence here, even though we are considering an isothermal system. Isothermal does not mean temperature independent! Additionally, in the expressions just above we "absorbed" $T$ into some of the coefficients.  These parameters can depend on $T$, but often the dependencies are unknown or should only be included if the phenomena under consideration demand such an inclusion. In the interest of pedagogy, we recapitulate one approach to modeling a liquid-solid binary alloy, although the details are less important that understanding that a specific choice of state function has to come from {\sl somewhere}. Following the treatment in the Annual Reviews of Materials Research (2001) by Boettinger, Warren, Beckerman and Karma (Annu. Rev. Mater. Res. 2002.32:163-194) we note that the free energy can be determined through a multi-step process where the two components are called $A$ and $B$ respectively:
 #### Step 1
 Start with the ordinary free energy of the pure components as liquid and solid phases, $f_L^A(T)$, $f_L^B(T)$, $f_S^A(T)$, $f_S^B(T)$. They are functions of temperature only.
 #### Step 2 
-Form a function that represents both liquid and solid for pure A $$f^A(\phi,T)=(1-p(\phi))F^A_S+p(\phi)F^A_L+W^Ag(\phi),$$
-This function combines the free energies of the liquid and solid with the interpolating function $p(\phi)$ and adds an energy hump, $W^Ag(\phi)$, between them. A similar expression can be obtained for component B. Note that $g(\phi)$ has minima at $\phi=0$ and $\phi=1$ with a maximum at $\phi=0.5$ while $p(0)=0$, $p(1)=1$ and $p'=0$ when $\phi=0$ or $\phi=1$.  A popular choice for these functions is $p(\phi)=\phi^3(10-15\phi+6\phi^2)$ and $g(\phi)=\\phi^2(1-\phi)^2$.
+Form a function that represents both liquid and solid for pure A $$f^A(\phi,T)=(1-p(\phi))f^A_S+p(\phi)d^A_L+W^Ag(\phi),$$
+This function combines the free energies of the liquid and solid with the interpolating function $p(\phi)$ and adds an energy hump, $W^Ag(\phi)$, between them. A similar expression can be obtained for component B. Note that $g(\phi)$ has minima at $\phi=0$ and $\phi=1$ with a maximum at $\phi=0.5$ while $p(0)=0$, $p(1)=1$ and $p'=0$ when $\phi=0$ or $\phi=1$.  A popular choice for these functions is $p(\phi)=\phi^3(10-15\phi+6\phi^2)$ and $g(\phi)=\\phi^2(1-\phi)^2$.  Note also the $\partial p/\partial\phi=30g(\phi)$ by construction.
 #### Step 3
 Form the function, $f(\phi,c,T)$, that represents (for example) a regular solution of A and B,
 $$f(\phi,c,T)=(1-c)f^A(\phi)+cf^B(\phi) +RT((1-c)\ln(1-c)+c\ln c)+c(1-c)\left[\Omega_S(1-p(\phi))+\Omega_L p(\phi)\right],$$
 where $\Omega_L$ and $\Omega_S$ are the regular solution parameters of the liquid and solid that again are combined with the interpolating function $p(\phi)$. The gas constant R needs to be chosen with the correct normalization so that RT has units of energy per unit volume. 
 
+
 With this specific choice of a regular solution free energy we at last have fully specified a system and its evolution!  
 
 ## Dimensional Analysis
-
+Regardless of the explicit functional choices. 
 
 ## Clearly define and pose your physical problem before solving 
-Once one has decided on the thermodynamic picture. It is best to get a bit more specific in posing your physical problem.  Now lets say we want to consider a binary solution where there are just two phases (say liquid and solid).  We could have considered three components $n_1, n_2, n_3$, or five phases $\phi_1 ...\phi_5$, but again, lets keep it simple.  For a binary we have $n_1$ and $n_2$.  We could formulate the problem in terms of these variable or we can move to concentrations by assuming a fixed molar volume for all of the components ($v_m=V/N$). In that case, we have that $n_1+n_2=N/V=1/v_m$, and then $c_1+c_2=1$, where $c_1=n_1*v_m$.  In this case we can pick $c_1$ or $c_2$ as the independent variable and label it $c$.  As the reader can see, these types of exercises are highly non-trivial, require substantial care, and need to be done with rigor to understand the host of approximations and assumptions that can be made (at a minimum here we have ignored elasticity, different molar volumes for the species, and other issues are external fields, and there will be more to come!). 
-
-We're now in a position to write down something that looks like a phase field model.  We have a variable $c$ and for two phases we only need a single phase field variable $\phi$ that, in the usual tradition takes on the value $\phi=1$ in the solid, and $\phi=0$ in the liquid. $$w=w(c,\phi,\nabla c,\nabla \phi)$$, and we can go one step further and write $$w=e(s,c,\phi) +\frac{\epsilon^2}{2}\left|\nabla c\right|^2+\frac{\alpha^2}{2}\left|\nabla \phi\right|^2.$$
-
-We have now made a few more _major_ assumptions.  We have postulated that the energy density can be written as a ''bulk'' piece that interpolates between two phases $\left(e(c,\phi)\right)$ and a pair of gradient terms that have an energy cost for creating interfaces.  We could have made other assumptions, especially around the form of the gradient terms form, were we could have introduced anisotropy into the picture by making the cost of interfaces different in different directions. We choose to not do that here.  We now are almost ready to write down our equations of evolution!
-
 
  
   * Complete dimensional analysis and understanding relevant scales; state the reference frame
