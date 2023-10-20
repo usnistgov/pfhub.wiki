@@ -106,11 +106,17 @@ With this specific choice of a regular solution free energy we at last have full
 
 
 ## Clearly define and pose your physical problem before solving 
-Regardless of the explicit functional choices for the state function, the most important point made above is that the phase field method requires an explicit choice for this function.  Once we have selected it, the equations derived above detail the evolution of the phase, composition, temperature, etc.  Here we chose only to consider phase and composition. Having fully specified the state function, the next question is really about practical issues around a specific simulation. What are the boundary conditions? What are the relevant length scales.  Here is a list of issues:
+Regardless of the explicit functional choices for the state function, the most important point made above is that the phase field method requires an explicit choice for this function.  Once we have selected it, the equations derived above detail the evolution of the phase, composition, temperature, etc.  Here we chose only to consider phase and composition, with temperature as a parameter. Having fully specified the state function, the next question is really about practical issues around a specific simulation. What are the boundary conditions? What are the relevant length scales.  Here is a list of issues:
 
-  * Complete dimensional analysis and understanding relevant scales; state the reference frame
+### Complete dimensional analysis and understanding relevant scales; state the reference frame
+There are any number of dimensionless parameters that can be found in these models.  Understanding their relative role is beyond the scope of this best practice guide, but constructing these numbers is straightforward and essential. Usually before attempting to solve the equations, it is useful to "scale" the equations, thereby reducing the total number of parameter in the problem.  In general we can always rescale space and time to eliminate two parameters.  For example, a natural unit for length $\ell$ might be defined in terms of a scale of the free energy over a temperature $\lambda=\bar f/T$
+$$\ell^2=\frac{\epsilon^2}{\lambda},$
+Using this definition of $\ell$ we can then get a time scale $\tau$ as
+$$\tau=\frac{\ell^2}{M_\phi\epsilon^2}.$$
 
-  * Plot your free energy before implementing it
+### Plot your state functions before implementing them in code
+While we derived a specific choice of the free energy above, regardless of where you got the free energy (or other state function) it is wise to plot the function, as this will give you a quick check that your state function is well posed, has minima where you expect them to be. 
+
   * Consider the impact of interpolation functions, barrier functions, etc.
   * Consider every boundary term and make sure you aren’t eliminating important terms. Check the fluxes (add benchmark problem or discussion to Poisson problem?)
   * (Show examples on PFHub, possibly benchmark problems?)
