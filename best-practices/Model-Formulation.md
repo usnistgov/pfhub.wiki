@@ -90,11 +90,11 @@ $$\frac{\partial c}{\partial t}=\nabla\cdot M_i\nabla\left(\frac{\partial f}{\pa
 $$\frac{\partial\phi}{\partial t}=M_\phi\left(\epsilon^2\nabla^2\phi-\frac{\partial f}{\partial\phi}\right).$$
 
 ### State function
-We now need to specify $f(c,T,\phi)$.  Note that we have retained the $T$ dependence here, even though we are considering an isothermal system. Isothermal does not mean temperature independent! Additionally, in the expressions just above we "absorbed" $T$ into some of the coefficients.  These parameters can depend on $T$, but often the dependencies are unknown or should only be included if the phenomena under consideration demand such an inclusion. In the interest of pedagogy, we recapitulate one approach to modeling a liquid-solid binary alloy, although the details are less important that understanding that a specific choice of state function has to come from {\sl somewhere}. Following the treatment in the Annual Reviews of Materials Research (2001) by Boettinger, Warren, Beckerman and Karma (Annu. Rev. Mater. Res. 2002.32:163-194) we note that the free energy can be determined through a multi-step process where the two components are called $A$ and $B$ respectively:
+We now need to specify $f(c,T,\phi)$.  Note that we have retained the $T$ dependence here, even though we are considering an isothermal system. Isothermal does not mean temperature independent! Additionally, in the expressions just above we "absorbed" $T$ into some of the coefficients.  These parameters can depend on $T$, but often the dependencies are unknown or should only be included if the phenomena under consideration demand such an inclusion. In the interest of pedagogy, we recapitulate one approach to modeling a liquid-solid binary alloy, although the details are less important that understanding that a specific choice of state function has to come from _somewhere_. Following the treatment in the Annual Reviews of Materials Research (2001) by Boettinger, Warren, Beckerman and Karma (Annu. Rev. Mater. Res. 2002.32:163-194) we note that the free energy can be determined through a multi-step process where the two components are called $A$ and $B$ respectively:
 #### Step 1
 Start with the ordinary free energy of the pure components as liquid and solid phases, $f_L^A(T)$, $f_L^B(T)$, $f_S^A(T)$, $f_S^B(T)$. They are functions of temperature only.
 #### Step 2 
-Form a function that represents both liquid and solid for pure A $$f^A(\phi,T)=(1-p(\phi))f^A_S+p(\phi)d^A_L+W^Ag(\phi),$$
+Form a function that represents both liquid and solid for pure A $$f^A(\phi,T)=(1-p(\phi))f^A_S+p(\phi)f^A_L+W^Ag(\phi),$$
 This function combines the free energies of the liquid and solid with the interpolating function $p(\phi)$ and adds an energy hump, $W^Ag(\phi)$, between them. A similar expression can be obtained for component B. Note that $g(\phi)$ has minima at $\phi=0$ and $\phi=1$ with a maximum at $\phi=0.5$ while $p(0)=0$, $p(1)=1$ and $p'=0$ when $\phi=0$ or $\phi=1$.  A popular choice for these functions is $p(\phi)=\phi^3(10-15\phi+6\phi^2)$ and $g(\phi)=\\phi^2(1-\phi)^2$.  Note also the $\partial p/\partial\phi=30g(\phi)$ by construction.
 #### Step 3
 Form the function, $f(\phi,c,T)$, that represents (for example) a regular solution of A and B,
@@ -104,18 +104,18 @@ where $\Omega_L$ and $\Omega_S$ are the regular solution parameters of the liqui
 
 With this specific choice of a regular solution free energy we at last have fully specified a system and its evolution!  
 
-## Dimensional Analysis
-Regardless of the explicit functional choices. 
 
 ## Clearly define and pose your physical problem before solving 
+Regardless of the explicit functional choices for the state function, the most important point made above is that the phase field method requires an explicit choice for this function.  Once we have selected it, the equations derived above detail the evolution of the phase, composition, temperature, etc.  Here we chose only to consider phase and composition. Having fully specified the state function, the next question is really about practical issues around a specific simulation. What are the boundary conditions? What are the relevant length scales.  Here is a list of issues:
 
- 
   * Complete dimensional analysis and understanding relevant scales; state the reference frame
+
   * Plot your free energy before implementing it
   * Consider the impact of interpolation functions, barrier functions, etc.
   * Consider every boundary term and make sure you aren’t eliminating important terms. Check the fluxes (add benchmark problem or discussion to Poisson problem?)
   * (Show examples on PFHub, possibly benchmark problems?)
 * Be mindful of your assumptions and approximations
+
 Having clearly defined the mathematical framework underlying the problem, it becomes important, prior to progressing further, to contemplate and thoroughly grasp the various assumptions and approximations inherent within the formulation. Often, the exacting mathematical underpinnings from which the model has arisen may have presented challenges of being intractable in their complexity, or alternatively, they might have been of an impractical nature or even lacking contact with empirical observations.
 
 The considerations surrounding assumptions and approximations are distributed throughout various places throughout the model's formulation. Foremost, are the descriptors of thermodynamic energy density, which provide the basis for our understanding of energy relationships, as well as the delineations of boundary conditions and the specifications of initial conditions. Notably, the latter two warrant attention since, in the absence of these conditions, the partial differential equations that determine the temporal evolution of our problem could only hypothetically yield an infinite set of solutions.
