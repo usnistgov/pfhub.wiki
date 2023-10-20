@@ -113,13 +113,18 @@ There are any number of dimensionless parameters that can be found in these mode
 $$\ell^2=\frac{\epsilon^2}{\lambda},$$
 Using this definition of $\ell$ we can then get a time scale $\tau$ as
 $$\tau=\frac{1}{M_\phi\lambda}.$$
+Using these units will eliminate two parameters that need to explored when seeking solutions. 
 
 ### Plot your state functions before implementing them in code
 While we derived a specific choice of the free energy above, regardless of where you got the free energy (or other state function) it is wise to plot the function, as this will give you a quick check that your state function is well posed, has minima where you expect them to be. 
 
-  * Consider the impact of interpolation functions, barrier functions, etc.
-  * Consider every boundary term and make sure you aren’t eliminating important terms. Check the fluxes (add benchmark problem or discussion to Poisson problem?)
-  * (Show examples on PFHub, possibly benchmark problems?)
+### Consider the impact of interpolation functions, barrier functions, etc.
+We chose specific forms for our interpolation function $p$ and the barrier function $g$.  These were not arbitrary choices, but nonetheless, they are hardly the only choices we could have made, just relatively popular.  All such choices can result in simulation regions where "surprises" can occur, often due to insufficient spatiotemporal resolution. 
+
+### Consider every boundary term and make sure you aren’t eliminating important terms. Check the fluxes
+When implementing the boundary conditions, extreme care must be taken.  One cannot just "zero-out" boundary terms, as this make break some requirement about mass conservation or other physical constraint. 
+
+* (Show examples on PFHub, possibly benchmark problems?)
 * Be mindful of your assumptions and approximations
 
 Having clearly defined the mathematical framework underlying the problem, it becomes important, prior to progressing further, to contemplate and thoroughly grasp the various assumptions and approximations inherent within the formulation. Often, the exacting mathematical underpinnings from which the model has arisen may have presented challenges of being intractable in their complexity, or alternatively, they might have been of an impractical nature or even lacking contact with empirical observations.
