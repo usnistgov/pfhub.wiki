@@ -110,9 +110,9 @@ Regardless of the explicit functional choices for the state function, the most i
 
 ### Complete dimensional analysis and understanding relevant scales; state the reference frame
 There are any number of dimensionless parameters that can be found in these models.  Understanding their relative role is beyond the scope of this best practice guide, but constructing these numbers is straightforward and essential. Usually before attempting to solve the equations, it is useful to "scale" the equations, thereby reducing the total number of parameter in the problem.  In general we can always rescale space and time to eliminate two parameters.  For example, a natural unit for length $\ell$ might be defined in terms of a scale of the free energy over a temperature $\lambda=\bar f/T$
-$$\ell^2=\frac{\epsilon^2}{\lambda},$
+$$\ell^2=\frac{\epsilon^2}{\lambda},$$
 Using this definition of $\ell$ we can then get a time scale $\tau$ as
-$$\tau=\frac{\ell^2}{M_\phi\epsilon^2}.$$
+$$\tau=\frac{1}{M_\phi\lambda}.$$
 
 ### Plot your state functions before implementing them in code
 While we derived a specific choice of the free energy above, regardless of where you got the free energy (or other state function) it is wise to plot the function, as this will give you a quick check that your state function is well posed, has minima where you expect them to be. 
