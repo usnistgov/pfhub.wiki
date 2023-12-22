@@ -1,8 +1,5 @@
 Larry Aagesen, David Montiel, Sourabh Kadambi, Sudipta Biswas
 
-* Check domain size and dimension issues
-    * Don’t assume 1D, 2D, and 3D results will be the same
-
 # Spatial Dimension
 
 In setting up a phase-field simulation, it is important to understand the role of spatial dimensions in the physics governing the problem, and how that might impact the simulation results and its interpretation. This is particularly important if simulations are being performed in reduced dimensions compared to the actual dimension of the problem, which is a common practice employed to reduce the computational costs.
@@ -70,7 +67,7 @@ For codes that use explicit time integration, there is a maximum value of the ti
 
 <img width="650" alt="stability_limit" src="https://user-images.githubusercontent.com/16142451/197867610-c7344bee-90e8-4a35-a989-bab3597bc621.png">
 
-Codes that use implicit time stepping schemes may have fewer restrictions with respect to stability as time step size is increased, depending on the problem. However, discretization error still occurs in implicit schemes and increases with the size of the time step taken. Therefore, a convergence study should be carried out to ensure that the size of the time step does not affect the simulation results. As an example, we can again consider [Benchmark Problem 1](https://pages.nist.gov/pfhub/benchmarks/benchmark1.ipynb/) from the Phase-Field Community Hub. [Problem 1b](https://pages.nist.gov/pfhub/benchmarks/benchmark1.ipynb/#(b)-Square-no-flux) was solved with the phase-field module from the MOOSE framework using $N_x = N_y = 160$. The results are shown below. The microstructure at t = 1000 remains the same for $\Delta t = 0.1$, $\Delta t = 0.25$, and $\Delta t = 0.5$. Some differences in the microstructure are observed at $\Delta t = 1$, and further differences become apparent at $\Delta t = 4$. In practice, it is recommended to start with a given time step and gradually decrease it until no changes are apparent with further decreases in time step size.
+Codes that use implicit time stepping schemes may have fewer restrictions with respect to stability as time step size is increased, depending on the problem. However, discretization error still occurs in implicit schemes and increases with the size of the time step taken. Therefore, a convergence study should be carried out to ensure that the size of the time step does not affect the simulation results. As an example, we can again consider [Benchmark Problem 1](https://pages.nist.gov/pfhub/benchmarks/benchmark1.ipynb/) from the Phase-Field Community Hub. [Problem 1b](https://pages.nist.gov/pfhub/benchmarks/benchmark1.ipynb/#(b)-Square-no-flux) was solved with the phase-field module from the MOOSE framework using $N_x = N_y = 160$. The results are shown below. The microstructure at $t = 1000$ remains the same for $\Delta t = 0.1$, $\Delta t = 0.25$, and $\Delta t = 0.5$. Some differences in the microstructure are observed at $\Delta t = 1$, and further differences become apparent at $\Delta t = 4$. In practice, it is recommended to start with a given time step and gradually decrease it until no changes are apparent with further decreases in time step size.
 
 ![Screen Shot 2022-10-24 at 9 43 26 PM](https://user-images.githubusercontent.com/3810555/197662555-124119a2-0bad-4bd4-a4c9-e5f684adad26.png)
 
