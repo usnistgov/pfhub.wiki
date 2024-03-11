@@ -1,4 +1,11 @@
-Larry Aagesen, David Montiel, Sourabh Kadambi, Sudipta Biswas
+#### Larry Aagesen, David Montiel, Sourabh Kadambi, Sudipta Biswas
+
+# Overview
+
+[Spatial Dimension](#spatial_dimension)
+
+[How long to run](#how_long_to_run)
+
 
 # Spatial Dimension
 
@@ -96,7 +103,7 @@ This highlights the slight differences between the dendrite shapes, especially t
 
 These effects are also influenced by the discretization of the mesh. Therefore, it is important to check the effect of orientation by misaligning the grids. 
 
-# How long to run my simulation?
+# How long to run
 
 The amount of time the simulation should be run depends on the science or engineering question to be answered, and on the system being studied. For many classic phase-field problems such as grain growth and coarsening, a characteristic feature size of the system increases with time, and the progress of microstructural evolution slows as the characteristic feature size increases. For example, in grain growth, at long times the mean grain diameter $D$ increases with time as $D \propto t^{1/2}$. Another example is coarsening of spherical particles in a matrix; for sufficiently low volume fraction of particles in a matrix where solute is transported by diffusion, the mean particle radius $R$ increases with time as $R \propto t^{1/3}$.
 
