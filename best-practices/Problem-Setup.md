@@ -89,9 +89,6 @@ Adaptive time stepping can be useful to increase the time step size during time 
 ![Screen Shot 2022-10-24 at 10 17 37 PM](https://user-images.githubusercontent.com/3810555/197666881-21d25d59-1781-4a52-9505-d02735d4a5b4.png)
 
 
-* Assume your results are wrong until you prove to yourself they are right
-    * Test rotations, translations, etc.; Purposely misalign problem with the mesh and see impact of result
-
 # Impact of Orientation
 
 Oftentimes, the results of the phase field simulations are sensitive to the orientation and alignment of the key microstructural features with the mesh/grid points. To demonstrate this we pick a simple solidification problem with dendritic structure formation. In this case, we utilize the solidification example from the MOOSE-based phase field module. This example problem can quickly demonstrate dendritic structure formation including the formation of secondary dendritic arms in a computationally cost-effective manner. Here, we use 4-fold symmetry of the structure and vary the reference angles to misorient the dendritic arms with respect to the mesh. Dendritic structures corresponding to 0 and 45 degree reference angle is presented below: 
