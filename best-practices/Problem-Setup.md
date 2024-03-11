@@ -2,9 +2,17 @@
 
 # Overview
 
-[Spatial Dimension](#spatial_dimension)
+After the phase-field model formulation is developed, implemented in code, and verified, it can be set up to solve the scientific/engineering problem of interest. The purpose of this page is to give guidance on some of the important considerations when setting up your code to solve your specific problem, organized in the following sections:
 
-[How long to run](#how_long_to_run)
+[Spatial Dimension (1D vs. 2D vs. 3D)](#spatial-dimension)
+
+[Boundary conditions](#boundary-conditions)
+
+[Convergence](#convergence-studies)
+
+[Impact of orientation](#impact-of-orientation)
+
+[Kinetics and how long to run](#kinetics-and-how-long-to-run)
 
 
 # Spatial Dimension
@@ -103,7 +111,7 @@ This highlights the slight differences between the dendrite shapes, especially t
 
 These effects are also influenced by the discretization of the mesh. Therefore, it is important to check the effect of orientation by misaligning the grids. 
 
-# How long to run
+# Kinetics and how long to run
 
 The amount of time the simulation should be run depends on the science or engineering question to be answered, and on the system being studied. For many classic phase-field problems such as grain growth and coarsening, a characteristic feature size of the system increases with time, and the progress of microstructural evolution slows as the characteristic feature size increases. For example, in grain growth, at long times the mean grain diameter $D$ increases with time as $D \propto t^{1/2}$. Another example is coarsening of spherical particles in a matrix; for sufficiently low volume fraction of particles in a matrix where solute is transported by diffusion, the mean particle radius $R$ increases with time as $R \propto t^{1/3}$.
 
