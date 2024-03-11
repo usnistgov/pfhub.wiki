@@ -1,4 +1,4 @@
-Larry Aagesen, David Montiel, Sourabh Kadambi, Sudipta Biswas
+Larry Aagesen ([@laagesen](https://github.com/laagesen)), David Montiel, Sourabh Kadambi, Sudipta Biswas
 
 After the phase-field model formulation is developed, implemented in code, and verified, it can be set up to solve the scientific/engineering problem of interest. The purpose of this page is to give guidance on some of the important considerations when setting up your code to solve your specific problem, organized in the following sections:
 
