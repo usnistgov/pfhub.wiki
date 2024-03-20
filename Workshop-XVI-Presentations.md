@@ -37,8 +37,8 @@ thermodynamic driving forces, Jean-Luc Lattebert, Oak Ridge National Laboratory
 
 ## 2024-03-21
 
-- 8:30 am    Breakfast
-- 9:00 am    Recommended Practices Guide, Jon Guyer, NIST
-- 11:00 am   Discussion: Next Steps
-- 12:00 pm   Adjourn & Lunch to-go
+- 8:30 am,    Breakfast
+- 9:00 am,    Recommended Practices Guide, Jon Guyer, NIST
+- 11:00 am,   Discussion: Next Steps
+- 12:00 pm,   Adjourn & Lunch to-go
 
