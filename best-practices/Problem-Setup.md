@@ -112,7 +112,7 @@ This highlights the slight differences between the dendrite shapes, especially t
 
 <img width="500" alt="Screen Shot 2022-10-25 at 1 03 55 PM" src="https://user-images.githubusercontent.com/9493686/197870821-940d7ffa-65dc-4a22-ba4c-cc7ec349c7a1.png">
 
-These effects are also influenced by the discretization of the mesh. Therefore, it is important to check the effect of orientation by misaligning the grids. 
+Thus, it is important to evaluate the effect of orientation on the results by misaligning the grids. Furthermore, these effects are influenced by the discretization of the mesh. Hence, it is important to ensure that the mesh is refined enough to properly resolve the interfaces (if necessary, run a mesh convergence study). For more information about strategies to simulate multiple dendrites with varying orientation, please refer to the following works by Biswas et al. [[1]](#1), Warren et al. [3], Dorr et al. [4], and Pusztai et al. [5].  
 
 # Kinetics and how long to run
 
@@ -120,4 +120,6 @@ The amount of time the simulation should be run depends on the science or engine
 
 It is also useful to be aware that the system may reach a metastable or stable equilibrium state with respect to system energy, in which case no further microstructural evolution will occur for increasing simulation time. In the grain growth example, if the system evolves to a single grain, stable equilbrium has been reached. If the system evolves to a two-grain configuration with a flat grain boundary between the grains, it has reached a metastable equilibrium; the system could still lower it energy by removing the grain boundary, but in that configuration, there is no kinetic driving force to remove it from the metastable state. To monitor for such possibilities, it is useful for the simulation to periodically output the total free energy of the system; a stable or metastable equilibrium state is indicated by a constant free energy with respect to time.
 
-
+## References
+<a id="1">[1]</a> 
+Biswas et al., Solidification and grain formation in alloys: a 2D application of the grand-potential-based phase-field approach, Modelling and Simulation in Materials Science and Engineering, Volume 30, Number 2, 025013 (2022). https://doi.org/10.1088/1361-651X/ac46dc
