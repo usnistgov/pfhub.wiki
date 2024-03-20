@@ -92,6 +92,8 @@ gather feedback on the existing problems.
   [agenda](./Workshop-XV-Presentations#agenda),
   [presentations](./Workshop-XV-Presentations#presentation-links)
 
+- [Workshop XVI](./Workshop-XVI-Presentations#agenda); Mar 19-21, 2024;
+
 ### Phase Field Benchmark / PFHub publications
 
 The main task of the phase field working group is to generate phase
