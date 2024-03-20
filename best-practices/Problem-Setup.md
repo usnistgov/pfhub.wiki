@@ -112,7 +112,7 @@ This highlights the slight differences between the dendrite shapes, especially t
 
 <img width="500" alt="Screen Shot 2022-10-25 at 1 03 55 PM" src="https://user-images.githubusercontent.com/9493686/197870821-940d7ffa-65dc-4a22-ba4c-cc7ec349c7a1.png">
 
-Thus, it is important to evaluate the effect of orientation on the results by misaligning the grids. Furthermore, these effects are influenced by the discretization of the mesh. Hence, it is important to ensure that the mesh is refined enough to properly resolve the interfaces (if necessary, run a mesh convergence study). For more information about strategies to simulate multiple dendrites with varying orientation, please refer to the following works by Biswas et al. [[1]](#1), Warren et al. [3], Dorr et al. [4], and Pusztai et al. [5].  
+Thus, it is important to evaluate the effect of orientation on the results by misaligning the grids. Furthermore, these effects are influenced by the discretization of the mesh. Hence, it is important to ensure that the mesh is refined enough to properly resolve the interfaces (if necessary, run a mesh convergence study). For more information about strategies to simulate multiple dendrites with varying orientation, please refer to the following examples by Biswas et al. [[1]](#1), Warren et al. [[2]](#2), Dorr et al. [4], and Pusztai et al. [5].  
 
 # Kinetics and how long to run
 
@@ -122,4 +122,7 @@ It is also useful to be aware that the system may reach a metastable or stable e
 
 ## References
 <a id="1">[1]</a> 
-Biswas et al., Solidification and grain formation in alloys: a 2D application of the grand-potential-based phase-field approach, Modelling and Simulation in Materials Science and Engineering, Volume 30, Number 2, 025013 (2022). https://doi.org/10.1088/1361-651X/ac46dc
+Biswas et al., “Solidification and grain formation in alloys: a 2D application of the grand-potential-based phase-field approach”, Modelling and Simulation in Materials Science and Engineering, 30 (2022) 025013. https://doi.org/10.1088/1361-651X/ac46dc
+
+<a id="2">[2]</a> 
+Warren et al., “Extending phase field models of solidification to polycrystalline materials”, Acta Materialia 51 (2003) 6035–6058. https://doi.org/10.1016/S1359-6454(03)00388-4
