@@ -5,7 +5,7 @@ Nana Ofori-Opuku, Jim Warren, Pierre-Clement Simon
   * Take the time to understand the derivations from the literature.
   * Consider good examples from the literature (Can we list these on PFHub?)
 ## General Considerations on the formulation of phase field models
-Phase field models are, quite generally,  extensions of classical non-equilibrium thermodynamics. There are quite a few treatments of this in the literature.  Here we will follow formulations similar to those developed by Sekerka and Bi in "Interfaces for the Twenty-First Century." In that spirit, we will start with a very general formulation, including hydrodynamics, and then simplify the problem.  For those interested in starting with a simple model, you can skip over much of the initial formulation and jump to the section on the further reduction of the problem. 
+Phase field models are, quite generally,  extensions of classical non-equilibrium thermodynamics. There are quite a few treatments of this in the literature.  Here we will follow formulations similar to those developed by Sekerka and Bi in "Interfaces for the Twenty-First Century."<sup>[1](#fn1)</sup> In that spirit, we will start with a very general formulation, including hydrodynamics, and then simplify the problem.  For those interested in starting with a simple model, you can skip over much of the initial formulation and jump to the section on the further reduction of the problem. 
 
 In thermodynamics one usually starts from consideration of the internal energy $E$, where $E=E(S,M_i,V)$, and $S$ is the entropy, $V$ is the volume and $M_i$ is the mass of species $i$. If we decide we don't want to consider elasticity we can divide through by the volume and compute the bulk energy density $e=e(s,\rho_i)$, with $\rho_i=M_i/V$, and similarly $s=S/V$. It is then usually postulated that in addition to the thermodynamic variables there are any number of _phase fields_ $\phi_j$ and the internal energy density is written $$e=e(s,\rho_i,\phi_j)$$.  
 
@@ -22,7 +22,7 @@ In order to write down evolution equations we need to resort to the known laws o
 * Conservation of momentum and maybe angular momentum if absolutely necessary
 * The second law of thermodynamics (entropy increases, free energy decreases...)
 
-A complete discussion of how to use the above rules in this context is outside the scope of this best-practice guide, but we offer a highly abbreviated discussion of the ''flavor,'' following the ideas of irreversible thermodynamics (we largely are following works like deGroot and Mazur, although the continuum mechanics community may be more comfortable with Noll, Coleman, and Truesdale), as well as the aforementioned work by Sekerka and Bi.  
+A complete discussion of how to use the above rules in this context is outside the scope of this best-practice guide, but we offer a highly abbreviated discussion of the ''flavor,'' following the ideas of irreversible thermodynamics (we largely are following works like deGroot and Mazur<sup>[2](#fn2)</sup>, although the continuum mechanics community may be more comfortable with Noll, Coleman, and Truesdale<sup>[3](#fn3)</sup>), as well as the aforementioned work by Sekerka and Bi<sup>[1](#fn1)</sup>.  
 
 ### Mass
 The first idea is that we need to specify a flux of particles $${\bf J}_i=\rho_i \left({\bf v}_i-{\bf v}\right),$$ where ${\bf v}_i$ is the velocity of the particles of species $i$.  In general we want to work in a center-of-mass frame $${\bf v}=\frac{\sum_i \rho_i {\bf v}_i}{\sum_i \rho_i}.$$ Notice that this implies (by construction) that $\sum_i {\bf J_i}=0$.
@@ -74,7 +74,7 @@ $$\rho\frac{D{\bf v}}{Dt}=\nabla\cdot\sigma.$$
 
 
 ### Further reduction of the problem
-We have presented the derivation of equations of evolution for an incompressible, two-phase, multicomponent system.  Most phase field treatments ignore the velocity terms, but for pedagogical purposes we have retained all of the terms that arise from flow (for an incompressible system). These terms should not just be tossed away without careful consideration of the system of interest! Nonetheless, now that we have taken care to show how these terms arise, and also, for careful readers, how to extend this approach to multiple phases and additional gradient corrections, we will proceed with some more simplifications for a less complex system.  For those who are interested in solid state systems that can creep, the work of Mishin, Warren, Sekerka, and Boettinger (2013) extends this framework.  Here we eliminate the ${\bf v}$ equations by fiat, assuming that only diffusion controls the evolution of the system, which is often reasonable in microgravity situations.  We can also go further, and consider an isothermal system. Then we have 
+We have presented the derivation of equations of evolution for an incompressible, two-phase, multicomponent system.  Most phase field treatments ignore the velocity terms, but for pedagogical purposes we have retained all of the terms that arise from flow (for an incompressible system). These terms should not just be tossed away without careful consideration of the system of interest! Nonetheless, now that we have taken care to show how these terms arise, and also, for careful readers, how to extend this approach to multiple phases and additional gradient corrections, we will proceed with some more simplifications for a less complex system.  For those who are interested in solid state systems that can creep, the work of Mishin, Warren, Sekerka, and Boettinger (2013)<sup>[4](#fn4)</sup> extends this framework.  Here we eliminate the ${\bf v}$ equations by fiat, assuming that only diffusion controls the evolution of the system, which is often reasonable in microgravity situations.  We can also go further, and consider an isothermal system. Then we have 
 $$\frac{\partial \rho_i}{\partial t}=\nabla\cdot M_i\nabla\left(-\frac{\partial s}{\partial \rho_i}-\alpha^2_i\nabla^2\rho_i\right),$$ $$\frac{\partial\phi}{\partial t}=M_\phi\left(\frac{\partial s}{\partial\phi}+\epsilon^2\nabla^2\phi\right).$$
 
 This system of equations should be adequate to describe a diffusion-controlled multicomponent, isothermal, two-phase system.  One could, of course, retain thermal diffusion, add more phases, retain the velocity terms and more! 
@@ -90,7 +90,7 @@ $$\frac{\partial c}{\partial t}=\nabla\cdot M_i\nabla\left(\frac{\partial f}{\pa
 $$\frac{\partial\phi}{\partial t}=M_\phi\left(\epsilon^2\nabla^2\phi-\frac{\partial f}{\partial\phi}\right).$$
 
 ### State function
-We now need to specify $f(c,T,\phi)$.  Note that we have retained the $T$ dependence here, even though we are considering an isothermal system. Isothermal does not mean temperature independent! Additionally, in the expressions just above we "absorbed" $T$ into some of the coefficients.  These parameters can depend on $T$, but often the dependencies are unknown or should only be included if the phenomena under consideration demand such an inclusion. In the interest of pedagogy, we recapitulate one approach to modeling a liquid-solid binary alloy, although the details are less important that understanding that a specific choice of state function has to come from _somewhere_. Following the treatment in the Annual Reviews of Materials Research (2001) by Boettinger, Warren, Beckerman and Karma (Annu. Rev. Mater. Res. 2002.32:163-194) we note that the free energy can be determined through a multi-step process where the two components are called $A$ and $B$ respectively:
+We now need to specify $f(c,T,\phi)$.  Note that we have retained the $T$ dependence here, even though we are considering an isothermal system. Isothermal does not mean temperature independent! Additionally, in the expressions just above we "absorbed" $T$ into some of the coefficients.  These parameters can depend on $T$, but often the dependencies are unknown or should only be included if the phenomena under consideration demand such an inclusion. In the interest of pedagogy, we recapitulate one approach to modeling a liquid-solid binary alloy, although the details are less important that understanding that a specific choice of state function has to come from _somewhere_. Following the treatment in the Annual Reviews of Materials Research (2001) by Boettinger, Warren, Beckerman and Karma<sup>[5](#fn5)</sup> we note that the free energy can be determined through a multi-step process where the two components are called $A$ and $B$ respectively:
 #### Step 1
 Start with the ordinary free energy of the pure components as liquid and solid phases, $f_L^A(T)$, $f_L^B(T)$, $f_S^A(T)$, $f_S^B(T)$. They are functions of temperature only.
 #### Step 2 
@@ -165,3 +165,15 @@ c) **Identify the Smallest Length Scales of Interest for All Physics and Conside
 In summary, these considerations highlight the importance of careful parameter selection, proper resolution of length and time scales, and accurate initial conditions when performing numerical simulations. Addressing these aspects helps ensure the reliability and validity of your simulation results in various scientific and engineering applications.
 * Non-dimensionalization
   * It gets MUCH harder with coupled physics, so be careful
+
+## References
+
+<a name="fn1">1</a> Robert F Sekerka and Zhiqiang Bi. Phase field model of multicomponent alloy solidification with hydrodynamics. In Interfaces for the 21st Century: New Research Directions in Fluid Mechanics and Materials Science, pages 147-166. World Scientific, 2002.
+
+<a name="fn2">2</a>  Sybren Ruurds De Groot and Peter Mazur. Non-equilibrium thermodynamics. Dover Publications, 2013.
+
+<a name="fn3">3</a>  Lawrence E Malvern. Introduction to the Mechanics of a Continuous Medium. Prentice-Hall. 1969.
+
+<a name="fn4">4</a>  Yuri Mishin, James A Warren, Robert F Sekerka, and William J Boettinger. Irreversible thermodynamics of creep in crystalline solids. Physical Review B, 88(18):184303, 2013.
+
+<a name="fn5">5</a>  William J Boettinger, James A Warren, Christoph Beckermann, and Alain Karma. Phase-field simulation of solidification. Annual review of materials research, 32(1):163-194, 2002.
