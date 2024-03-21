@@ -4,7 +4,7 @@ After the phase-field model formulation is developed, implemented in code, and v
 
 [Spatial dimension (1D vs. 2D vs. 3D)](#spatial-dimension)
 
-[Initial conditions](#boundary-conditions)
+[Initial conditions](#initial-conditions)
 
 [Boundary conditions](#boundary-conditions)
 
