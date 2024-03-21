@@ -129,22 +129,4 @@ docs](https://docs.github.com/en/communities/documenting-your-project-with-wikis
 [open an
 issue](https://github.com/usnistgov/pfhub/issues/new?assignees=&labels=&template=blank.md)
 if you can't edit the wiki, but would like to. Remember that the
-GitHub wiki supports a variety of wiki markup, not just Markdown. Math
-isn't native to the GitHub wiki (or wasn't until very recently), see
-[this stackoverflow
-question](https://stackoverflow.com/questions/22236977/latex-math-in-github-wikis)
-and [this
-one](https://stackoverflow.com/questions/11256433/how-to-show-math-equations-in-general-githubs-markdownnot-githubs-blog). There
-are many solutions, however, the one that seems easiest is using the
-GitHub image math renderer. Basically, using this HTML snippet,
-
-    <img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
-
-gives you
-
-<img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1"><br>
-
-That approach is quite limiting, but will have to do for
-now. Apparently, there is now native [support for maths](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions),
-but this [hasn't been deployed](https://github.com/github-community/community/discussions/17157)
-on the GitHub wiki yet :-(.
+GitHub wiki supports a variety of wiki markup, not just Markdown. 
