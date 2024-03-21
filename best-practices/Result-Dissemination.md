@@ -19,7 +19,14 @@ For plots, data is often outputted from research codes and then plotted using so
 * [MATLAB](https://www.mathworks.com/help/matlab/creating_plots/types-of-matlab-plots.html)
 * [GNUPlot](http://www.gnuplot.info/)
 
-For images, visualization applications such Paraview often have ways of saving a given configuration that can then be reloaded to quickly generate a similar image. In Paraview, this is done by saving and loading the state.
+To create images of phase field simulation results, you need post-processing visualization software. There are a number of powerful tools for visualizing simulation results, including:
+* [ParaView - open source]( https://www.paraview.org/)
+* [PyVista - open source]( https://pyvista.org/)
+* [VisIt - open source]( https://visit-dav.github.io/visit-website/index.html)
+* [Origin – commercial]( https://www.originlab.com/origin)
+These tools read in common data formats, and so your code needs to be able to output results in a supported format. [VTK formats]( https://docs.vtk.org/en/latest/design_documents/VTKFileFormats.html) are supported by all of these tools.
+
+Creating an image that is clear and provides all of the information needed for a typical publication in these tools can often be a time-consuming process. Luckily, they often have ways of saving a given configuration that can then be reloaded to quickly generate a similar image. In Paraview, this is done by saving and loading the state.
 
 # Recommended Practices for Papers
 
