@@ -15,8 +15,9 @@ Presenting a dimensionless model with dimensional properties should be used as a
 ## Make plots and figures that clearly illustrate your data
 
 Well-constructed figures can greatly enhance the presentation of your data. There many general guidelines and recommendations that should be followed. Rather that reproduce them all here, we link to several valuable resources that provide great recommendations:
-* Video 7: Incorporating Illustrations from [Writing as an Engineer or Scientist]( https://sites.psu.edu/scientificwriting/tutorial-reports/)
-* Papers …
+* Video 7: Incorporating Illustrations from [Writing as an Engineer or Scientist]( https://sites.psu.edu/scientificwriting/tutorial-reports/).
+* [Nature reference](https://www.nature.com/documents/natrev-artworkguide_PS.pdf) about making good figures with excellent suggestions.
+* [A Brief Guide to Designing Effective Figures for the Scientific Paper](https://onlinelibrary.wiley.com/doi/full/10.1002/adma.201102518).
 
 Figures can be broadly divided into two main categories, visualization of the actual simulation results and plots of postprocessed data extracted from the results. 
 To create images of phase field simulation results, you need post-processing visualization software. There are a number of powerful tools for visualizing simulation results, including:
