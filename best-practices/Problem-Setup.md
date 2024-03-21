@@ -52,6 +52,14 @@ The dependence on dimensionality is further illustrated by considering cases whe
 
 Since the nucleus in the phase-field model is a diffuse-interface approximation of the classical sharp interface nucleus, $r_\circ = r_c$ is fairly close to an unstable equilibrium. Ideally, the radius would remain constant with time. However, since the system is unstable, small numerical errors accumulate with time, eventually leading to growth or shrinkage of the nucleus. During initial time steps, the interface profile is expected to undergo some changes from the starting profile due to equilibration. While the $tanh$ function is a common choice for the initial condition of the interface, it is an exact solution only for a planar interface, representative of a 1D scenario.
 
+# Initial Conditions
+
+For simulations of the evolution of two or more phases, it is important to anticipate the expected equilibrium state of the system given the initial conditions. To do this, one needs the phase diagram as determined by the bulk contribution of the free energy density. 
+
+For example, in simulating phase separation following spinodal decomposition, it is common to define the initial state of the order parameter as a spatially uniform field with an added small 'noisy' perturbation with small amplitude. However, this order parameter must be within the spinodal region of the phase diagram, i.e., the region where spontaneous decomposition leads to a decrease in the free energy. Below we show two instances that demonstrate that choosing different values for the baseline order parameter for the initial conditions of leads to different dynamics.
+
+[Insert simulation inside and outside the spinodal region]
+
 # Boundary Conditions
 
 Boundary conditions (BC) are required to solve for the governing equations in all phase field simulations. In general, every field must have a defined BC at every boundary of the system. The three most common types of boundary conditions (BC) for phase field simulation are:
