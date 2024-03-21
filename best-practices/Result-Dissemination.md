@@ -12,15 +12,13 @@ It is recommended to present material-specific results using dimensional propert
 
 Presenting a dimensionless model with dimensional properties should be used as a sanity check that the dimensions and parameters are consistent. For that matter, even dimensional models are usually coded in a way that does not actually incorporate units in a self-consistent way, so careful balancing of equations is important. If your simulation framework supports dimensional units, you should use them.
 
-## Automate postprocessing and plot generation
+## Make plots and figures that clearly illustrate your data
 
-When preparing results for dissemination, whether for a presentation, report, or paper, you will often find things that need to be changed and therefore have to regenerate figures and plots. This is a normal part of research. However, the work required to regenerate figures and plots can be significantly reduced using automated scripts or a well-defined and documented reproducible protocol. The goal is to reduce the amount of "manual" operations to a minimum. Consider a paper you wrote a year or more ago; how readily could you regenerate its figures?
+Well-constructed figures can greatly enhance the presentation of your data. There many general guidelines and recommendations that should be followed. Rather that reproduce them all here, we link to several valuable resources that provide great recommendations:
+* Video 7: Incorporating Illustrations from [Writing as an Engineer or Scientist]( https://sites.psu.edu/scientificwriting/tutorial-reports/)
+* Papers …
 
-For plots, data is often outputted from research codes and then plotted using software such as Excel, Python, Matlab, or GNUPlot. With Python, Matlab, and GNUPlot, plots can be generated and then edited manually or scripts can be used that define all aspects of the plot. The use of scripts may make the time it takes to create the plot the first time slightly longer but will reduce the time to regenerate the plots to almost zero. Scripts also ensure that your plots have a consistent look when regenerated. We recommend that you use tools that allow scripts; such tools include:
-* Python, using [matplotlib](https://matplotlib.org/) for plotting and [pandas](https://pandas.pydata.org/) for csv reading
-* [MATLAB](https://www.mathworks.com/help/matlab/creating_plots/types-of-matlab-plots.html)
-* [GNUPlot](http://www.gnuplot.info/)
-
+Figures can be broadly divided into two main categories, visualization of the actual simulation results and plots of postprocessed data extracted from the results. 
 To create images of phase field simulation results, you need post-processing visualization software. There are a number of powerful tools for visualizing simulation results, including:
 * [ParaView - open source]( https://www.paraview.org/)
 * [PyVista - open source]( https://pyvista.org/)
@@ -29,7 +27,19 @@ To create images of phase field simulation results, you need post-processing vis
 
 These tools read in common data formats, and so your code needs to be able to output results in a supported format. [VTK formats]( https://docs.vtk.org/en/latest/design_documents/VTKFileFormats.html) are supported by all of these tools.
 
-Creating an image that is clear and provides all of the information needed for a typical publication in these tools can often be a time-consuming process. Luckily, they often have ways of saving a given configuration that can then be reloaded to quickly generate a similar image. In Paraview, this is done by saving and loading the state.
+To create plots of postprocessed data, the data is typically outputted directly from your simulation tool or from visualization software in formats like “.csv”. You need tools that can read in these data and then generate various types of plots. We recommend tools that allow scripts (as we discuss more, below); such tools include:
+* Python, using [matplotlib](https://matplotlib.org/) for plotting and [pandas](https://pandas.pydata.org/) for csv reading
+* [MATLAB](https://www.mathworks.com/help/matlab/creating_plots/types-of-matlab-plots.html)
+* [GNUPlot](http://www.gnuplot.info/)
+plots of postprocessed data extracted from  and
+
+## Automate postprocessing and plot generation
+
+When preparing results for dissemination, whether for a presentation, report, or paper, you will often find things that need to be changed and therefore must regenerate figures and plots. This is a normal part of research. However, the work required to regenerate figures and plots can be significantly reduced using automated scripts or a well-defined and documented reproducible protocol. The goal is to reduce the amount of "manual" operations to a minimum. Consider a paper you wrote a year or more ago; how readily could you regenerate its figures?
+
+Creating an image that is clear and provides all of the information needed for a typical publication in vizualization tools can often be a time-consuming process. Luckily, they often have ways of saving a given configuration that can then be reloaded to quickly generate a similar image. In Paraview, this is done by saving and loading the state.
+
+For plots of postprocessed, data is often outputted from research codes and then plotted using software. Plots can be generated and then edited manually or scripts can be used that define all aspects of the plot. The use of scripts may make the time it takes to create the plot the first time slightly longer but will reduce the time to regenerate the plots to almost zero. Scripts also ensure that your plots have a consistent look when regenerated. 
 
 # Recommended Practices for Papers
 
