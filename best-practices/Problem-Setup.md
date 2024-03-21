@@ -2,7 +2,9 @@ Larry Aagesen ([@laagesen](https://github.com/laagesen)), David Montiel, Sourabh
 
 After the phase-field model formulation is developed, implemented in code, and verified, it can be set up to solve the scientific/engineering problem of interest. The purpose of this page is to give guidance on some of the important considerations when setting up your code to solve your specific problem, organized in the following sections:
 
-[Spatial Dimension (1D vs. 2D vs. 3D)](#spatial-dimension)
+[Spatial dimension (1D vs. 2D vs. 3D)](#spatial-dimension)
+
+[Initial conditions](#boundary-conditions)
 
 [Boundary conditions](#boundary-conditions)
 
@@ -52,7 +54,7 @@ The dependence on dimensionality is further illustrated by considering cases whe
 
 Since the nucleus in the phase-field model is a diffuse-interface approximation of the classical sharp interface nucleus, $r_\circ = r_c$ is fairly close to an unstable equilibrium. Ideally, the radius would remain constant with time. However, since the system is unstable, small numerical errors accumulate with time, eventually leading to growth or shrinkage of the nucleus. During initial time steps, the interface profile is expected to undergo some changes from the starting profile due to equilibration. While the $tanh$ function is a common choice for the initial condition of the interface, it is an exact solution only for a planar interface, representative of a 1D scenario.
 
-# Initial Conditions
+# Initial conditions
 
 For simulations of the evolution of two or more phases, it is important to anticipate the expected equilibrium state of the system given the initial conditions. To do this, one needs the phase diagram as determined by the bulk contribution of the free energy density. 
 
@@ -61,9 +63,7 @@ For example, in simulating phase separation following spinodal decomposition, it
 ![c0_0p15](https://github.com/usnistgov/pfhub/assets/16142451/e2d2ddca-9aa9-4c78-a0b1-2148ef2ed577)
 ![c0_0p45](https://github.com/usnistgov/pfhub/assets/16142451/8580071f-e29b-4b2a-8aa4-b0902e1610cf)
 
-
-
-# Boundary Conditions
+# Boundary conditions
 
 Boundary conditions (BC) are required to solve for the governing equations in all phase field simulations. In general, every field must have a defined BC at every boundary of the system. The three most common types of boundary conditions (BC) for phase field simulation are:
 
