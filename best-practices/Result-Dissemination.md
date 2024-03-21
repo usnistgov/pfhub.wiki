@@ -1,4 +1,4 @@
-Mike Tonks, Damien Tourret, Katsuyo Thornton
+Mike Tonks, Damien Tourret, Katsuyo Thornton, Jon Guyer
 
 How you present and disseminate your results is also a critical aspect of applying the phase-field method. Here, we provide recommended practices on disseminating your results.
 
