@@ -29,7 +29,7 @@ To create images of phase field simulation results, you need post-processing vis
 These tools read in common data formats, and so your code needs to be able to output results in a supported format. [VTK formats]( https://docs.vtk.org/en/latest/design_documents/VTKFileFormats.html) are supported by all of these tools.
 
 To create plots of postprocessed data, the data is typically outputted directly from your simulation tool or from visualization software in formats like “.csv”. You need tools that can read in these data and then generate various types of plots. We recommend tools that allow scripts (as we discuss more, below); such tools include:
-* Python, using [matplotlib](https://matplotlib.org/) for plotting and [pandas](https://pandas.pydata.org/) for csv reading
+* Python, using [matplotlib](https://matplotlib.org/) for plotting and [pandas](https://pandas.pydata.org/) for csv reading. [Seaborn](https://seaborn.pydata.org/) is a useful tool as well.
 * [MATLAB](https://www.mathworks.com/help/matlab/creating_plots/types-of-matlab-plots.html)
 * [GNUPlot](http://www.gnuplot.info/)
 
