@@ -14,7 +14,10 @@ It is recommended to present material-specific results using dimensional propert
 
 When preparing results for dissemination, whether for a presentation, report, or paper, you will often find things that need to be changed and therefore have to regenerate figures and plots. This is a normal part of research. However, the work required to regenerate figures and plots can be significantly reduced using automated scripts or a well-defined and documented reproducible protocol. The goal is to reduce the amount of "manual" operations to a minimum.
 
-For plots, data is often outputted from research codes and then plotted using software such as Excel, Python, Matlab, or GNUPlot. With Python, Matlab, and GNUPlot, plots can be generated and then edited manually or scripts can be used that define all aspects of the plot. The use of scripts may make the time it takes to create the plot the first time slightly longer but will reduce the time to regenerate the plots to almost zero. Scripts also ensure that your plots have a consistent look when regenerated.
+For plots, data is often outputted from research codes and then plotted using software such as Excel, Python, Matlab, or GNUPlot. With Python, Matlab, and GNUPlot, plots can be generated and then edited manually or scripts can be used that define all aspects of the plot. The use of scripts may make the time it takes to create the plot the first time slightly longer but will reduce the time to regenerate the plots to almost zero. Scripts also ensure that your plots have a consistent look when regenerated. We recommend that you use tools that allow scripts; such tools include:
+* Python, using [matplotlib](https://matplotlib.org/) for plotting and [pandas](https://pandas.pydata.org/) for csv reading
+* [MATLAB](https://www.mathworks.com/help/matlab/creating_plots/types-of-matlab-plots.html)
+* [GNUPlot](http://www.gnuplot.info/)
 
 For images, visualization applications such Paraview often have ways of saving a given configuration that can then be reloaded to quickly generate a similar image. In Paraview, this is done by saving and loading the state.
 
