@@ -56,9 +56,12 @@ Since the nucleus in the phase-field model is a diffuse-interface approximation 
 
 For simulations of the evolution of two or more phases, it is important to anticipate the expected equilibrium state of the system given the initial conditions. To do this, one needs the phase diagram as determined by the bulk contribution of the free energy density. 
 
-For example, in simulating phase separation following spinodal decomposition, it is common to define the initial state of the order parameter as a spatially uniform field with an added small 'noisy' perturbation with small amplitude. However, this order parameter must be within the spinodal region of the phase diagram, i.e., the region where spontaneous decomposition leads to a decrease in the free energy. Below we show two instances that demonstrate that choosing different values for the baseline order parameter for the initial conditions of leads to different dynamics.
+For example, in simulating phase separation following spinodal decomposition, it is common to define the initial state of the order parameter as a spatially uniform field with an added small 'noisy' perturbation with small amplitude. However, this order parameter must be within the spinodal region of the phase diagram, i.e., the region where spontaneous decomposition leads to a decrease in the free energy. Below we show two instances that demonstrate that choosing different values for the baseline order parameter, $c_{0,base}$, and the same initial perturbation term, $\xi(\vec{r})$, for the initial conditions of leads to different dynamics.
 
-[Insert simulation inside and outside the spinodal region]
+![c0_0p15](https://github.com/usnistgov/pfhub/assets/16142451/e2d2ddca-9aa9-4c78-a0b1-2148ef2ed577)
+![c0_0p45](https://github.com/usnistgov/pfhub/assets/16142451/8580071f-e29b-4b2a-8aa4-b0902e1610cf)
+
+
 
 # Boundary Conditions
 
