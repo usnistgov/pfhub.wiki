@@ -1,4 +1,6 @@
-Trevor Keller ([@tkphd]) and Daniel Wheeler ([@wd15])
+- *[Trevor Keller](https://www.nist.gov/people/trevor-keller), NIST*, [@tkphd]
+- *[Daniel Wheeler](https://www.nist.gov/people/daniel-wheeler), NIST*, [@wd15])
+- *[Damien Pinto](https://ca.linkedin.com/in/damien-pinto-4748387b), McGill*, [@DamienPinto]
 
 
 ## Overview
