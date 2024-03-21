@@ -24,6 +24,7 @@ To create images of phase field simulation results, you need post-processing vis
 * [PyVista - open source]( https://pyvista.org/)
 * [VisIt - open source]( https://visit-dav.github.io/visit-website/index.html)
 * [Origin – commercial]( https://www.originlab.com/origin)
+
 These tools read in common data formats, and so your code needs to be able to output results in a supported format. [VTK formats]( https://docs.vtk.org/en/latest/design_documents/VTKFileFormats.html) are supported by all of these tools.
 
 Creating an image that is clear and provides all of the information needed for a typical publication in these tools can often be a time-consuming process. Luckily, they often have ways of saving a given configuration that can then be reloaded to quickly generate a similar image. In Paraview, this is done by saving and loading the state.
