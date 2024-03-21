@@ -25,6 +25,13 @@ In general, we recommend that you start with a simple method and then add comple
 
 This all said, there may be some compelling reasons to start with more complex methods. One such reason is if the method is already implemented in an off-the-shelf package. Other numerical considerations could come into play: an unpreconditioned Krylov solver is _simpler_ than a preconditioned one, but the preconditioner stabilizes the solution and may be more forgiving for non-optimized simulation parameters in an initial exploratory phase for a project and may be _simpler to use_.
 
+Additionally, we also recommend initially implementing a simpler form of your model and the building up to the full model, particularly if you are new to the toolchain that you're using. There are classes of issues that with your numerical implementation that show up in even very simple calculations (MPI communication issues, stencil issues, scaling issues, etc.), and it's best to deal with those as soon as possible. Note: this approach works best when the simplified model is a simplified version of the _PDE_, not simply a simplified version of the _physics_. Sometimes models at different levels of complexity have a very different structure. A few examples of simpler starting models are:
+| Target Model | Simplified Variant |
+| :---: | :---: |
+| BM1 (Cahn-Hilliard) | Diffusion equation, then add the higher order term |
+| BM2 (Coupled Cahn-Hilliard-Allen-Cahn) | Cahn-Hilliard by itself, add one Allen-Cahn equation, then two, then all of them|
+| BM4 (Elastic Precipitate) | Cahn-Hilliard by itself, then add elasticity|
+
 ## Choosing a spatial discretization
 Four main types of spatial discretizations are used for phase-field modeling: finite difference, finite volume, finite element, and Fourier pseudospectral. Each of these methods has been used for simulation results uploaded to PFHub. Examples for each method are: finite difference - [Memphis](https://github.com/memphis-snl/memphis), [HiPerC](https://github.com/usnistgov/HiPerC), finite volume - [FiPy](https://github.com/usnistgov/fipy), finite element - [MOOSE](https://github.com/idaholab/moose), [PRISMS-PF](https://github.com/prisms-center/phaseField), [Fenics](https://github.com/FEniCS), Fourier pseudospectral - [MEUMAPPS](https://code.ornl.gov/meumapps/meumapps)).
 
@@ -64,7 +71,7 @@ Three main adaptive meshing schemes are:
 - Block-structured meshes (a mesh made of rectangular regions at different levels of refinement)
 - Quadtree/octree meshes (hierarchical mesh where refinement occurs by bisecting parent elements)
 
-### Methods for Solving Problems with Irregular Geometries on Uniform Meshes
+### Methods for Applying Boundary Conditions on Internal Boundaries
 Although many phase-field problems of interest can be solved in a rectangular domain with boundary conditions applied on the boundaries of the computational domain, in some cases, you may want to apply boundary conditions along an _internal_ boundary. There are two typical circumstances where this occurs. One circumstance is where the domain of interest has some complex (perhaps dynamic) shape but you do not want to have a body-fitting mesh (e.g., due to code or method limitations). The second circumstance is that you are using a Fourier pseudospectral method and want to impose non-periodic boundary conditions. 
 
 Two methods have been developed to handle this issue -- to impose boundary conditions internally in a computational domain that decouple the solution domain from the computational domain. The [immersed interface method](https://epubs.siam.org/doi/book/10.1137/1.9780898717464) is a sharp-interface method for imposing internal boundary conditions. The [smoothed boundary method](https://doi.org/10.1088/0965-0393/20/7/075008) is a diffuse interface method for imposing internal boundary conditions. In some circumstances, these methods may provide a performant way to side-step the restrictions on the meshes for Fourier pseudospectral or finite difference phase-field codes.
@@ -91,19 +98,6 @@ This last step can require significant amounts of time and coding.
 
 If you need to implement your own time integrator, we provide a brief overview of integration schemes and their strengths and weaknesses, but this discussion serves as a relatively high-level overview.
 Time integration is an active area of research across the phase-field, applied math, and computational science communities, and it is impossible to cover every consideration.
-
-### General Guidelines
-
-1. For initial development, it is best to start with simpler schemes like Forward Euler. This will allow you to gain an understanding of your model's behavior, check for bugs in the basic mechanics of the code, and start estimating the cost of simulations. If the model is inexpensive or you don't plan to use the code more than a few times, a basic integrator may be all you need.
-1. If you are forced to use small time steps on the scale of time you want to simulate, you might consider an implicit integrator (again, start with simpler schemes like BE or CN).
-1. If your model contains varying time scales (e.g. from coupled physics, concentration-dependent mobility) and you have difficulty maintaining a stable time step or find that the convergence is unpredictable, adaptive time stepping will likely be helpful. If you are using explicit schemes, consider trying an embedded Runge-Kutta method. For implicit schemes, you might try a higher-order BDF method if your right-hand-side function is expensive to compute or a diagonally implicit Runge-Kutta method.
-1. If you need to solve an elliptic governing equation simultaneously ([as in Benchmark 6](https://pages.nist.gov/pfhub/benchmarks/benchmark6-hackathon.ipynb/)), the resulting system of differential-algebraic equations (DAEs) is likely to be very stiff. Even if the time-dependent portion is not expensive to evaluate, the cost of constantly performing the elliptic solve can be significant with explicit methods. Consider BDF methods, diagonally implicit or additive Runge-Kutta methods, or Rosenbrock methods.
-1. For coupled physics, carefully examine how each equation is related. Some time-dependent terms may be less strongly coupled than others or be more costly to evaluate in a fully implicit scheme, so you might consider a semi-implicit or ImEx scheme such as an additive Runge-Kutta method.
-
-Many families of time integrators have variants that can choose the time step size adaptively.
-Additionally, the Adams and BDF methods have implementations with variable order of accuracy.
-**If your code does not already provide time integration, many packages exist for various flavors of time steppers**, including but not limited to [SUNDIALS](https://github.com/LLNL/sundials), [PETSc TS](https://petsc.org/release/docs/manualpages/TS/index.html), [Tempus](https://trilinos.github.io/tempus.html), and [DifferentialEquations.jl](https://github.com/SciML/DifferentialEquations.jl).
-
 
 
 ### Explicit vs. Implicit Methods
@@ -178,6 +172,18 @@ In multistep methods, we can derive estimates of the leading truncation error, w
 However, different methods will have different rules about how to change step size: Runge-Kutta methods can usually change the step size by large amounts every time step, but multistep methods often have to change by smaller amounts or only every few time steps.
 
 When properly implemented, adaptive time stepping improves confidence in solution quality, minimizes the chance of your solution "exploding" from too large of a time step, and can save time with expensive schemes by reducing step size in fast-changing regions of time and increasing it when the dynamics are slower.
+
+### General Guidelines
+
+1. For initial development, it is best to start with simpler schemes like Forward Euler. This will allow you to gain an understanding of your model's behavior, check for bugs in the basic mechanics of the code, and start estimating the cost of simulations. If the model is inexpensive or you don't plan to use the code more than a few times, a basic integrator may be all you need.
+1. If you are forced to use small time steps on the scale of time you want to simulate, you might consider an implicit integrator (again, start with simpler schemes like BE or CN).
+1. If your model contains varying time scales (e.g. from coupled physics, concentration-dependent mobility) and you have difficulty maintaining a stable time step or find that the convergence is unpredictable, adaptive time stepping will likely be helpful. If you are using explicit schemes, consider trying an embedded Runge-Kutta method. For implicit schemes, you might try a higher-order BDF method if your right-hand-side function is expensive to compute or a diagonally implicit Runge-Kutta method.
+1. If you need to solve an elliptic governing equation simultaneously ([as in Benchmark 6](https://pages.nist.gov/pfhub/benchmarks/benchmark6-hackathon.ipynb/)), the resulting system of differential-algebraic equations (DAEs) is likely to be very stiff. Even if the time-dependent portion is not expensive to evaluate, the cost of constantly performing the elliptic solve can be significant with explicit methods. Consider BDF methods, diagonally implicit or additive Runge-Kutta methods, or Rosenbrock methods.
+1. For coupled physics, carefully examine how each equation is related. Some time-dependent terms may be less strongly coupled than others or be more costly to evaluate in a fully implicit scheme, so you might consider a semi-implicit or ImEx scheme such as an additive Runge-Kutta method.
+
+Many families of time integrators have variants that can choose the time step size adaptively.
+Additionally, the Adams and BDF methods have implementations with variable order of accuracy.
+**If your code does not already provide time integration, many packages exist for various flavors of time steppers**, including but not limited to [SUNDIALS](https://github.com/LLNL/sundials), [PETSc TS](https://petsc.org/release/docs/manualpages/TS/index.html), [Tempus](https://trilinos.github.io/tempus.html), and [DifferentialEquations.jl](https://github.com/SciML/DifferentialEquations.jl).
 
 ## Choosing Linear and Nonlinear Solvers (If Needed)
 

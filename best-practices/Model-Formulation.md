@@ -16,7 +16,7 @@ Here the superscript $NC$ is meant to indicate that this is a non-classical defi
 To close the deal we now need to work our way through the various continuum-versions of the laws of nature. 
 
 ### Evolution equations 
-In order to write down evolution equations we need to resort to the know laws of physics.  For continuum theories, we really have only a few ideas to fall back on
+In order to write down evolution equations we need to resort to the known laws of physics.  For continuum theories, we really have only a few ideas to fall back on
 * Conservation of mass
 * Conservation of energy (First Law of Thermodynamics)
 * Conservation of momentum and maybe angular momentum if absolutely necessary
@@ -85,7 +85,7 @@ Now that we have specified that we wish to consider, a diffusion-controlled mult
 $$\frac{\partial \rho_i}{\partial t}=\nabla\cdot M_i\nabla\left(\frac{1}{T}\frac{\partial f}{\partial \rho_i}-\alpha^2_i\nabla^2\rho_i\right)$$
 $$\frac{\partial\phi}{\partial t}=M_\phi\left(-\frac{1}{T}\frac{\partial f}{\partial\phi}+\epsilon^2\nabla^2\phi\right).$$
 
-Additionally, we will now only consider only a two component systems, so we only have species $\rho_1$ and $\rho_2$. Note that the total density $\rho=\rho_1+\rho_2$ is a constant (for an incompressible system).   We could formulate the problem in terms of these variables or we can move to a concentration $c_1=\rho_1/(\rho_1+\rho_2)$.  Clearly $c_1+c_2=1$, so we only have one independent variable. In this case we can pick $c_1$ or $c_2$ as the independent variable and label it $c$.  As the reader can see, these types of exercises are highly non-trivial, require substantial care, and need to be done with rigor to understand the host of approximations and assumptions that can be made (at a minimum here we have ignored elasticity, different molar volumes for the species, and other issues are external fields, and there will be more to come!). We move to a concentraion picture and _redefine_ the mobilities, $\alpha$, and $\epsilon$ in such a way that the following expressions hold:
+Additionally, we will now only consider only a two component systems, so we only have species $\rho_1$ and $\rho_2$. Note that the total density $\rho=\rho_1+\rho_2$ is a constant (for an incompressible system).   We could formulate the problem in terms of these variables or we can move to a concentration $c_1=\rho_1/(\rho_1+\rho_2)$.  Clearly $c_1+c_2=1$, so we only have one independent variable. In this case we can pick $c_1$ or $c_2$ as the independent variable and label it $c$.  As the reader can see, these types of exercises are highly non-trivial, require substantial care, and need to be done with rigor to understand the host of approximations and assumptions that can be made (at a minimum here we have ignored elasticity, different molar volumes for the species, and other issues are external fields, and there will be more to come!). We move to a concentration picture and _redefine_ the mobilities, $\alpha$, and $\epsilon$ in such a way that the following expressions hold:
 $$\frac{\partial c}{\partial t}=\nabla\cdot M_i\nabla\left(\frac{\partial f}{\partial c}-\alpha^2\nabla^2c\right)$$
 $$\frac{\partial\phi}{\partial t}=M_\phi\left(\epsilon^2\nabla^2\phi-\frac{\partial f}{\partial\phi}\right).$$
 

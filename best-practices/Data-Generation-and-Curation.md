@@ -1,5 +1,6 @@
 Trevor Keller ([@tkphd]) and Daniel Wheeler ([@wd15])
 
+
 ## Overview
 
  - Look at lit on data and see how this is implemented
@@ -92,6 +93,9 @@ Trevor Keller ([@tkphd]) and Daniel Wheeler ([@wd15])
  6. Summary (Daniel)
  7. Biblio (Daniel)
  
+---
+
+## Old version
 
 - Save the data from your published work as much as possible, with meta data
 - Save the inputs used to produce the results from all your published work
