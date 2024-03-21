@@ -35,13 +35,21 @@ Creating an image that is clear and provides all of the information needed for a
 
 ## Provide all of the information needed for someone else to reproduce your results
 
-A critical aspect of scientific publication is the reproduction of results by other researchers. For papers using the phase-field method, that means you need to provide enough information that the reader could reproduce your results. This information does not have to be provided in the main body of the paper, but can be in appendices or supplemental information. The provided information should include:
+A critical aspect of scientific publication is the reproduction of results by other researchers. For papers using the phase-field method, that means you need to provide enough information that the reader could reproduce your results. It can be helpful to put yourself in the shoes of your readers; if you come back to this work in a few years, how readily could you perform these simulations again? This information does not have to be provided in the main body of the paper, but can be in appendices or supplemental information. The provided information should include:
 
 * The value used for every parameter in the model. Even if the values are given in one of your references, you should still provide the values in your paper. 
 * The domain dimension and size
 * Initial conditions and boundary conditions
 * Other conditions used for each simulation, including temperature and length of time.
 * The discretization scheme, including types of spatial and temporal discretization and spatial discretization spacing and time step size.
+
+Even if using a proprietary simulation tool, the input files should be published as the ultimate source of how a simulation was performed. There are potentially multiple levels that may impact reproducibility:
+
+1. The parameter file(s), configuration file(s), or driver script(s) for the specific simulation.
+2. The environment variables and batch script(s) used to initiate a series of simulations.
+3. The HPC scheduler configuration file. 
+
+GUI configuration is particularly challenging from a reproducibility standpoint, but even command-line arguments that affect the simulation are undesirable unless they are captured (and published) in the next highest level of configuration/script/driver. [note: Some of this may better belong in, or cross-reference to, Software-Development.]
 
 ## Clearly state all assumptions
 
