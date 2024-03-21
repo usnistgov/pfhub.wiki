@@ -10,6 +10,8 @@ The phase-field method is inherently dimensional, meaning that each of its model
 
 It is recommended to present material-specific results using dimensional properties. Therefore, if you nondimensionalize your model, **always** dimensionalize your results before plotting if at all possible. Quantitative, material specific results are always higher impact than qualitative results.
 
+Presenting a dimensionless model with dimensional properties should be used as a sanity check that the dimensions and parameters are consistent. For that matter, even dimensional models are usually coded in a way that does not actually incorporate units in a self-consistent way, so careful balancing of equations is important. If your simulation framework supports dimensional units, you should use them.
+
 ## Automate postprocessing and plot generation
 
 When preparing results for dissemination, whether for a presentation, report, or paper, you will often find things that need to be changed and therefore have to regenerate figures and plots. This is a normal part of research. However, the work required to regenerate figures and plots can be significantly reduced using automated scripts or a well-defined and documented reproducible protocol. The goal is to reduce the amount of "manual" operations to a minimum.
