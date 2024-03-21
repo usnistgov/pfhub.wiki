@@ -49,7 +49,7 @@ Even if using a proprietary simulation tool, the input files should be published
 2. The environment variables and batch script(s) used to initiate a series of simulations.
 3. The HPC scheduler configuration file. 
 
-GUI configuration is particularly challenging from a reproducibility standpoint, but even command-line arguments that affect the simulation are undesirable unless they are captured (and published) in the next highest level of configuration/script/driver. [note: Some of this may better belong in, or cross-reference to, [[Software-Development]].]
+GUI configuration is particularly challenging from a reproducibility standpoint, but even command-line arguments that affect the simulation are undesirable unless they are captured (and published) in the next highest level of configuration/script/driver. **[note: Some of this may better belong in, or cross-reference to, [[Software-Development]].]**
 
 ## Clearly state all assumptions
 
