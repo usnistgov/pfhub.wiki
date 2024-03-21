@@ -32,7 +32,9 @@ To create plots of postprocessed data, the data is typically outputted directly 
 * Python, using [matplotlib](https://matplotlib.org/) for plotting and [pandas](https://pandas.pydata.org/) for csv reading
 * [MATLAB](https://www.mathworks.com/help/matlab/creating_plots/types-of-matlab-plots.html)
 * [GNUPlot](http://www.gnuplot.info/)
-plots of postprocessed data extracted from  and
+
+
+You should also carefully consider the color scheme used in your plots. For example, some color schemes work for color blind viewers while others do not. For more information about choosing a color scheme for your figure, see Fig. 6 from [The misuse of colour in science communication](https://www.nature.com/articles/s41467-020-19160-7).
 
 ## Automate postprocessing and plot generation
 
