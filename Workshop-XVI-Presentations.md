@@ -32,7 +32,7 @@ thermodynamic driving forces, Jean-Luc Lattebert, Oak Ridge National Laboratory
   - 3D Orientation Field Model for Grain Growth, Phil Staublin, Northwestern
   - Phase Field with Large Driving Forces - Short Hands-on Tutorial, Jin Zhang, Northwestern
   - Convergence and Suitability of PFHub 1a Variations, David Joy, Oak Ridge National Laboratory
-  - Atomic Scale Shuffle, Duncan Burns, Northwestern
+  - [Atomic Scale Shuffle](https://www.slideshare.net/secret/pPaoGFPwY7HvKv), Duncan Burns, Northwestern
   - Eﬀects of H-phase precipitation on martensitic transformation in NiTi-Hf high-temperature shape memory alloys: A simulation study, Taiwu Yu, ThermoCalc Software Inc.
 
 ## 2024-03-21
