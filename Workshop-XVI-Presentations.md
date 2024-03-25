@@ -20,7 +20,7 @@ thermodynamic driving forces, Jean-Luc Lattebert, Oak Ridge National Laboratory
 
 - 8:30 am,     Breakfast
 - 9:00 am,     Length-scale Selection Under Conﬁnement in Stainless Steels Under Chill-casting Solidiﬁcation Conditions, Salvador Rodriguez, McGill – Canada
-- 9:30 am,     Accelerating Phase Field Using Machine Learning, Damien Pinto, McGill
+- 9:30 am,     [Accelerating Phase Field Using Machine Learning](https://doi.org/10.5281/zenodo.10855160), Damien Pinto, McGill
 - 10:00 am,    Kinetic Descriptions for Modeling Charge Transfer in Electrode Materials and Their Impact on Phase Transitions, Souzan Hammadi, Uppsala University – Sweden
 - 10:30 am,    Break
 - 11:00 am,    Advocating with Decision Makers: Phase Field as a Critical Science Tool, Mike Tonks, University of Florida
