@@ -25,7 +25,7 @@ thermodynamic driving forces, Jean-Luc Lattebert, Oak Ridge National Laboratory
 - 10:30 am,    Break
 - 11:00 am,    Advocating with Decision Makers: Phase Field as a Critical Science Tool, Mike Tonks, University of Florida
 - 12:00 noon,  Lunch
-- 1:00 pm,     PFHub: Updates, Daniel Wheeler, NIST
+- 1:00 pm,     [PFHub Updates](https://doi.org/10.5281/zenodo.10982160), [Daniel Wheeler](https://www.nist.gov/people/daniel-wheeler), NIST
 - 2:00 pm,     Spectral Interpolation & Gold Standards, Trevor Keller, NIST
 - 3:00 pm,      Break
 - 3:30 pm,      Lightning Talks
