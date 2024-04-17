@@ -23,7 +23,7 @@ thermodynamic driving forces, Jean-Luc Lattebert, Oak Ridge National Laboratory
 - 9:30 am,     [Accelerating Phase Field Using Machine Learning](https://doi.org/10.5281/zenodo.10855160), Damien Pinto, McGill
 - 10:00 am,    Kinetic Descriptions for Modeling Charge Transfer in Electrode Materials and Their Impact on Phase Transitions, Souzan Hammadi, Uppsala University – Sweden
 - 10:30 am,    Break
-- 11:00 am,    Advocating with Decision Makers: Phase Field as a Critical Science Tool, Mike Tonks, University of Florida
+- 11:00 am,    [Advocating with Decision Makers: Phase Field as a Critical Science Tool](https://zenodo.org/records/10982919?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6Ijg3MjNiZGU3LWQwZGYtNDU0ZC05OTc2LTIzOGFlNWQ3MWJhNCIsImRhdGEiOnt9LCJyYW5kb20iOiJkZTQxZjI0YmY1MTA2YjMxNjc3ZmVhYzY1NTYwNmZjNiJ9.VKNvZPW54o1NbwFoZcFO1T6lYKcdbZEqCGIhHUs0g0w7aDv2K7KZnO-y9wyXx4ivQamxNZLdboE4ZNLGZ1sbhA), Mike Tonks, University of Florida
 - 12:00 noon,  Lunch
 - 1:00 pm,     [PFHub Updates](https://doi.org/10.5281/zenodo.10982160), [Daniel Wheeler](https://www.nist.gov/people/daniel-wheeler), NIST
 - 2:00 pm,     Spectral Interpolation & Gold Standards, Trevor Keller, NIST
