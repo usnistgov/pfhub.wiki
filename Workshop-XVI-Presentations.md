@@ -29,7 +29,7 @@ thermodynamic driving forces, Jean-Luc Lattebert, Oak Ridge National Laboratory
 - 2:00 pm,     Spectral Interpolation & Gold Standards, Trevor Keller, NIST
 - 3:00 pm,      Break
 - 3:30 pm,      Lightning Talks
-  - 3D Orientation Field Model for Grain Growth, Phil Staublin, Northwestern
+  - [3D Orientation Field Model for Grain Growth](https://www.slideshare.net/slideshow/chimadpfworkshipxvistaublinlightningtalkpptx/267292226), Phil Staublin, Northwestern
   - Phase Field with Large Driving Forces - Short Hands-on Tutorial, Jin Zhang, Northwestern
   - Convergence and Suitability of PFHub 1a Variations, David Joy, Oak Ridge National Laboratory
   - [Atomic Scale Shuffle](https://www.slideshare.net/secret/pPaoGFPwY7HvKv), Duncan Burns, Northwestern
