@@ -1,8 +1,6 @@
 ![Photo of Attendees](https://github.com/usnistgov/pfhub/assets/1986844/5ceb89c8-d641-4e25-955a-6822321bfae9)
 
-[CHiMAD-PFXVI-Final_Agenda_Attendees.pdf](https://github.com/usnistgov/pfhub/files/15025982/CHiMAD-PFXVI-Final_Agenda_Attendees.pdf)
-
-
+[Agenda PDF](https://github.com/usnistgov/pfhub/files/15025982/CHiMAD-PFXVI-Final_Agenda_Attendees.pdf)
 
 ## Agenda
 
