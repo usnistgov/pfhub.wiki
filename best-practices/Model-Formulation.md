@@ -4,6 +4,29 @@ Nana Ofori-Opuku, Jim Warren, Pierre-Clement Simon
   * Start with a careful lit review and see what others have done.
   * Take the time to understand the derivations from the literature.
   * Consider good examples from the literature (Can we list these on PFHub?)
+
+## Contents
+ - [General Considerations on the formulation of phase field models](#general-considerations-on-the-formulation-of-phase-field-models)
+     - [Evolution equations](#evolution-equations)
+     - [Mass](#mass)
+     - [Momentum](#momentum)
+     - [Energy](#energy)
+     - [First Law of Thermodynamics](#first-law-of-thermodynamics)
+     - [Second Law](#second-law)
+     - [Constitutive Equations and Evolution Equations](#constitutive-equations-and-evolution-equations)
+     - [Further reduction of the problem](#further-reduction-of-the-problem)
+ - [Clearly define the equations, parameters, initial conditions, and boundary conditions](#clearly-define-the-equations-parameters-initial-conditions-and-boundary-conditions)
+     - [State function](#state-function) 
+ - [Clearly define and pose your physical problem before solving](#clearly-define-and-pose-your-physical-problem-before-solving)
+     - [Complete dimensional analysis and understanding relevant scales; state the reference frame](#complete-dimensional-analysis-and-understanding-relevant-scales-state-the-reference-frame)
+     - [Plot your state functions before implementing them in code](#plot-your-state-functions-before-implementing-them-in-code)
+     - [Consider the impact of interpolation functions, barrier functions, etc.](#consider-the-impact-of-interpolation-functions-barrier-functions-etc)
+     - [Consider every boundary term and make sure you aren’t eliminating important terms. Check the fluxes](#consider-every-boundary-term-and-make-sure-you-arent-eliminating-important-terms-check-the-fluxes)
+ - [Carefully consider your length and time scales](#carefully-consider-your-length-and-time-scales)
+ - [References](#references)
+
+---
+
 ## General Considerations on the formulation of phase field models
 Phase field models are, quite generally,  extensions of classical non-equilibrium thermodynamics. There are quite a few treatments of this in the literature.  Here we will follow formulations similar to those developed by Sekerka and Bi in "Interfaces for the Twenty-First Century."<sup>[1](#fn1)</sup> In that spirit, we will start with a very general formulation, including hydrodynamics, and then simplify the problem.  For those interested in starting with a simple model, you can skip over much of the initial formulation and jump to the section on the further reduction of the problem. 
 
