@@ -166,7 +166,7 @@ $${\bf J}_i= -M_i\nabla\left(\frac{\mu_i}{T}\right)^{NC},$$
 
 $${\bf J}_e=M_T\nabla\frac{1}{T},$$
 
-$$Y_{kl}=\eta\left(\frac{\partial v_k}{\partial x_l}+\frac{\partial v_l}{\partial x_k}\right),$$
+$${\bf Y} = \eta \left(\nabla{\bf v}+(\nabla{\bf v})^T\right),$$
 
 $$\frac{D\phi}{Dt}=M_\phi S_\phi,$$
 
