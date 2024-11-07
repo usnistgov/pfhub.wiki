@@ -1,3 +1,7 @@
+This page has moved to
+
+https://pages.nist.gov/pf-recommended-practices/bp-guide-gh/ch1-model-formulation.html
+
 Nana Ofori-Opuku, Jim Warren, Pierre-Clement Simon
 
 * Review the literature

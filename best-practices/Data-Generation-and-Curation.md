@@ -1,3 +1,7 @@
+This page has moved to 
+
+https://pages.nist.gov/pf-recommended-practices/bp-guide-gh/ch3-data-generation-and-curation.html
+
 - *[Trevor Keller](https://www.nist.gov/people/trevor-keller), NIST*, [@tkphd]
 - *[Daniel Wheeler](https://www.nist.gov/people/daniel-wheeler), NIST*, [@wd15]
 - *[Damien Pinto](https://ca.linkedin.com/in/damien-pinto-4748387b), McGill*, [@DamienPinto]

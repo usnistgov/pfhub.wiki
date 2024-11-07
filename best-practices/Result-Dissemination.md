@@ -1,3 +1,7 @@
+This page has moved to
+
+https://pages.nist.gov/pf-recommended-practices/bp-guide-gh/ch6-result-dissemination.html
+
 Mike Tonks, Damien Tourret, Katsuyo Thornton, Jon Guyer
 
 How you present and disseminate your results is also a critical aspect of applying the phase-field method. Here, we provide recommended practices on disseminating your results.

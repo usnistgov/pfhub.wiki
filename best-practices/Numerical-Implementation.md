@@ -1,3 +1,7 @@
+This page has moved to
+
+https://pages.nist.gov/pf-recommended-practices/bp-guide-gh/ch2-numerical-implementation.html
+
 When writing your own phase-field simulation code or when choosing among existing codes, the numerical implementation of the model is an important consideration. This section of Phase-Field Recommended Practices Guide is split into two subsections -- one focused on choosing appropriate numerical methods and one focused on choosing whether to code your own solvers or use existing libraries (and how to choose between existing libraries). Although these subsections are presented sequentially, these choices are more iterative than sequential. For example, you may start out deciding that a certain set of numerical methods are promising, but then switch to others after considering the availability of libraries.
 
 # Choosing an appropriate collection of numerical methods
