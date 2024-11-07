@@ -15,9 +15,7 @@ Phase Field Community Hub Wiki
 See the live website at <a href="https://pages.nist.gov/pfhub">pages.nist.gov/pfhub</a> for the benchmark specifications and results.
 </strong></sup></p>
 
-Welcome to the PFHub wiki! The PFHub wiki is a place for anyone
-interested in the phase field benchmark project to add content. If
-you're new to the GitHub wiki, see the [guide
+Welcome to the PFHub wiki! To edit this wiki see the [guide
 below](#how-to-use-this-wiki).
 
 ### Citing PFHub
