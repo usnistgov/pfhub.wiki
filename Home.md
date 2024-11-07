@@ -20,11 +20,11 @@ below](#how-to-use-this-wiki).
 
 ### Phase Field Best Practices Guide
 
-https://pages.nist.gov/pf-best-practices
+https://pages.nist.gov/pf-recommended-practices
 
 A set of recommended practices that help to ensure the best outcomes from your use of the phase-field method.
 The initial version of the guide is
-[here](https://pages.nist.gov/pf-best-practices).
+[here](https://pages.nist.gov/pf-recommended-practices).
 
 ### Citing PFHub
 
