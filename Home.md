@@ -18,6 +18,14 @@ See the live website at <a href="https://pages.nist.gov/pfhub">pages.nist.gov/pf
 Welcome to the PFHub wiki! To edit this wiki see the [guide
 below](#how-to-use-this-wiki).
 
+### Phase Field Best Practices Guide
+
+https://pages.nist.gov/pf-best-practices
+
+A set of recommended practices that help to ensure the best outcomes from your use of the phase-field method.
+The initial version of the guide is
+[here](https://pages.nist.gov/pf-best-practices).
+
 ### Citing PFHub
 
 If you use this website in your research (see [CITATION.cff](https://github.com/usnistgov/pfhub/blob/master/CITATION.cff)), please cite as follows:
@@ -104,12 +112,6 @@ benchmarks and associated website.
 - [Phase field benchmark problems targeting fluid flow and electrochemistry](https://doi.org/10.1016/j.commatsci.2020.109548)
 - [Phase field benchmark problems for nucleation](https://doi.org/10.1016/j.commatsci.2021.110371)
 - [PFHub: The Phase-Field Community Hub](http://doi.org/10.5334/jors.276)
-
-### Phase Field Best Practices Guide
-
-The phase field working group is developing a phase field best
-practices guide. The initial ideas for the guide are
-[here](./Phase-Field-Method-Best-Practices).
 
 ### Admin
 
