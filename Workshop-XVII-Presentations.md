@@ -22,7 +22,7 @@
 - 09:00AM – 09:40AM Fusion of phase-field simulation and in-situ observation by Bayesian data assimilation **Akinori Yamanaka** Tokyo University of Agriculture and Technology – Japan (Virtual)
 - 09:40AM – 10:10PM Lightning Talks (for speakers in Europe) Triple junction benchmark combining capillary and bulk driving forces **Simon Daubner** Imperial College London – UK (Virtual)
 - 10:10AM – 10:40AM Coffee Break
-- 10:40AM – 11:20AM Interfacial energy minimization mechanisms during grain growth **Michael Tonks** University of Florida
+- 10:40AM – 11:20AM [Interfacial energy minimization mechanisms during grain growth](https://github.com/user-attachments/files/18412897/ChiMAD-Fall-2024_small-tonks.pdf) **Michael Tonks** University of Florida
 - 11:20AM – 12:00PM Dislocation microstructure considerations in phase field modeling of recrystallization **Anter EI-Azab** Purdue University
 - 01:00AM – 01:40PM Parametrizing phase-field models for microstructure evolution with AMMBER **Beck Andrews** University of Michigan
 - 01:40PM – 02:40PM PFHub: Updates **Daniel Wheeler** NIST
