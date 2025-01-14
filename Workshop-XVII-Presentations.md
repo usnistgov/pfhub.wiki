@@ -40,7 +40,7 @@
 
 ## 2024-03-21
 
-- 09:00AM – 9:40AM Formulation and testing of phase-field models for grain growth with inclination dependence **Nele Moelans** KU Leuven – Belgium (Virtual)
+- 09:00AM – 9:40AM [Formulation and testing of phase-field models for grain growth with inclination dependence](https://github.com/user-attachments/files/18412928/NIST_anisotropic_grain_growth-moelans.pdf) **Nele Moelans** KU Leuven – Belgium (Virtual)
 - 09:40AM – 11:00AM Recommended Practices Guide **Jon Guyer** NIST
 - 11:00AM – 12:00PM Discussion: Next Steps
 
