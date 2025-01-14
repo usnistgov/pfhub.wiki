@@ -2,6 +2,9 @@
 
 <img width="737" alt="Screen Shot 2025-01-13 at 12 23 06 PM" src="https://github.com/user-attachments/assets/6029ab24-f5a2-4665-b564-7e3d9250245e" />
 
+[PFXVII-FINAL_AGENDA.pdf](https://github.com/user-attachments/files/18412760/PFXVII-FINAL_AGENDA.pdf)
+
+
 ## Agenda
 
 ## 2024-11-05
