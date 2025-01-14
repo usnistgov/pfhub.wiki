@@ -92,7 +92,7 @@ gather feedback on the existing problems.
   [agenda](https://github.com/usnistgov/pfhub/blob/6addbd4cd432e25d6e75edf8378206ce8df7b070/docs/CHiMaD_PFXIII_Agenda.pdf),
   [presentations](./Workshop-XIII-Presentations#presentation-links)
 
-- Workshop XIV; Oct 25-27, 2022
+- Workshop XIV; Oct 25-27, 2022; [agenda](https://github.com/user-attachments/files/18413342/CHiMaD_PFXIV_Agenda_final.pdf)
 
 - Workshop XV; Aug 15-17, 2023;
   [agenda](./Workshop-XV-Presentations#agenda),
