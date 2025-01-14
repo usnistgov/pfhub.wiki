@@ -38,7 +38,7 @@
   - Applying Phase Field Method to Investigate Microstructural Evolution of an Irradiated UO2 Nuclear Fuel **Md Ali Muntaha** Purdue University
   - Limits on the grain boundary energy vs. misorientation relationship in an orientation-field model **Philip Staublin** Northwestern University
 
-## 2024-03-21
+## 2024-11-07
 
 - 09:00AM – 9:40AM [Formulation and testing of phase-field models for grain growth with inclination dependence](https://github.com/user-attachments/files/18412928/NIST_anisotropic_grain_growth-moelans.pdf) **Nele Moelans** KU Leuven – Belgium (Virtual)
 - 09:40AM – 11:00AM Recommended Practices Guide **Jon Guyer** NIST
