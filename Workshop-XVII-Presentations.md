@@ -13,7 +13,7 @@
 - 01:00PM – 01:40PM Microscopically-informed phase field models of grain growth: benchmarks and applications **Marco Salvalaglio** TU Dresden – Germany (Virtual)
 - 01:40PM – 02:20PM Applications of phase-field modeling to polycrystalline materials **Katsuyo Thornton** University of Michigan
 - 02:20PM – 03:00PM Group Photo & Coffee Break
-- 03:00PM – 03:40PM Grain restructuring due to dislocation accumulation and subsequent microstructural evolution in nuclear materials **Larry Aagesen** Idaho National Laboratory
+- 03:00PM – 03:40PM [Grain restructuring due to dislocation accumulation and subsequent microstructural evolution in nuclear materials](https://app.box.com/s/wl9htve9b4yeb8fbtq9fcxfagqdt22qi) **Larry Aagesen** Idaho National Laboratory
 - 03:40PM – 04:20PM Determining materials parameters by integrating phase field with experiments **Jin Zhang** Northwestern University
 - 04:20PM – 05:30PM Discussion: Phase field methods for grain growth and Benchmarks
 
