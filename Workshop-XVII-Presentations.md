@@ -24,7 +24,7 @@
 - 10:10AM – 10:40AM Coffee Break
 - 10:40AM – 11:20AM [Interfacial energy minimization mechanisms during grain growth](https://github.com/user-attachments/files/18412897/ChiMAD-Fall-2024_small-tonks.pdf) **Michael Tonks** University of Florida
 - 11:20AM – 12:00PM Dislocation microstructure considerations in phase field modeling of recrystallization **Anter EI-Azab** Purdue University
-- 01:00AM – 01:40PM Parametrizing phase-field models for microstructure evolution with AMMBER **Beck Andrews** University of Michigan
+- 01:00AM – 01:40PM [Parametrizing phase-field models for microstructure evolution with AMMBER](https://github.com/user-attachments/files/18457388/202411_CHiMaD_XVII_AMMBER.pptx) **Beck Andrews** University of Michigan
 - 01:40PM – 02:40PM [A FAIR-Compliant Metadata Standard for Phase Field Data](https://github.com/user-attachments/files/18413160/slides-export.pdf) **Daniel Wheeler** NIST
 - 02:40PM – 03:00PM Best practices guide as a Jupyter book **Mythreyi Ramesh** Northwestern University
 - 03:00PM – 03:30PM Coffee Break
